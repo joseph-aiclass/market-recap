@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-11-28T23:38:21.351Z",
-    "generatedAtHKT": "Sun, 29 Nov 2026, 07:38",
-    "todayET": "2026-11-28",
-    "todayHKT": "2026-11-29",
-    "weekdayET": "Saturday",
+    "generatedAt": "2026-11-29T23:42:07.379Z",
+    "generatedAtHKT": "Mon, 30 Nov 2026, 07:42",
+    "todayET": "2026-11-29",
+    "todayHKT": "2026-11-30",
+    "weekdayET": "Sunday",
     "sessionDate": "2026-11-27",
     "sessionLabel": "Friday, November 27, 2026",
     "sessionLabelZh": "2026年11月27日星期五",
@@ -13,8 +13,8 @@
     "note": "US markets are closed today (weekend). Showing the last completed session.",
     "noteZh": "今天美股休市（週末），以下為對上一個交易日的總結。",
     "tone": "Risk-on",
-    "wordCount": 330,
-    "wordCountZh": 1082,
+    "wordCount": 322,
+    "wordCountZh": 1084,
     "failures": [],
     "failureCount": 0,
     "sources": [
@@ -131,16 +131,16 @@
       "key": "dxy",
       "label": "US Dollar (DXY)",
       "labelZh": "美匯指數",
-      "display": "104.04",
-      "changePct": 0.327967563702547,
+      "display": "104.05",
+      "changePct": 0.040380555746466484,
       "changeBp": null
     },
     {
       "key": "wti",
       "label": "WTI crude",
       "labelZh": "紐約期油",
-      "display": "$83.08",
-      "changePct": -0.7170153823290337,
+      "display": "$83.31",
+      "changePct": 0.2768364497713449,
       "changeBp": null
     },
     {
@@ -154,24 +154,17 @@
   ],
   "overview": [
     "Indices: SPX +1.6% to 7,297.49 · COMP +2.3% to 24,129.50 · DJI +1.2% to 50,774.94 · RUT +1.7% to 2,750.30.",
-    "Drivers: Wall Street stages major comeback during Thanksgiving-shortened trading week.",
-    "Cross-asset: 10Y 4.94% (+9bp) · DXY 104.04 (+0.3%) · WTI $83.08 (-0.7%) · VIX 23.81 (-11.2%).",
+    "Drivers: no single macro catalyst dominated the session.",
+    "Cross-asset: 10Y 4.94% (+9bp) · DXY 104.05 (+0.0%) · WTI $83.31 (+0.3%) · VIX 23.81 (-11.2%).",
     "Tone: risk-on. The S&P 500 is +1.7% over five sessions and the AI complex rose in 23 of 23 names."
   ],
   "overviewZh": [
     "指數：標普500 +1.6% 至 7,297.49 · 納斯達克綜合 +2.3% 至 24,129.50 · 道瓊斯 +1.2% 至 50,774.94 · 羅素2000 +1.7% 至 2,750.30。",
-    "消息面：Wall Street stages major comeback during Thanksgiving-shortened trading week。",
-    "跨資產：10年期債息 4.94%（+9bp）· 美匯指數 104.04（+0.3%）· 紐約期油 $83.08（-0.7%）· VIX 23.81（-11.2%）。",
+    "消息面：本交易日未有單一主導因素。",
+    "跨資產：10年期債息 4.94%（+9bp）· 美匯指數 104.05（+0.0%）· 紐約期油 $83.31（+0.3%）· VIX 23.81（-11.2%）。",
     "市況：風險偏好。標普500 五個交易日升 1.7%；AI 板塊 23 隻中有 23 隻上升。"
   ],
-  "drivers": [
-    {
-      "text": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
-      "publisher": "Fox Business",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-stages-major-comeback-020010550.html",
-      "zh": "Wall Street stages major comeback during Thanksgiving-shortened trading week"
-    }
-  ],
+  "drivers": [],
   "movers": {
     "gainers": [
       {
@@ -180,10 +173,10 @@
         "price": 16.99,
         "changePct": 18.0681,
         "direction": "up",
-        "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
-        "reasonZh": "跟隨大市向上，暫無公司層面消息。",
-        "reasonUrl": "",
-        "publisher": ""
+        "reason": "XP (XP) Stock Jumps 19.5% Premarket Without Company News",
+        "reasonZh": "",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/xp-xp-stock-jumps-19-120021545.html",
+        "publisher": "GuruFocus.com"
       },
       {
         "sym": "SNDK",
@@ -191,10 +184,10 @@
         "price": 85.36,
         "changePct": 15.962505,
         "direction": "up",
-        "reason": "SanDisk Surges 16% as Memory Stocks Extend Their Rebound: Can SNDK Stock Blast Through $100 Before 2026 Ends?",
+        "reason": "SanDisk (SNDK) Just Unleashed Another Massive Rally",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/sandisk-surges-16-memory-stocks-180305228.html",
-        "publisher": "24/7 Wall St."
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-just-unleashed-another-061428326.html",
+        "publisher": "Insider Monkey"
       },
       {
         "sym": "COHR",
@@ -706,10 +699,10 @@
           646.9500122070312
         ],
         "direction": "up",
-        "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
-        "reasonZh": "跟隨大市向上，暫無公司層面消息。",
-        "reasonUrl": "",
-        "publisher": ""
+        "reason": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
+        "reasonZh": "",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/microns-dec-17-report-matters-005702936.html",
+        "publisher": "Motley Fool"
       },
       {
         "sym": "MRVL",
@@ -731,9 +724,9 @@
           140.5399932861328
         ],
         "direction": "up",
-        "reason": "Tradr to Launch Six New Leveraged ETFs",
+        "reason": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/options/articles/tradr-launch-six-leveraged-etfs-152233841.html",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/expect-markets-week-mrvl-okta-084135657.html",
         "publisher": "Stocktwits"
       },
       {
@@ -756,10 +749,10 @@
           316.9599914550781
         ],
         "direction": "up",
-        "reason": "Dell Soars 14% in a Week, Nvidia Up 20%, as Jensen Huang Returns. Dell’s Record Quarter Wasn’t Why",
+        "reason": "Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/dell-soars-14-week-nvidia-132027409.html",
-        "publisher": "TIKR"
+        "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/jensen-back-5-ai-stocks-173347195.html",
+        "publisher": "Insider Monkey"
       }
     ],
     "upCount": 23,
@@ -902,6 +895,6 @@
     "downCount": 2,
     "total": 31
   },
-  "brief": "US Market Recap — Friday, November 27, 2026\n\nUS markets are closed today (Saturday). Below is the last completed session.\n\nMarket overview\n- Indices: SPX +1.6% to 7,297.49 · COMP +2.3% to 24,129.50 · DJI +1.2% to 50,774.94 · RUT +1.7% to 2,750.30.\n- Drivers: Wall Street stages major comeback during Thanksgiving-shortened trading week.\n- Cross-asset: 10Y 4.94% (+9bp) · DXY 104.04 (+0.3%) · WTI $83.08 (-0.7%) · VIX 23.81 (-11.2%).\n- Tone: risk-on. The S&P 500 is +1.7% over five sessions and the AI complex rose in 23 of 23 names.\n\nHighlighted stocks\n- XP (+18.1%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- SNDK (+16.0%) — SanDisk Surges 16% as Memory Stocks Extend Their Rebound: Can SNDK Stock Blast Through $100 Before 2026 Ends?\n- COHR (+14.1%) — Coherent Corp. (COHR) Pulls Off a Jaw-Dropping Comeback\n- VRTX (-5.2%) — Vertex shares drop after FDA delays kidney drug decision\n- FRHC (-3.7%) — Binance lists Freedom Holding token as Turlov's crypto partnership deepens\n- BSP (-2.7%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nAI-related stocks\n- MU (+7.6%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- MRVL (+7.3%) — Tradr to Launch Six New Leveraged ETFs\n- DELL (+6.7%) — Dell Soars 14% in a Week, Nvidia Up 20%, as Jensen Huang Returns. Dell’s Record Quarter Wasn’t Why\n\nHong Kong market\n- Indices: HSI +2.1% to 22,694.77 · HSTECH +6.5% to 3,637.88 · HSCE +2.0% to 7,644.18.\n- Breadth: 29 of 31 focus stocks advanced; 2 declined.\n- 1347.HK (+20.7%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0981.HK (+16.4%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0939.HK (-2.9%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 0941.HK (-1.1%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
-  "briefZh": "美股收市摘要 — 2026年11月27日星期五\n\n今天美股休市（週六）。以下為對上一個交易日的總結。\n\n市場概覽\n- 指數：標普500 +1.6% 至 7,297.49 · 納斯達克綜合 +2.3% 至 24,129.50 · 道瓊斯 +1.2% 至 50,774.94 · 羅素2000 +1.7% 至 2,750.30。\n- 消息面：Wall Street stages major comeback during Thanksgiving-shortened trading week。\n- 跨資產：10年期債息 4.94%（+9bp）· 美匯指數 104.04（+0.3%）· 紐約期油 $83.08（-0.7%）· VIX 23.81（-11.2%）。\n- 市況：風險偏好。標普500 五個交易日升 1.7%；AI 板塊 23 隻中有 23 隻上升。\n\n重點股票\n- XP（+18.1%）— 跟隨大市向上，暫無公司層面消息。\n- SNDK（+16.0%）— SanDisk Surges 16% as Memory Stocks Extend Their Rebound: Can SNDK Stock Blast Through $100 Before 2026 Ends?\n- COHR（+14.1%）— Coherent Corp. (COHR) Pulls Off a Jaw-Dropping Comeback\n- VRTX（-5.2%）— Vertex shares drop after FDA delays kidney drug decision\n- FRHC（-3.7%）— Binance lists Freedom Holding token as Turlov's crypto partnership deepens\n- BSP（-2.7%）— 跟隨大市向下，暫無公司層面消息。\n\nAI 相關股票\n- MU（+7.6%）— 跟隨大市向上，暫無公司層面消息。\n- MRVL（+7.3%）— Tradr to Launch Six New Leveraged ETFs\n- DELL（+6.7%）— Dell Soars 14% in a Week, Nvidia Up 20%, as Jensen Huang Returns. Dell’s Record Quarter Wasn’t Why\n\n香港市場\n- 指數：恒生指數 +2.1% 至 22,694.77 · 恒生科技指數 +6.5% 至 3,637.88 · 國企指數 +2.0% 至 7,644.18。\n- 焦點股 31 隻中，29 隻上升、2 隻下跌。\n- 華虹半導體（+20.7%）— 跟隨大市向上，暫無公司層面消息。\n- 中芯國際（+16.4%）— 跟隨大市向上，暫無公司層面消息。\n- 建設銀行（-2.9%）— 跟隨大市向下，暫無公司層面消息。\n- 中國移動（-1.1%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
+  "brief": "US Market Recap — Friday, November 27, 2026\n\nUS markets are closed today (Sunday). Below is the last completed session.\n\nMarket overview\n- Indices: SPX +1.6% to 7,297.49 · COMP +2.3% to 24,129.50 · DJI +1.2% to 50,774.94 · RUT +1.7% to 2,750.30.\n- Drivers: no single macro catalyst dominated the session.\n- Cross-asset: 10Y 4.94% (+9bp) · DXY 104.05 (+0.0%) · WTI $83.31 (+0.3%) · VIX 23.81 (-11.2%).\n- Tone: risk-on. The S&P 500 is +1.7% over five sessions and the AI complex rose in 23 of 23 names.\n\nHighlighted stocks\n- XP (+18.1%) — XP (XP) Stock Jumps 19.5% Premarket Without Company News\n- SNDK (+16.0%) — SanDisk (SNDK) Just Unleashed Another Massive Rally\n- COHR (+14.1%) — Coherent Corp. (COHR) Pulls Off a Jaw-Dropping Comeback\n- VRTX (-5.2%) — Vertex shares drop after FDA delays kidney drug decision\n- FRHC (-3.7%) — Binance lists Freedom Holding token as Turlov's crypto partnership deepens\n- BSP (-2.7%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nAI-related stocks\n- MU (+7.6%) — Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter\n- MRVL (+7.3%) — What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More\n- DELL (+6.7%) — Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal\n\nHong Kong market\n- Indices: HSI +2.1% to 22,694.77 · HSTECH +6.5% to 3,637.88 · HSCE +2.0% to 7,644.18.\n- Breadth: 29 of 31 focus stocks advanced; 2 declined.\n- 1347.HK (+20.7%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0981.HK (+16.4%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0939.HK (-2.9%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 0941.HK (-1.1%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
+  "briefZh": "美股收市摘要 — 2026年11月27日星期五\n\n今天美股休市（週日）。以下為對上一個交易日的總結。\n\n市場概覽\n- 指數：標普500 +1.6% 至 7,297.49 · 納斯達克綜合 +2.3% 至 24,129.50 · 道瓊斯 +1.2% 至 50,774.94 · 羅素2000 +1.7% 至 2,750.30。\n- 消息面：本交易日未有單一主導因素。\n- 跨資產：10年期債息 4.94%（+9bp）· 美匯指數 104.05（+0.0%）· 紐約期油 $83.31（+0.3%）· VIX 23.81（-11.2%）。\n- 市況：風險偏好。標普500 五個交易日升 1.7%；AI 板塊 23 隻中有 23 隻上升。\n\n重點股票\n- XP（+18.1%）— XP (XP) Stock Jumps 19.5% Premarket Without Company News\n- SNDK（+16.0%）— SanDisk (SNDK) Just Unleashed Another Massive Rally\n- COHR（+14.1%）— Coherent Corp. (COHR) Pulls Off a Jaw-Dropping Comeback\n- VRTX（-5.2%）— Vertex shares drop after FDA delays kidney drug decision\n- FRHC（-3.7%）— Binance lists Freedom Holding token as Turlov's crypto partnership deepens\n- BSP（-2.7%）— 跟隨大市向下，暫無公司層面消息。\n\nAI 相關股票\n- MU（+7.6%）— Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter\n- MRVL（+7.3%）— What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More\n- DELL（+6.7%）— Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal\n\n香港市場\n- 指數：恒生指數 +2.1% 至 22,694.77 · 恒生科技指數 +6.5% 至 3,637.88 · 國企指數 +2.0% 至 7,644.18。\n- 焦點股 31 隻中，29 隻上升、2 隻下跌。\n- 華虹半導體（+20.7%）— 跟隨大市向上，暫無公司層面消息。\n- 中芯國際（+16.4%）— 跟隨大市向上，暫無公司層面消息。\n- 建設銀行（-2.9%）— 跟隨大市向下，暫無公司層面消息。\n- 中國移動（-1.1%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
 }
