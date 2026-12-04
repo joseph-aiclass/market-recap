@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T00:55:54.513Z",
-    "generatedAtHKT": "Thu, 03 Dec 2026, 08:55",
-    "todayET": "2026-12-02",
-    "todayHKT": "2026-12-03",
-    "weekdayET": "Wednesday",
-    "sessionDate": "2026-12-02",
-    "sessionLabel": "Wednesday, December 2, 2026",
-    "sessionLabelZh": "2026年12月2日星期三",
+    "generatedAt": "2026-12-04T01:11:58.581Z",
+    "generatedAtHKT": "Fri, 04 Dec 2026, 09:11",
+    "todayET": "2026-12-03",
+    "todayHKT": "2026-12-04",
+    "weekdayET": "Thursday",
+    "sessionDate": "2026-12-03",
+    "sessionLabel": "Thursday, December 3, 2026",
+    "sessionLabelZh": "2026年12月3日星期四",
     "sessionCloseET": "16:00 ET",
     "weekend": false,
     "note": "Latest completed US session.",
     "noteZh": "最新完成的美股交易日。",
-    "tone": "Cautiously negative",
-    "wordCount": 358,
-    "wordCountZh": 1302,
+    "tone": "Cautiously positive",
+    "wordCount": 367,
+    "wordCountZh": 1383,
     "failures": [],
     "failureCount": 0,
     "sources": [
@@ -38,11 +38,10 @@
       "name": "S&P 500",
       "nameZh": "標普500",
       "short": "SPX",
-      "price": 7401.26,
-      "changePct": -0.039712995461160805,
-      "weekChangePct": 2.7797170458681686,
+      "price": 7405.98,
+      "changePct": 0.06377582996981435,
+      "weekChangePct": 3.107434753516447,
       "spark": [
-        7323.6298828125,
         7175.830078125,
         6910.39013671875,
         7237.169921875,
@@ -51,7 +50,8 @@
         7297.490234375,
         7344.72998046875,
         7404.2001953125,
-        7401.259765625
+        7401.259765625,
+        7405.97998046875
       ]
     },
     {
@@ -59,11 +59,10 @@
       "name": "Nasdaq Composite",
       "nameZh": "納斯達克綜合",
       "short": "COMP",
-      "price": 24689.012,
-      "changePct": -0.44773723844125923,
-      "weekChangePct": 4.025833036252435,
+      "price": 24773.02,
+      "changePct": 0.3402719121686548,
+      "weekChangePct": 5.033616458525358,
       "spark": [
-        24429.880859375,
         23879.19921875,
         22617.73046875,
         24089.560546875,
@@ -72,7 +71,8 @@
         24129.5,
         24479.2109375,
         24800.05078125,
-        24689.01171875
+        24689.009765625,
+        24773.01953125
       ]
     },
     {
@@ -80,11 +80,10 @@
       "name": "Dow Jones",
       "nameZh": "道瓊斯",
       "short": "DJI",
-      "price": 51257.32,
-      "changePct": 0.63215885585306,
-      "weekChangePct": 2.476316083977026,
+      "price": 51156.87,
+      "changePct": -0.19597048409396578,
+      "weekChangePct": 1.9407426031392117,
       "spark": [
-        50198.171875,
         49097.05859375,
         48147.328125,
         49595.30859375,
@@ -93,7 +92,8 @@
         50774.94140625,
         50823.73046875,
         50935.328125,
-        51257.3203125
+        51257.3203125,
+        51156.87109375
       ]
     },
     {
@@ -101,11 +101,10 @@
       "name": "Russell 2000",
       "nameZh": "羅素2000",
       "short": "RUT",
-      "price": 2781.239,
-      "changePct": 0.5487572488155568,
-      "weekChangePct": 3.586637852882024,
+      "price": 2778.697,
+      "changePct": -0.09145046958122238,
+      "weekChangePct": 2.7601633466747044,
       "spark": [
-        2714.31005859375,
         2655.110107421875,
         2581.7900390625,
         2669.659912109375,
@@ -114,7 +113,8 @@
         2750.300048828125,
         2751.260009765625,
         2766.06005859375,
-        2781.239013671875
+        2781.239990234375,
+        2778.696533203125
       ]
     }
   ],
@@ -124,123 +124,129 @@
       "label": "US 10Y yield",
       "labelZh": "美國10年期債息",
       "display": "5.08%",
-      "changePct": 0.43529553620405004,
-      "changeBp": 2.200009918212853
+      "changePct": -0.000009393954647496372,
+      "changeBp": -0.00005136230472047032
     },
     {
       "key": "dxy",
       "label": "US Dollar (DXY)",
       "labelZh": "美匯指數",
-      "display": "104.85",
-      "changePct": 0.1203203296551214,
+      "display": "105.13",
+      "changePct": 0.2785267612447795,
       "changeBp": null
     },
     {
       "key": "wti",
       "label": "WTI crude",
       "labelZh": "紐約期油",
-      "display": "$87.15",
-      "changePct": 0.8563798546556756,
+      "display": "$84.50",
+      "changePct": -2.862395591351763,
       "changeBp": null
     },
     {
       "key": "vix",
       "label": "VIX",
       "labelZh": "波動率指數",
-      "display": "18.38",
-      "changePct": -4.569060527816637,
+      "display": "18.46",
+      "changePct": 0.4352553175128504,
       "changeBp": null
     }
   ],
   "overview": [
-    "Indices: SPX -0.0% to 7,401.26 · COMP -0.4% to 24,689.01 · DJI +0.6% to 51,257.32 · RUT +0.5% to 2,781.24.",
-    "Drivers: The Stock Market Just Ended Its Worst November Since 2008. History Says What the Next 12 Months Have Held..",
-    "Cross-asset: 10Y 5.08% (+2bp) · DXY 104.85 (+0.1%) · WTI $87.15 (+0.9%) · VIX 18.38 (-4.6%).",
-    "Tone: cautiously negative. The S&P 500 is +2.8% over five sessions and the AI complex fell in 15 of 23 names."
+    "Indices: SPX +0.1% to 7,405.98 · COMP +0.3% to 24,773.02 · DJI -0.2% to 51,156.87 · RUT -0.1% to 2,778.70.",
+    "Drivers: The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers; S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus.",
+    "Cross-asset: 10Y 5.08% (-0bp) · DXY 105.13 (+0.3%) · WTI $84.50 (-2.9%) · VIX 18.46 (+0.4%).",
+    "Tone: cautiously positive. The S&P 500 is +3.1% over five sessions and the AI complex fell in 15 of 23 names."
   ],
   "overviewZh": [
-    "指數：標普500 -0.0% 至 7,401.26 · 納斯達克綜合 -0.4% 至 24,689.01 · 道瓊斯 +0.6% 至 51,257.32 · 羅素2000 +0.5% 至 2,781.24。",
-    "消息面：The Stock Market Just Ended Its Worst November Since 2008. History Says What the Next 12 Months Have Held.。",
-    "跨資產：10年期債息 5.08%（+2bp）· 美匯指數 104.85（+0.1%）· 紐約期油 $87.15（+0.9%）· VIX 18.38（-4.6%）。",
-    "市況：審慎偏淡。標普500 五個交易日升 2.8%；AI 板塊 23 隻中有 8 隻上升。"
+    "指數：標普500 +0.1% 至 7,405.98 · 納斯達克綜合 +0.3% 至 24,773.02 · 道瓊斯 -0.2% 至 51,156.87 · 羅素2000 -0.1% 至 2,778.70。",
+    "消息面：The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers；S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus。",
+    "跨資產：10年期債息 5.08%（-0bp）· 美匯指數 105.13（+0.3%）· 紐約期油 $84.50（-2.9%）· VIX 18.46（+0.4%）。",
+    "市況：審慎向好。標普500 五個交易日升 3.1%；AI 板塊 23 隻中有 8 隻上升。"
   ],
   "drivers": [
     {
-      "text": "The Stock Market Just Ended Its Worst November Since 2008. History Says What the Next 12 Months Have Held.",
+      "text": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
       "publisher": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-just-ended-worst-221301522.html",
-      "zh": "The Stock Market Just Ended Its Worst November Since 2008. History Says What the Next 12 Months Have Held."
+      "url": "https://finance.yahoo.com/markets/stocks/articles/average-p-500-stock-6-222339008.html",
+      "zh": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers"
+    },
+    {
+      "text": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus",
+      "publisher": "Stocktwits",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-end-higher-230827147.html",
+      "zh": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus"
     }
   ],
   "movers": {
     "gainers": [
       {
-        "sym": "SMMT",
-        "name": "Summit Therapeutics",
-        "price": 27.69,
-        "changePct": 17.9302,
+        "sym": "NTSK",
+        "name": "Netskope",
+        "price": 37.03,
+        "changePct": 30.7556,
         "direction": "up",
-        "reason": "Summit Therapeutics (SMMT) Just Soared 15%. Is it Setting Up for a Pivotal Moment?",
+        "reason": "What Is Netskope (NTSK) Really Adding With Its New Cloud And AI Security Launch?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/summit-therapeutics-smmt-just-soared-020633559.html",
-        "publisher": "Insider Monkey"
+        "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/netskope-ntsk-really-adding-cloud-131554402.html",
+        "publisher": "Simply Wall St."
       },
       {
-        "sym": "ARGX",
-        "name": "argenx SE",
-        "price": 1145.67,
-        "changePct": 16.1019,
+        "sym": "QNT",
+        "name": "Quantinuum",
+        "price": 56.15,
+        "changePct": 27.6426,
         "direction": "up",
-        "reason": "Argenx’s Nerve Disorder Drug Hits Trial Goal. It Could Be the Biotech’s Next Blockbuster.",
+        "reason": "Quantum stocks surge as encryption risk fears grip crypto market",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/m/8fe0842d-3fba-3fac-9648-914dfe4e86d0/argenx%E2%80%99s-nerve-disorder-drug.html",
-        "publisher": "Barrons.com"
+        "reasonUrl": "https://finance.yahoo.com/markets/article/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html",
+        "publisher": "Yahoo Finance"
       },
       {
-        "sym": "GTLB",
-        "name": "GitLab",
-        "price": 53.71,
-        "changePct": 12.9073,
+        "sym": "IONQ",
+        "name": "IonQ",
+        "price": 34.64,
+        "changePct": 20.3195,
         "direction": "up",
-        "reason": "GitLab (GTLB) Q3 2027 Earnings Call Transcript",
+        "reason": "“Q-Day Is Coming Much Faster Than Predicted”: IonQ Is Still Down 23% in 2026. Has It Bottomed?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/gitlab-gtlb-q3-2027-earnings-172901708.html",
-        "publisher": "Motley Fool"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/q-day-coming-much-faster-223753877.html",
+        "publisher": "TIKR"
       }
     ],
     "losers": [
       {
-        "sym": "MDB",
-        "name": "MongoDB",
-        "price": 270.88,
-        "changePct": -19.381,
+        "sym": "DXCM",
+        "name": "DexCom",
+        "price": 71.54,
+        "changePct": -15.9243,
         "direction": "down",
-        "reason": "MongoDB Stock Price Falls as More Developers Let AI Pick Their Database",
+        "reason": "Baird Downgrades DexCom to Neutral From Outperform",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/mongodb-stock-price-falls-more-190744064.html",
-        "publisher": "Motley Fool"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/baird-downgrades-dexcom-neutral-outperform-151436984.html",
+        "publisher": "MT Newswires"
       },
       {
-        "sym": "SWKS",
-        "name": "Skyworks Solutions",
-        "price": 77.3,
-        "changePct": -8.35803,
+        "sym": "MSTR",
+        "name": "Strategy",
+        "price": 70.96,
+        "changePct": -15.4936,
         "direction": "down",
-        "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
-        "reasonZh": "跟隨大市向下，暫無公司層面消息。",
-        "reasonUrl": "",
-        "publisher": ""
-      },
-      {
-        "sym": "ALAB",
-        "name": "Astera Labs",
-        "price": 207.54,
-        "changePct": -8.30204,
-        "direction": "down",
-        "reason": "Amazon Trainium Deal Could Reshape The Case For Astera Labs Stock",
+        "reason": "Strategy (MSTR) Hit By Crypto And Index Pressure, Is It Now A Bargain?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/amazon-trainium-deal-could-reshape-151444527.html",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-hit-crypto-index-221342499.html",
         "publisher": "Simply Wall St."
+      },
+      {
+        "sym": "HRL",
+        "name": "Hormel Foods",
+        "price": 19.51,
+        "changePct": -11.5995,
+        "direction": "down",
+        "reason": "Hormel (HRL) Q4 2026 Earnings Call Transcript",
+        "reasonZh": "",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/hormel-hrl-q4-2026-earnings-202818731.html",
+        "publisher": "Motley Fool"
       }
     ]
   },
@@ -253,7 +259,7 @@
           {
             "sym": "MRVL",
             "name": "Marvell",
-            "price": 153.92,
+            "price": 161.45,
             "changePct": 0.16268627772426658,
             "spark": [
               145.5399932861328,
@@ -271,7 +277,7 @@
           {
             "sym": "AVGO",
             "name": "Broadcom",
-            "price": 340.36,
+            "price": 344.08,
             "changePct": -0.4387761259796008,
             "spark": [
               354.04998779296875,
@@ -289,7 +295,7 @@
           {
             "sym": "AMD",
             "name": "AMD",
-            "price": 457.75,
+            "price": 490.43,
             "changePct": -1.2831598124639965,
             "spark": [
               530.1400146484375,
@@ -307,7 +313,7 @@
           {
             "sym": "ASML",
             "name": "ASML",
-            "price": 1311.45,
+            "price": 1368.22,
             "changePct": -1.5797410002345247,
             "spark": [
               1395.27001953125,
@@ -325,7 +331,7 @@
           {
             "sym": "MU",
             "name": "Micron",
-            "price": 719.51,
+            "price": 761.1,
             "changePct": -1.6498547038274913,
             "spark": [
               705.27001953125,
@@ -343,7 +349,7 @@
           {
             "sym": "TSM",
             "name": "TSMC",
-            "price": 370.61,
+            "price": 376.05,
             "changePct": -2.0379630533388093,
             "spark": [
               362.6199951171875,
@@ -361,7 +367,7 @@
           {
             "sym": "ARM",
             "name": "Arm Holdings",
-            "price": 173.82,
+            "price": 179.63,
             "changePct": -3.1535483274205633,
             "spark": [
               182.75999450683594,
@@ -379,7 +385,7 @@
           {
             "sym": "NVDA",
             "name": "NVIDIA",
-            "price": 151.72,
+            "price": 150.57,
             "changePct": -3.159505333563839,
             "spark": [
               150.9600067138672,
@@ -403,7 +409,7 @@
           {
             "sym": "MSFT",
             "name": "Microsoft",
-            "price": 476.54,
+            "price": 467.11,
             "changePct": 0.22715204417904644,
             "spark": [
               508.2900085449219,
@@ -421,7 +427,7 @@
           {
             "sym": "AMZN",
             "name": "Amazon",
-            "price": 262.47,
+            "price": 258.78,
             "changePct": -0.003813534443020128,
             "spark": [
               267.739990234375,
@@ -439,7 +445,7 @@
           {
             "sym": "META",
             "name": "Meta Platforms",
-            "price": 646.3,
+            "price": 627.51,
             "changePct": -0.2577253554426506,
             "spark": [
               616.3800048828125,
@@ -457,7 +463,7 @@
           {
             "sym": "ORCL",
             "name": "Oracle",
-            "price": 107.19,
+            "price": 107.69,
             "changePct": -1.867619566815526,
             "spark": [
               113.88999938964844,
@@ -475,7 +481,7 @@
           {
             "sym": "GOOGL",
             "name": "Alphabet",
-            "price": 291.63,
+            "price": 291.71,
             "changePct": -2.7835208339585638,
             "spark": [
               282.44000244140625,
@@ -499,7 +505,7 @@
           {
             "sym": "CRWD",
             "name": "CrowdStrike",
-            "price": 239.25,
+            "price": 271.62,
             "changePct": 2.6956255081732827,
             "spark": [
               237.02999877929688,
@@ -517,7 +523,7 @@
           {
             "sym": "PLTR",
             "name": "Palantir",
-            "price": 183.84,
+            "price": 181.77,
             "changePct": 1.8222061647873211,
             "spark": [
               156.6699981689453,
@@ -535,7 +541,7 @@
           {
             "sym": "SNOW",
             "name": "Snowflake",
-            "price": 298.75,
+            "price": 283.61,
             "changePct": -0.3236357989965577,
             "spark": [
               279.6199951171875,
@@ -553,7 +559,7 @@
           {
             "sym": "NOW",
             "name": "ServiceNow",
-            "price": 90.04,
+            "price": 87.75,
             "changePct": -0.5961590909818293,
             "spark": [
               90.58999633789062,
@@ -571,7 +577,7 @@
           {
             "sym": "CRM",
             "name": "Salesforce",
-            "price": 192.37,
+            "price": 182.88,
             "changePct": -1.0900356399296207,
             "spark": [
               190.39999389648438,
@@ -595,7 +601,7 @@
           {
             "sym": "CEG",
             "name": "Constellation Energy",
-            "price": 261.14,
+            "price": 263.5,
             "changePct": 3.04226894822186,
             "spark": [
               262.739990234375,
@@ -613,7 +619,7 @@
           {
             "sym": "ANET",
             "name": "Arista Networks",
-            "price": 198.88,
+            "price": 201.15,
             "changePct": 1.6197425068713578,
             "spark": [
               193.94000244140625,
@@ -631,7 +637,7 @@
           {
             "sym": "DELL",
             "name": "Dell",
-            "price": 357.15,
+            "price": 376.18,
             "changePct": 1.1727667817714504,
             "spark": [
               313.1099853515625,
@@ -649,7 +655,7 @@
           {
             "sym": "VRT",
             "name": "Vertiv",
-            "price": 202.97,
+            "price": 205.54,
             "changePct": 0.15791134165157317,
             "spark": [
               194.47999572753906,
@@ -667,7 +673,7 @@
           {
             "sym": "SMCI",
             "name": "Super Micro",
-            "price": 25.58,
+            "price": 25.93,
             "changePct": -0.19508091571490693,
             "spark": [
               24.3700008392334,
@@ -691,7 +697,7 @@
         "name": "Constellation Energy",
         "category": "Power & data-center",
         "categoryZh": "電力及數據中心",
-        "price": 261.14,
+        "price": 263.5,
         "changePct": 3.04226894822186,
         "spark": [
           262.739990234375,
@@ -706,9 +712,9 @@
           261.1400146484375
         ],
         "direction": "up",
-        "reason": "Can CEG's Completed PJM Asset Sale Improve Financial Flexibility?",
+        "reason": "TTE to Expand German Solar Portfolio Through Enerparc Acquisition",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/energy/articles/cegs-completed-pjm-asset-sale-165100700.html",
+        "reasonUrl": "https://finance.yahoo.com/energy/articles/tte-expand-german-solar-portfolio-161200876.html",
         "publisher": "Zacks"
       },
       {
@@ -716,7 +722,7 @@
         "name": "CrowdStrike",
         "category": "AI software",
         "categoryZh": "AI 軟件",
-        "price": 239.25,
+        "price": 271.62,
         "changePct": 2.6956255081732827,
         "spark": [
           237.02999877929688,
@@ -731,17 +737,17 @@
           239.25
         ],
         "direction": "up",
-        "reason": "Citizens JMP Just Downgraded Zscaler, and It’s Not About Its 20% Revenue Growth",
+        "reason": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/citizens-jmp-just-downgraded-zscaler-140535558.html",
-        "publisher": "TIKR"
+        "reasonUrl": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html",
+        "publisher": "AFP"
       },
       {
         "sym": "PLTR",
         "name": "Palantir",
         "category": "AI software",
         "categoryZh": "AI 軟件",
-        "price": 183.84,
+        "price": 181.77,
         "changePct": 1.8222061647873211,
         "spark": [
           156.6699981689453,
@@ -766,7 +772,7 @@
         "name": "NVIDIA",
         "category": "Semiconductors",
         "categoryZh": "半導體",
-        "price": 151.72,
+        "price": 150.57,
         "changePct": -3.159505333563839,
         "spark": [
           150.9600067138672,
@@ -781,17 +787,17 @@
           151.72000122070312
         ],
         "direction": "down",
-        "reason": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+        "reason": "Argan Q3 Earnings Call Highlights",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html",
-        "publisher": "Investor's Business Daily"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/argan-q3-earnings-call-highlights-001428381.html",
+        "publisher": "MarketBeat"
       },
       {
         "sym": "ARM",
         "name": "Arm Holdings",
         "category": "Semiconductors",
         "categoryZh": "半導體",
-        "price": 173.82,
+        "price": 179.63,
         "changePct": -3.1535483274205633,
         "spark": [
           182.75999450683594,
@@ -806,9 +812,9 @@
           173.82000732421875
         ],
         "direction": "down",
-        "reason": "ARM Jumps 12.7% in 1 Week as AI Growth Meets Steep Valuation Risks",
+        "reason": "ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/arm-jumps-12-7-1-143200134.html",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/arms-annualized-contract-value-hits-165200912.html",
         "publisher": "Zacks"
       }
     ],
@@ -817,20 +823,19 @@
     "total": 23
   },
   "hk": {
-    "sessionDate": "2026-12-01",
-    "sessionLabel": "Tuesday, December 1, 2026",
-    "sessionLabelZh": "2026年12月1日星期二",
+    "sessionDate": "2026-12-02",
+    "sessionLabel": "Wednesday, December 2, 2026",
+    "sessionLabelZh": "2026年12月2日星期三",
     "indices": [
       {
         "sym": "^HSI",
         "name": "Hang Seng Index",
         "nameZh": "恒生指數",
         "short": "HSI",
-        "price": 22663.35,
-        "changePct": -0.4433549797357106,
-        "weekChangePct": 2.6158837972547033,
+        "price": 22536.62,
+        "changePct": -0.6032265049953467,
+        "weekChangePct": 3.174631401836492,
         "spark": [
-          23294.75,
           22841.619140625,
           22410.80078125,
           22383.740234375,
@@ -839,7 +844,8 @@
           22226.880859375,
           22694.76953125,
           22902.4296875,
-          22800.890625
+          22800.890625,
+          22663.349609375
         ]
       },
       {
@@ -847,12 +853,12 @@
         "name": "Hang Seng Tech",
         "nameZh": "恒生科技指數",
         "short": "HSTECH",
-        "price": 3540.35,
-        "changePct": -1.3024557647327795,
+        "price": 3517.81,
+        "changePct": -0.636660217210161,
         "weekChangePct": null,
         "spark": [
-          3587.07,
-          3540.35
+          3540.35,
+          3517.81
         ]
       },
       {
@@ -860,11 +866,10 @@
         "name": "Hang Seng China Enterprises",
         "nameZh": "國企指數",
         "short": "HSCE",
-        "price": 7605.91,
-        "changePct": -0.4168055163278672,
-        "weekChangePct": 3.0060782254000884,
+        "price": 7532.38,
+        "changePct": -0.9207172577748834,
+        "weekChangePct": 2.9921734854579274,
         "spark": [
-          7836.27001953125,
           7690.33984375,
           7554.3701171875,
           7527.97998046875,
@@ -873,18 +878,19 @@
           7493.33984375,
           7644.18017578125,
           7708.72021484375,
-          7676.58984375
+          7676.58984375,
+          7605.91015625
         ]
       }
     ],
     "movers": {
       "gainers": [
         {
-          "sym": "1347.HK",
-          "name": "Hua Hong Grace Semiconductor",
-          "nameZh": "華虹半導體",
-          "price": 78.9,
-          "changePct": 2.734372904524296,
+          "sym": "1299.HK",
+          "name": "AIA Group",
+          "nameZh": "友邦保險",
+          "price": 75.55,
+          "changePct": 2.301969685527405,
           "currency": "HKD",
           "direction": "up",
           "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
@@ -893,39 +899,39 @@
           "publisher": ""
         },
         {
-          "sym": "9888.HK",
-          "name": "Baidu,",
-          "nameZh": "百度集團",
-          "price": 65.05,
-          "changePct": 1.640629768371582,
+          "sym": "0992.HK",
+          "name": "Lenovo Group",
+          "nameZh": "聯想集團",
+          "price": 19.03,
+          "changePct": 1.169597166132097,
           "currency": "HKD",
           "direction": "up",
-          "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
-          "reasonZh": "跟隨大市向上，暫無公司層面消息。",
-          "reasonUrl": "",
-          "publisher": ""
+          "reason": "Letter AI Acquires The Enablement Squad, Investing in the Future of Enablement",
+          "reasonZh": "",
+          "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/letter-ai-acquires-enablement-squad-150000718.html",
+          "publisher": "PR Newswire"
         },
         {
-          "sym": "0981.HK",
-          "name": "Semiconductor Manufacturing International",
-          "nameZh": "中芯國際",
-          "price": 54.1,
-          "changePct": 1.5009366763823362,
+          "sym": "0005.HK",
+          "name": "HSBC Holdings plc",
+          "nameZh": "滙豐控股",
+          "price": 132.2,
+          "changePct": 1.0703317001685253,
           "currency": "HKD",
           "direction": "up",
-          "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
-          "reasonZh": "跟隨大市向上，暫無公司層面消息。",
-          "reasonUrl": "",
-          "publisher": ""
+          "reason": "Cemex Shares Rise After HSBC Upgrade",
+          "reasonZh": "",
+          "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/cemex-shares-rise-hsbc-upgrade-195158938.html",
+          "publisher": "MT Newswires"
         }
       ],
       "losers": [
         {
-          "sym": "1211.HK",
-          "name": "BYD Company",
-          "nameZh": "比亞迪股份",
-          "price": 55.75,
-          "changePct": -6.928216060371817,
+          "sym": "0939.HK",
+          "name": "China Construction Bank",
+          "nameZh": "建設銀行",
+          "price": 9.915,
+          "changePct": -4.11025323465295,
           "currency": "HKD",
           "direction": "down",
           "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
@@ -934,24 +940,24 @@
           "publisher": ""
         },
         {
-          "sym": "0175.HK",
-          "name": "Geely Automobile Holdings",
-          "nameZh": "吉利汽車",
-          "price": 12.31,
-          "changePct": -5.088664871425664,
+          "sym": "3690.HK",
+          "name": "Meituan",
+          "nameZh": "美團",
+          "price": 64.95,
+          "changePct": -2.3308316567786647,
           "currency": "HKD",
           "direction": "down",
-          "reason": "Philippine vehicle sales fall 8% in October",
-          "reasonZh": "",
-          "reasonUrl": "https://finance.yahoo.com/economy/articles/philippine-vehicle-sales-fall-8-173431526.html",
-          "publisher": "Just Auto"
+          "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
+          "reasonZh": "跟隨大市向下，暫無公司層面消息。",
+          "reasonUrl": "",
+          "publisher": ""
         },
         {
-          "sym": "2382.HK",
-          "name": "Sunny Optical Technology (Group) Company",
-          "nameZh": "舜宇光學科技",
-          "price": 65.7,
-          "changePct": -3.0973539955632456,
+          "sym": "2020.HK",
+          "name": "ANTA Sports Products",
+          "nameZh": "安踏體育",
+          "price": 80.45,
+          "changePct": -2.0693908046991116,
           "currency": "HKD",
           "direction": "down",
           "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
@@ -961,10 +967,10 @@
         }
       ]
     },
-    "upCount": 11,
-    "downCount": 20,
+    "upCount": 10,
+    "downCount": 21,
     "total": 31
   },
-  "brief": "US Market Recap — Wednesday, December 2, 2026\n\nMarket overview\n- Indices: SPX -0.0% to 7,401.26 · COMP -0.4% to 24,689.01 · DJI +0.6% to 51,257.32 · RUT +0.5% to 2,781.24.\n- Drivers: The Stock Market Just Ended Its Worst November Since 2008. History Says What the Next 12 Months Have Held..\n- Cross-asset: 10Y 5.08% (+2bp) · DXY 104.85 (+0.1%) · WTI $87.15 (+0.9%) · VIX 18.38 (-4.6%).\n- Tone: cautiously negative. The S&P 500 is +2.8% over five sessions and the AI complex fell in 15 of 23 names.\n\nHighlighted stocks\n- SMMT (+17.9%) — Summit Therapeutics (SMMT) Just Soared 15%. Is it Setting Up for a Pivotal Moment?\n- ARGX (+16.1%) — Argenx’s Nerve Disorder Drug Hits Trial Goal. It Could Be the Biotech’s Next Blockbuster.\n- GTLB (+12.9%) — GitLab (GTLB) Q3 2027 Earnings Call Transcript\n- MDB (-19.4%) — MongoDB Stock Price Falls as More Developers Let AI Pick Their Database\n- SWKS (-8.4%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- ALAB (-8.3%) — Amazon Trainium Deal Could Reshape The Case For Astera Labs Stock\n\nAI-related stocks\n- CEG (+3.0%) — Can CEG's Completed PJM Asset Sale Improve Financial Flexibility?\n- CRWD (+2.7%) — Citizens JMP Just Downgraded Zscaler, and It’s Not About Its 20% Revenue Growth\n- PLTR (+1.8%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- NVDA (-3.2%) — Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing\n- ARM (-3.2%) — ARM Jumps 12.7% in 1 Week as AI Growth Meets Steep Valuation Risks\n\nHong Kong market\n- Indices: HSI -0.4% to 22,663.35 · HSTECH -1.3% to 3,540.35 · HSCE -0.4% to 7,605.91.\n- Breadth: 11 of 31 focus stocks advanced; 20 declined.\n- 1347.HK (+2.7%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 9888.HK (+1.6%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 1211.HK (-6.9%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 0175.HK (-5.1%) — Philippine vehicle sales fall 8% in October\n\nNot financial advice.",
-  "briefZh": "美股收市摘要 — 2026年12月2日星期三\n\n市場概覽\n- 指數：標普500 -0.0% 至 7,401.26 · 納斯達克綜合 -0.4% 至 24,689.01 · 道瓊斯 +0.6% 至 51,257.32 · 羅素2000 +0.5% 至 2,781.24。\n- 消息面：The Stock Market Just Ended Its Worst November Since 2008. History Says What the Next 12 Months Have Held.。\n- 跨資產：10年期債息 5.08%（+2bp）· 美匯指數 104.85（+0.1%）· 紐約期油 $87.15（+0.9%）· VIX 18.38（-4.6%）。\n- 市況：審慎偏淡。標普500 五個交易日升 2.8%；AI 板塊 23 隻中有 8 隻上升。\n\n重點股票\n- SMMT（+17.9%）— Summit Therapeutics (SMMT) Just Soared 15%. Is it Setting Up for a Pivotal Moment?\n- ARGX（+16.1%）— Argenx’s Nerve Disorder Drug Hits Trial Goal. It Could Be the Biotech’s Next Blockbuster.\n- GTLB（+12.9%）— GitLab (GTLB) Q3 2027 Earnings Call Transcript\n- MDB（-19.4%）— MongoDB Stock Price Falls as More Developers Let AI Pick Their Database\n- SWKS（-8.4%）— 跟隨大市向下，暫無公司層面消息。\n- ALAB（-8.3%）— Amazon Trainium Deal Could Reshape The Case For Astera Labs Stock\n\nAI 相關股票\n- CEG（+3.0%）— Can CEG's Completed PJM Asset Sale Improve Financial Flexibility?\n- CRWD（+2.7%）— Citizens JMP Just Downgraded Zscaler, and It’s Not About Its 20% Revenue Growth\n- PLTR（+1.8%）— 跟隨大市向上，暫無公司層面消息。\n- NVDA（-3.2%）— Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing\n- ARM（-3.2%）— ARM Jumps 12.7% in 1 Week as AI Growth Meets Steep Valuation Risks\n\n香港市場\n- 指數：恒生指數 -0.4% 至 22,663.35 · 恒生科技指數 -1.3% 至 3,540.35 · 國企指數 -0.4% 至 7,605.91。\n- 焦點股 31 隻中，11 隻上升、20 隻下跌。\n- 華虹半導體（+2.7%）— 跟隨大市向上，暫無公司層面消息。\n- 百度集團（+1.6%）— 跟隨大市向上，暫無公司層面消息。\n- 比亞迪股份（-6.9%）— 跟隨大市向下，暫無公司層面消息。\n- 吉利汽車（-5.1%）— Philippine vehicle sales fall 8% in October\n\n以上不構成投資建議。"
+  "brief": "US Market Recap — Thursday, December 3, 2026\n\nMarket overview\n- Indices: SPX +0.1% to 7,405.98 · COMP +0.3% to 24,773.02 · DJI -0.2% to 51,156.87 · RUT -0.1% to 2,778.70.\n- Drivers: The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers; S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus.\n- Cross-asset: 10Y 5.08% (-0bp) · DXY 105.13 (+0.3%) · WTI $84.50 (-2.9%) · VIX 18.46 (+0.4%).\n- Tone: cautiously positive. The S&P 500 is +3.1% over five sessions and the AI complex fell in 15 of 23 names.\n\nHighlighted stocks\n- NTSK (+30.8%) — What Is Netskope (NTSK) Really Adding With Its New Cloud And AI Security Launch?\n- QNT (+27.6%) — Quantum stocks surge as encryption risk fears grip crypto market\n- IONQ (+20.3%) — “Q-Day Is Coming Much Faster Than Predicted”: IonQ Is Still Down 23% in 2026. Has It Bottomed?\n- DXCM (-15.9%) — Baird Downgrades DexCom to Neutral From Outperform\n- MSTR (-15.5%) — Strategy (MSTR) Hit By Crypto And Index Pressure, Is It Now A Bargain?\n- HRL (-11.6%) — Hormel (HRL) Q4 2026 Earnings Call Transcript\n\nAI-related stocks\n- CEG (+3.0%) — TTE to Expand German Solar Portfolio Through Enerparc Acquisition\n- CRWD (+2.7%) — Bitcoin slides after encryption alert, Nvidia dips as CEO grilled\n- PLTR (+1.8%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- NVDA (-3.2%) — Argan Q3 Earnings Call Highlights\n- ARM (-3.2%) — ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?\n\nHong Kong market\n- Indices: HSI -0.6% to 22,536.62 · HSTECH -0.6% to 3,517.81 · HSCE -0.9% to 7,532.38.\n- Breadth: 10 of 31 focus stocks advanced; 21 declined.\n- 1299.HK (+2.3%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0992.HK (+1.2%) — Letter AI Acquires The Enablement Squad, Investing in the Future of Enablement\n- 0939.HK (-4.1%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 3690.HK (-2.3%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
+  "briefZh": "美股收市摘要 — 2026年12月3日星期四\n\n市場概覽\n- 指數：標普500 +0.1% 至 7,405.98 · 納斯達克綜合 +0.3% 至 24,773.02 · 道瓊斯 -0.2% 至 51,156.87 · 羅素2000 -0.1% 至 2,778.70。\n- 消息面：The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers；S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus。\n- 跨資產：10年期債息 5.08%（-0bp）· 美匯指數 105.13（+0.3%）· 紐約期油 $84.50（-2.9%）· VIX 18.46（+0.4%）。\n- 市況：審慎向好。標普500 五個交易日升 3.1%；AI 板塊 23 隻中有 8 隻上升。\n\n重點股票\n- NTSK（+30.8%）— What Is Netskope (NTSK) Really Adding With Its New Cloud And AI Security Launch?\n- QNT（+27.6%）— Quantum stocks surge as encryption risk fears grip crypto market\n- IONQ（+20.3%）— “Q-Day Is Coming Much Faster Than Predicted”: IonQ Is Still Down 23% in 2026. Has It Bottomed?\n- DXCM（-15.9%）— Baird Downgrades DexCom to Neutral From Outperform\n- MSTR（-15.5%）— Strategy (MSTR) Hit By Crypto And Index Pressure, Is It Now A Bargain?\n- HRL（-11.6%）— Hormel (HRL) Q4 2026 Earnings Call Transcript\n\nAI 相關股票\n- CEG（+3.0%）— TTE to Expand German Solar Portfolio Through Enerparc Acquisition\n- CRWD（+2.7%）— Bitcoin slides after encryption alert, Nvidia dips as CEO grilled\n- PLTR（+1.8%）— 跟隨大市向上，暫無公司層面消息。\n- NVDA（-3.2%）— Argan Q3 Earnings Call Highlights\n- ARM（-3.2%）— ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?\n\n香港市場\n- 指數：恒生指數 -0.6% 至 22,536.62 · 恒生科技指數 -0.6% 至 3,517.81 · 國企指數 -0.9% 至 7,532.38。\n- 焦點股 31 隻中，10 隻上升、21 隻下跌。\n- 友邦保險（+2.3%）— 跟隨大市向上，暫無公司層面消息。\n- 聯想集團（+1.2%）— Letter AI Acquires The Enablement Squad, Investing in the Future of Enablement\n- 建設銀行（-4.1%）— 跟隨大市向下，暫無公司層面消息。\n- 美團（-2.3%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
 }
