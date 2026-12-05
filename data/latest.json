@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T23:51:19.022Z",
-    "generatedAtHKT": "Sat, 05 Dec 2026, 07:51",
-    "todayET": "2026-12-04",
-    "todayHKT": "2026-12-05",
-    "weekdayET": "Friday",
+    "generatedAt": "2026-12-05T23:40:21.919Z",
+    "generatedAtHKT": "Sun, 06 Dec 2026, 07:40",
+    "todayET": "2026-12-05",
+    "todayHKT": "2026-12-06",
+    "weekdayET": "Saturday",
     "sessionDate": "2026-12-04",
     "sessionLabel": "Friday, December 4, 2026",
     "sessionLabelZh": "2026年12月4日星期五",
     "sessionCloseET": "16:00 ET",
-    "weekend": false,
-    "note": "Latest completed US session.",
-    "noteZh": "最新完成的美股交易日。",
+    "weekend": true,
+    "note": "US markets are closed today (weekend). Showing the last completed session.",
+    "noteZh": "今天美股休市（週末），以下為對上一個交易日的總結。",
     "tone": "Risk-off",
-    "wordCount": 343,
-    "wordCountZh": 1272,
+    "wordCount": 344,
+    "wordCountZh": 1201,
     "failures": [],
     "failureCount": 0,
     "sources": [
@@ -101,9 +101,9 @@
       "name": "Russell 2000",
       "nameZh": "羅素2000",
       "short": "RUT",
-      "price": 2772.9048,
-      "changePct": -0.20855673939106367,
-      "weekChangePct": 0.8219007354399954,
+      "price": 2772.905,
+      "changePct": -0.208372230332321,
+      "weekChangePct": 0.8220871497596649,
       "spark": [
         2581.7900390625,
         2669.659912109375,
@@ -114,7 +114,7 @@
         2766.06005859375,
         2781.239990234375,
         2778.699951171875,
-        2772.90478515625
+        2772.909912109375
       ]
     }
   ],
@@ -124,23 +124,23 @@
       "label": "US 10Y yield",
       "labelZh": "美國10年期債息",
       "display": "5.02%",
-      "changePct": -1.0638277885202885,
-      "changeBp": -5.399991362304668
+      "changePct": -1.063837182474936,
+      "changeBp": -5.400021362304663
     },
     {
       "key": "dxy",
       "label": "US Dollar (DXY)",
       "labelZh": "美匯指數",
       "display": "104.95",
-      "changePct": -0.09044289782472736,
+      "changePct": -0.13328197679760567,
       "changeBp": null
     },
     {
       "key": "wti",
       "label": "WTI crude",
       "labelZh": "紐約期油",
-      "display": "$83.07",
-      "changePct": -1.5291618138858265,
+      "display": "$83.15",
+      "changePct": -1.4343279702681566,
       "changeBp": null
     },
     {
@@ -153,31 +153,18 @@
     }
   ],
   "overview": [
-    "Indices: SPX -1.5% to 7,297.07 · COMP -2.4% to 24,186.78 · DJI -0.8% to 50,760.79 · RUT -0.2% to 2,772.90.",
-    "Drivers: U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh; The Stock Market Is 1 Month Away From Doing Something It Has Never Done Since 1928..",
-    "Cross-asset: 10Y 5.02% (-5bp) · DXY 104.95 (-0.1%) · WTI $83.07 (-1.5%) · VIX 21.67 (+17.4%).",
+    "Indices: SPX -1.5% to 7,297.07 · COMP -2.4% to 24,186.78 · DJI -0.8% to 50,760.79 · RUT -0.2% to 2,772.91.",
+    "Drivers: no single macro catalyst dominated the session.",
+    "Cross-asset: 10Y 5.02% (-5bp) · DXY 104.95 (-0.1%) · WTI $83.15 (-1.4%) · VIX 21.67 (+17.4%).",
     "Tone: risk-off. The S&P 500 is -0.0% over five sessions and the AI complex fell in 22 of 23 names."
   ],
   "overviewZh": [
-    "指數：標普500 -1.5% 至 7,297.07 · 納斯達克綜合 -2.4% 至 24,186.78 · 道瓊斯 -0.8% 至 50,760.79 · 羅素2000 -0.2% 至 2,772.90。",
-    "消息面：U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh；The Stock Market Is 1 Month Away From Doing Something It Has Never Done Since 1928.。",
-    "跨資產：10年期債息 5.02%（-5bp）· 美匯指數 104.95（-0.1%）· 紐約期油 $83.07（-1.5%）· VIX 21.67（+17.4%）。",
+    "指數：標普500 -1.5% 至 7,297.07 · 納斯達克綜合 -2.4% 至 24,186.78 · 道瓊斯 -0.8% 至 50,760.79 · 羅素2000 -0.2% 至 2,772.91。",
+    "消息面：本交易日未有單一主導因素。",
+    "跨資產：10年期債息 5.02%（-5bp）· 美匯指數 104.95（-0.1%）· 紐約期油 $83.15（-1.4%）· VIX 21.67（+17.4%）。",
     "市況：避險。標普500 五個交易日跌 0.0%；AI 板塊 23 隻中有 1 隻上升。"
   ],
-  "drivers": [
-    {
-      "text": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
-      "publisher": "The Wall Street Journal",
-      "url": "https://finance.yahoo.com/m/f8f8bf82-4360-3b1c-8d29-5eb263eed7fb/u.s.-stocks-slide-as-openai.html",
-      "zh": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh"
-    },
-    {
-      "text": "The Stock Market Is 1 Month Away From Doing Something It Has Never Done Since 1928.",
-      "publisher": "Motley Fool",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-1-month-away-215040601.html",
-      "zh": "The Stock Market Is 1 Month Away From Doing Something It Has Never Done Since 1928."
-    }
-  ],
+  "drivers": [],
   "movers": {
     "gainers": [
       {
@@ -186,16 +173,16 @@
         "price": 31.89,
         "changePct": 19.9774,
         "direction": "up",
-        "reason": "Earnings Calendar Spotlight On SailPoint As Security Software Stocks Shine",
+        "reason": "SentinelOne Stocks Jump 14.82% After Record Margin and Raised Outlook",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/m/2deb38d7-b0ab-39c6-a54e-e799478e082e/earnings-calendar-spotlight.html",
-        "publisher": "Investor's Business Daily"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-stocks-jump-14-82-183130009.html",
+        "publisher": "GuruFocus.com"
       },
       {
         "sym": "DOCU",
         "name": "DocuSign",
         "price": 88.28,
-        "changePct": 15.067776,
+        "changePct": 15.0678,
         "direction": "up",
         "reason": "Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?",
         "reasonZh": "",
@@ -208,10 +195,10 @@
         "price": 178.25,
         "changePct": 8.30599,
         "direction": "up",
-        "reason": "Cybersecurity Stocks Surge: What's Driving the Positivity?",
+        "reason": "Fortinet Shares Rise After Scotiabank Upgrade",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-surge-whats-driving-151500004.html",
-        "publisher": "Zacks"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/fortinet-shares-rise-scotiabank-upgrade-192424977.html",
+        "publisher": "MT Newswires"
       }
     ],
     "losers": [
@@ -219,34 +206,34 @@
         "sym": "FRHC",
         "name": "Freedom Holdings",
         "price": 131.01,
-        "changePct": -25.401438,
+        "changePct": -25.4014,
         "direction": "down",
-        "reason": "Freedom Holding shares plunge as SEC charges company and CEO with fraud",
+        "reason": "Freedom Holding Stock Just Crashed 25% After an SEC Lawsuit. Here's What Shareholders Need to Know",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/freedom-holding-shares-plunge-sec-142235895.html",
-        "publisher": "Investing.com"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/freedom-holding-stock-just-crashed-203500863.html",
+        "publisher": "Motley Fool"
       },
       {
         "sym": "CBRS",
         "name": "Cerebras Systems",
         "price": 105.36,
-        "changePct": -17.706785,
+        "changePct": -17.7068,
         "direction": "down",
-        "reason": "Nvidia stock drops amid renewed AI trade jitters",
+        "reason": "SpaceX Falls 5% as OpenAI’s Stalled Revenue Drags AI Compute Stocks Lower",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/technology/article/nvidia-stock-drops-amid-renewed-ai-trade-jitters-145428155.html",
-        "publisher": "Yahoo Finance"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/spacex-falls-5-openai-stalled-162819340.html",
+        "publisher": "TIKR"
       },
       {
         "sym": "CRWV",
         "name": "CoreWeave",
         "price": 47.94,
-        "changePct": -12.229953,
+        "changePct": -12.23,
         "direction": "down",
-        "reason": "Sector Update: Tech Stocks Fall Friday Afternoon",
+        "reason": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-friday-182526549.html",
-        "publisher": "MT Newswires"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/openai-reportedly-20-behind-revenue-221746894.html",
+        "publisher": "Motley Fool"
       }
     ]
   },
@@ -762,10 +749,10 @@
           97.5199966430664
         ],
         "direction": "down",
-        "reason": "Oracle Stock Just Closed Below $100 for the First Time Since 2023. Here's the 1 Number to Watch During Earnings on Dec. 14",
+        "reason": "Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-just-closed-below-220635955.html",
-        "publisher": "Motley Fool"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/cerebras-12-week-nvidia-deal-115350310.html",
+        "publisher": "TIKR"
       }
     ],
     "upCount": 1,
@@ -773,9 +760,9 @@
     "total": 23
   },
   "hk": {
-    "sessionDate": "2026-12-03",
-    "sessionLabel": "Thursday, December 3, 2026",
-    "sessionLabelZh": "2026年12月3日星期四",
+    "sessionDate": "2026-12-04",
+    "sessionLabel": "Friday, December 4, 2026",
+    "sessionLabelZh": "2026年12月4日星期五",
     "indices": [
       {
         "sym": "^HSI",
@@ -783,10 +770,9 @@
         "nameZh": "恒生指數",
         "short": "HSI",
         "price": 22272.52,
-        "changePct": -0.5591868410200762,
-        "weekChangePct": 1.3935301278197754,
+        "changePct": -1.1718688048418469,
+        "weekChangePct": -1.8605608636764304,
         "spark": [
-          22410.80078125,
           22383.740234375,
           22219.650390625,
           21966.009765625,
@@ -795,7 +781,8 @@
           22902.4296875,
           22800.890625,
           22663.349609375,
-          22536.619140625
+          22536.619140625,
+          22272.51953125
         ]
       },
       {
@@ -817,10 +804,9 @@
         "nameZh": "國企指數",
         "short": "HSCE",
         "price": 7459.12,
-        "changePct": -0.9667518012565268,
-        "weekChangePct": 0.5209965099215674,
+        "changePct": -0.9725978610314767,
+        "weekChangePct": -2.420927481276125,
         "spark": [
-          7554.3701171875,
           7527.97998046875,
           7452.56005859375,
           7384.93994140625,
@@ -829,7 +815,8 @@
           7708.72021484375,
           7676.58984375,
           7605.91015625,
-          7532.3798828125
+          7532.3798828125,
+          7459.1201171875
         ]
       }
     ],
@@ -921,6 +908,6 @@
     "downCount": 25,
     "total": 31
   },
-  "brief": "US Market Recap — Friday, December 4, 2026\n\nMarket overview\n- Indices: SPX -1.5% to 7,297.07 · COMP -2.4% to 24,186.78 · DJI -0.8% to 50,760.79 · RUT -0.2% to 2,772.90.\n- Drivers: U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh; The Stock Market Is 1 Month Away From Doing Something It Has Never Done Since 1928..\n- Cross-asset: 10Y 5.02% (-5bp) · DXY 104.95 (-0.1%) · WTI $83.07 (-1.5%) · VIX 21.67 (+17.4%).\n- Tone: risk-off. The S&P 500 is -0.0% over five sessions and the AI complex fell in 22 of 23 names.\n\nHighlighted stocks\n- S (+20.0%) — Earnings Calendar Spotlight On SailPoint As Security Software Stocks Shine\n- DOCU (+15.1%) — Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?\n- FTNT (+8.3%) — Cybersecurity Stocks Surge: What's Driving the Positivity?\n- FRHC (-25.4%) — Freedom Holding shares plunge as SEC charges company and CEO with fraud\n- CBRS (-17.7%) — Nvidia stock drops amid renewed AI trade jitters\n- CRWV (-12.2%) — Sector Update: Tech Stocks Fall Friday Afternoon\n\nAI-related stocks\n- SNOW (+3.4%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- ARM (-10.2%) — Arm Sinks 9% as OpenAI’s Revenue Stalls Near $50 Billion, Nearly 20% Below Target\n- ORCL (-9.4%) — Oracle Stock Just Closed Below $100 for the First Time Since 2023. Here's the 1 Number to Watch During Earnings on Dec. 14\n\nHong Kong market\n- Indices: HSI -0.6% to 22,272.52 · HSTECH -1.4% to 3,469.14 · HSCE -1.0% to 7,459.12.\n- Breadth: 6 of 31 focus stocks advanced; 25 declined.\n- 0939.HK (+1.3%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 2020.HK (+0.2%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0981.HK (-4.5%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 9888.HK (-3.8%) — AI Spending Has Yet to Deliver Big Profit Gains for Most Companies, Baidu CEO Says. He Warns It Could Become a Bubble\n\nNot financial advice.",
-  "briefZh": "美股收市摘要 — 2026年12月4日星期五\n\n市場概覽\n- 指數：標普500 -1.5% 至 7,297.07 · 納斯達克綜合 -2.4% 至 24,186.78 · 道瓊斯 -0.8% 至 50,760.79 · 羅素2000 -0.2% 至 2,772.90。\n- 消息面：U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh；The Stock Market Is 1 Month Away From Doing Something It Has Never Done Since 1928.。\n- 跨資產：10年期債息 5.02%（-5bp）· 美匯指數 104.95（-0.1%）· 紐約期油 $83.07（-1.5%）· VIX 21.67（+17.4%）。\n- 市況：避險。標普500 五個交易日跌 0.0%；AI 板塊 23 隻中有 1 隻上升。\n\n重點股票\n- S（+20.0%）— Earnings Calendar Spotlight On SailPoint As Security Software Stocks Shine\n- DOCU（+15.1%）— Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?\n- FTNT（+8.3%）— Cybersecurity Stocks Surge: What's Driving the Positivity?\n- FRHC（-25.4%）— Freedom Holding shares plunge as SEC charges company and CEO with fraud\n- CBRS（-17.7%）— Nvidia stock drops amid renewed AI trade jitters\n- CRWV（-12.2%）— Sector Update: Tech Stocks Fall Friday Afternoon\n\nAI 相關股票\n- SNOW（+3.4%）— 跟隨大市向上，暫無公司層面消息。\n- ARM（-10.2%）— Arm Sinks 9% as OpenAI’s Revenue Stalls Near $50 Billion, Nearly 20% Below Target\n- ORCL（-9.4%）— Oracle Stock Just Closed Below $100 for the First Time Since 2023. Here's the 1 Number to Watch During Earnings on Dec. 14\n\n香港市場\n- 指數：恒生指數 -0.6% 至 22,272.52 · 恒生科技指數 -1.4% 至 3,469.14 · 國企指數 -1.0% 至 7,459.12。\n- 焦點股 31 隻中，6 隻上升、25 隻下跌。\n- 建設銀行（+1.3%）— 跟隨大市向上，暫無公司層面消息。\n- 安踏體育（+0.2%）— 跟隨大市向上，暫無公司層面消息。\n- 中芯國際（-4.5%）— 跟隨大市向下，暫無公司層面消息。\n- 百度集團（-3.8%）— AI Spending Has Yet to Deliver Big Profit Gains for Most Companies, Baidu CEO Says. He Warns It Could Become a Bubble\n\n以上不構成投資建議。"
+  "brief": "US Market Recap — Friday, December 4, 2026\n\nUS markets are closed today (Saturday). Below is the last completed session.\n\nMarket overview\n- Indices: SPX -1.5% to 7,297.07 · COMP -2.4% to 24,186.78 · DJI -0.8% to 50,760.79 · RUT -0.2% to 2,772.91.\n- Drivers: no single macro catalyst dominated the session.\n- Cross-asset: 10Y 5.02% (-5bp) · DXY 104.95 (-0.1%) · WTI $83.15 (-1.4%) · VIX 21.67 (+17.4%).\n- Tone: risk-off. The S&P 500 is -0.0% over five sessions and the AI complex fell in 22 of 23 names.\n\nHighlighted stocks\n- S (+20.0%) — SentinelOne Stocks Jump 14.82% After Record Margin and Raised Outlook\n- DOCU (+15.1%) — Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?\n- FTNT (+8.3%) — Fortinet Shares Rise After Scotiabank Upgrade\n- FRHC (-25.4%) — Freedom Holding Stock Just Crashed 25% After an SEC Lawsuit. Here's What Shareholders Need to Know\n- CBRS (-17.7%) — SpaceX Falls 5% as OpenAI’s Stalled Revenue Drags AI Compute Stocks Lower\n- CRWV (-12.2%) — OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.\n\nAI-related stocks\n- SNOW (+3.4%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- ARM (-10.2%) — Arm Sinks 9% as OpenAI’s Revenue Stalls Near $50 Billion, Nearly 20% Below Target\n- ORCL (-9.4%) — Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?\n\nHong Kong market\n- Indices: HSI -1.2% to 22,272.52 · HSTECH -1.4% to 3,469.14 · HSCE -1.0% to 7,459.12.\n- Breadth: 6 of 31 focus stocks advanced; 25 declined.\n- 0939.HK (+1.3%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 2020.HK (+0.2%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0981.HK (-4.5%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 9888.HK (-3.8%) — AI Spending Has Yet to Deliver Big Profit Gains for Most Companies, Baidu CEO Says. He Warns It Could Become a Bubble\n\nNot financial advice.",
+  "briefZh": "美股收市摘要 — 2026年12月4日星期五\n\n今天美股休市（週六）。以下為對上一個交易日的總結。\n\n市場概覽\n- 指數：標普500 -1.5% 至 7,297.07 · 納斯達克綜合 -2.4% 至 24,186.78 · 道瓊斯 -0.8% 至 50,760.79 · 羅素2000 -0.2% 至 2,772.91。\n- 消息面：本交易日未有單一主導因素。\n- 跨資產：10年期債息 5.02%（-5bp）· 美匯指數 104.95（-0.1%）· 紐約期油 $83.15（-1.4%）· VIX 21.67（+17.4%）。\n- 市況：避險。標普500 五個交易日跌 0.0%；AI 板塊 23 隻中有 1 隻上升。\n\n重點股票\n- S（+20.0%）— SentinelOne Stocks Jump 14.82% After Record Margin and Raised Outlook\n- DOCU（+15.1%）— Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?\n- FTNT（+8.3%）— Fortinet Shares Rise After Scotiabank Upgrade\n- FRHC（-25.4%）— Freedom Holding Stock Just Crashed 25% After an SEC Lawsuit. Here's What Shareholders Need to Know\n- CBRS（-17.7%）— SpaceX Falls 5% as OpenAI’s Stalled Revenue Drags AI Compute Stocks Lower\n- CRWV（-12.2%）— OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.\n\nAI 相關股票\n- SNOW（+3.4%）— 跟隨大市向上，暫無公司層面消息。\n- ARM（-10.2%）— Arm Sinks 9% as OpenAI’s Revenue Stalls Near $50 Billion, Nearly 20% Below Target\n- ORCL（-9.4%）— Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?\n\n香港市場\n- 指數：恒生指數 -1.2% 至 22,272.52 · 恒生科技指數 -1.4% 至 3,469.14 · 國企指數 -1.0% 至 7,459.12。\n- 焦點股 31 隻中，6 隻上升、25 隻下跌。\n- 建設銀行（+1.3%）— 跟隨大市向上，暫無公司層面消息。\n- 安踏體育（+0.2%）— 跟隨大市向上，暫無公司層面消息。\n- 中芯國際（-4.5%）— 跟隨大市向下，暫無公司層面消息。\n- 百度集團（-3.8%）— AI Spending Has Yet to Deliver Big Profit Gains for Most Companies, Baidu CEO Says. He Warns It Could Become a Bubble\n\n以上不構成投資建議。"
 }
