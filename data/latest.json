@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T23:40:21.919Z",
-    "generatedAtHKT": "Sun, 06 Dec 2026, 07:40",
-    "todayET": "2026-12-05",
-    "todayHKT": "2026-12-06",
-    "weekdayET": "Saturday",
+    "generatedAt": "2026-12-06T23:41:28.041Z",
+    "generatedAtHKT": "Mon, 07 Dec 2026, 07:41",
+    "todayET": "2026-12-06",
+    "todayHKT": "2026-12-07",
+    "weekdayET": "Sunday",
     "sessionDate": "2026-12-04",
     "sessionLabel": "Friday, December 4, 2026",
     "sessionLabelZh": "2026年12月4日星期五",
@@ -13,8 +13,8 @@
     "note": "US markets are closed today (weekend). Showing the last completed session.",
     "noteZh": "今天美股休市（週末），以下為對上一個交易日的總結。",
     "tone": "Risk-off",
-    "wordCount": 344,
-    "wordCountZh": 1201,
+    "wordCount": 343,
+    "wordCountZh": 1203,
     "failures": [],
     "failureCount": 0,
     "sources": [
@@ -131,16 +131,16 @@
       "key": "dxy",
       "label": "US Dollar (DXY)",
       "labelZh": "美匯指數",
-      "display": "104.95",
-      "changePct": -0.13328197679760567,
+      "display": "104.98",
+      "changePct": 0.08007591283814008,
       "changeBp": null
     },
     {
       "key": "wti",
       "label": "WTI crude",
       "labelZh": "紐約期油",
-      "display": "$83.15",
-      "changePct": -1.4343279702681566,
+      "display": "$82.99",
+      "changePct": -0.19242773201822994,
       "changeBp": null
     },
     {
@@ -155,13 +155,13 @@
   "overview": [
     "Indices: SPX -1.5% to 7,297.07 · COMP -2.4% to 24,186.78 · DJI -0.8% to 50,760.79 · RUT -0.2% to 2,772.91.",
     "Drivers: no single macro catalyst dominated the session.",
-    "Cross-asset: 10Y 5.02% (-5bp) · DXY 104.95 (-0.1%) · WTI $83.15 (-1.4%) · VIX 21.67 (+17.4%).",
+    "Cross-asset: 10Y 5.02% (-5bp) · DXY 104.98 (+0.1%) · WTI $82.99 (-0.2%) · VIX 21.67 (+17.4%).",
     "Tone: risk-off. The S&P 500 is -0.0% over five sessions and the AI complex fell in 22 of 23 names."
   ],
   "overviewZh": [
     "指數：標普500 -1.5% 至 7,297.07 · 納斯達克綜合 -2.4% 至 24,186.78 · 道瓊斯 -0.8% 至 50,760.79 · 羅素2000 -0.2% 至 2,772.91。",
     "消息面：本交易日未有單一主導因素。",
-    "跨資產：10年期債息 5.02%（-5bp）· 美匯指數 104.95（-0.1%）· 紐約期油 $83.15（-1.4%）· VIX 21.67（+17.4%）。",
+    "跨資產：10年期債息 5.02%（-5bp）· 美匯指數 104.98（+0.1%）· 紐約期油 $82.99（-0.2%）· VIX 21.67（+17.4%）。",
     "市況：避險。標普500 五個交易日跌 0.0%；AI 板塊 23 隻中有 1 隻上升。"
   ],
   "drivers": [],
@@ -173,16 +173,16 @@
         "price": 31.89,
         "changePct": 19.9774,
         "direction": "up",
-        "reason": "SentinelOne Stocks Jump 14.82% After Record Margin and Raised Outlook",
+        "reason": "SentinelOne earnings analysis: questions answered and next catalysts",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-stocks-jump-14-82-183130009.html",
-        "publisher": "GuruFocus.com"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-earnings-analysis-questions-answered-204901069.html",
+        "publisher": "Investing.com"
       },
       {
         "sym": "DOCU",
         "name": "DocuSign",
         "price": 88.28,
-        "changePct": 15.0678,
+        "changePct": 15.067776,
         "direction": "up",
         "reason": "Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?",
         "reasonZh": "",
@@ -206,7 +206,7 @@
         "sym": "FRHC",
         "name": "Freedom Holdings",
         "price": 131.01,
-        "changePct": -25.4014,
+        "changePct": -25.401438,
         "direction": "down",
         "reason": "Freedom Holding Stock Just Crashed 25% After an SEC Lawsuit. Here's What Shareholders Need to Know",
         "reasonZh": "",
@@ -217,23 +217,23 @@
         "sym": "CBRS",
         "name": "Cerebras Systems",
         "price": 105.36,
-        "changePct": -17.7068,
+        "changePct": -17.706785,
         "direction": "down",
-        "reason": "SpaceX Falls 5% as OpenAI’s Stalled Revenue Drags AI Compute Stocks Lower",
+        "reason": "Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/spacex-falls-5-openai-stalled-162819340.html",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/cerebras-12-week-nvidia-deal-115350310.html",
         "publisher": "TIKR"
       },
       {
         "sym": "CRWV",
         "name": "CoreWeave",
         "price": 47.94,
-        "changePct": -12.23,
+        "changePct": -12.229953,
         "direction": "down",
-        "reason": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
+        "reason": "CoreWeave’s $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/openai-reportedly-20-behind-revenue-221746894.html",
-        "publisher": "Motley Fool"
+        "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/coreweave-132-5-billion-backlog-130026215.html",
+        "publisher": "Insider Monkey"
       }
     ]
   },
@@ -724,9 +724,9 @@
           161.38999938964844
         ],
         "direction": "down",
-        "reason": "Arm Sinks 9% as OpenAI’s Revenue Stalls Near $50 Billion, Nearly 20% Below Target",
+        "reason": "Arm Is the Real Loser in OpenAI’s Revenue Stall. SoftBank Has Pledged 72% of Arm",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/arm-sinks-9-openai-revenue-171341031.html",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/arm-real-loser-openai-revenue-053242701.html",
         "publisher": "TIKR"
       },
       {
@@ -749,9 +749,9 @@
           97.5199966430664
         ],
         "direction": "down",
-        "reason": "Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?",
+        "reason": "Blue Owl Is the Real Loser in OpenAI’s Revenue Stall. Here’s the Number That Matters",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/cerebras-12-week-nvidia-deal-115350310.html",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/blue-owl-real-loser-openai-080057922.html",
         "publisher": "TIKR"
       }
     ],
@@ -908,6 +908,6 @@
     "downCount": 25,
     "total": 31
   },
-  "brief": "US Market Recap — Friday, December 4, 2026\n\nUS markets are closed today (Saturday). Below is the last completed session.\n\nMarket overview\n- Indices: SPX -1.5% to 7,297.07 · COMP -2.4% to 24,186.78 · DJI -0.8% to 50,760.79 · RUT -0.2% to 2,772.91.\n- Drivers: no single macro catalyst dominated the session.\n- Cross-asset: 10Y 5.02% (-5bp) · DXY 104.95 (-0.1%) · WTI $83.15 (-1.4%) · VIX 21.67 (+17.4%).\n- Tone: risk-off. The S&P 500 is -0.0% over five sessions and the AI complex fell in 22 of 23 names.\n\nHighlighted stocks\n- S (+20.0%) — SentinelOne Stocks Jump 14.82% After Record Margin and Raised Outlook\n- DOCU (+15.1%) — Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?\n- FTNT (+8.3%) — Fortinet Shares Rise After Scotiabank Upgrade\n- FRHC (-25.4%) — Freedom Holding Stock Just Crashed 25% After an SEC Lawsuit. Here's What Shareholders Need to Know\n- CBRS (-17.7%) — SpaceX Falls 5% as OpenAI’s Stalled Revenue Drags AI Compute Stocks Lower\n- CRWV (-12.2%) — OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.\n\nAI-related stocks\n- SNOW (+3.4%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- ARM (-10.2%) — Arm Sinks 9% as OpenAI’s Revenue Stalls Near $50 Billion, Nearly 20% Below Target\n- ORCL (-9.4%) — Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?\n\nHong Kong market\n- Indices: HSI -1.2% to 22,272.52 · HSTECH -1.4% to 3,469.14 · HSCE -1.0% to 7,459.12.\n- Breadth: 6 of 31 focus stocks advanced; 25 declined.\n- 0939.HK (+1.3%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 2020.HK (+0.2%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0981.HK (-4.5%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 9888.HK (-3.8%) — AI Spending Has Yet to Deliver Big Profit Gains for Most Companies, Baidu CEO Says. He Warns It Could Become a Bubble\n\nNot financial advice.",
-  "briefZh": "美股收市摘要 — 2026年12月4日星期五\n\n今天美股休市（週六）。以下為對上一個交易日的總結。\n\n市場概覽\n- 指數：標普500 -1.5% 至 7,297.07 · 納斯達克綜合 -2.4% 至 24,186.78 · 道瓊斯 -0.8% 至 50,760.79 · 羅素2000 -0.2% 至 2,772.91。\n- 消息面：本交易日未有單一主導因素。\n- 跨資產：10年期債息 5.02%（-5bp）· 美匯指數 104.95（-0.1%）· 紐約期油 $83.15（-1.4%）· VIX 21.67（+17.4%）。\n- 市況：避險。標普500 五個交易日跌 0.0%；AI 板塊 23 隻中有 1 隻上升。\n\n重點股票\n- S（+20.0%）— SentinelOne Stocks Jump 14.82% After Record Margin and Raised Outlook\n- DOCU（+15.1%）— Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?\n- FTNT（+8.3%）— Fortinet Shares Rise After Scotiabank Upgrade\n- FRHC（-25.4%）— Freedom Holding Stock Just Crashed 25% After an SEC Lawsuit. Here's What Shareholders Need to Know\n- CBRS（-17.7%）— SpaceX Falls 5% as OpenAI’s Stalled Revenue Drags AI Compute Stocks Lower\n- CRWV（-12.2%）— OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.\n\nAI 相關股票\n- SNOW（+3.4%）— 跟隨大市向上，暫無公司層面消息。\n- ARM（-10.2%）— Arm Sinks 9% as OpenAI’s Revenue Stalls Near $50 Billion, Nearly 20% Below Target\n- ORCL（-9.4%）— Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?\n\n香港市場\n- 指數：恒生指數 -1.2% 至 22,272.52 · 恒生科技指數 -1.4% 至 3,469.14 · 國企指數 -1.0% 至 7,459.12。\n- 焦點股 31 隻中，6 隻上升、25 隻下跌。\n- 建設銀行（+1.3%）— 跟隨大市向上，暫無公司層面消息。\n- 安踏體育（+0.2%）— 跟隨大市向上，暫無公司層面消息。\n- 中芯國際（-4.5%）— 跟隨大市向下，暫無公司層面消息。\n- 百度集團（-3.8%）— AI Spending Has Yet to Deliver Big Profit Gains for Most Companies, Baidu CEO Says. He Warns It Could Become a Bubble\n\n以上不構成投資建議。"
+  "brief": "US Market Recap — Friday, December 4, 2026\n\nUS markets are closed today (Sunday). Below is the last completed session.\n\nMarket overview\n- Indices: SPX -1.5% to 7,297.07 · COMP -2.4% to 24,186.78 · DJI -0.8% to 50,760.79 · RUT -0.2% to 2,772.91.\n- Drivers: no single macro catalyst dominated the session.\n- Cross-asset: 10Y 5.02% (-5bp) · DXY 104.98 (+0.1%) · WTI $82.99 (-0.2%) · VIX 21.67 (+17.4%).\n- Tone: risk-off. The S&P 500 is -0.0% over five sessions and the AI complex fell in 22 of 23 names.\n\nHighlighted stocks\n- S (+20.0%) — SentinelOne earnings analysis: questions answered and next catalysts\n- DOCU (+15.1%) — Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?\n- FTNT (+8.3%) — Fortinet Shares Rise After Scotiabank Upgrade\n- FRHC (-25.4%) — Freedom Holding Stock Just Crashed 25% After an SEC Lawsuit. Here's What Shareholders Need to Know\n- CBRS (-17.7%) — Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?\n- CRWV (-12.2%) — CoreWeave’s $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings\n\nAI-related stocks\n- SNOW (+3.4%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- ARM (-10.2%) — Arm Is the Real Loser in OpenAI’s Revenue Stall. SoftBank Has Pledged 72% of Arm\n- ORCL (-9.4%) — Blue Owl Is the Real Loser in OpenAI’s Revenue Stall. Here’s the Number That Matters\n\nHong Kong market\n- Indices: HSI -1.2% to 22,272.52 · HSTECH -1.4% to 3,469.14 · HSCE -1.0% to 7,459.12.\n- Breadth: 6 of 31 focus stocks advanced; 25 declined.\n- 0939.HK (+1.3%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 2020.HK (+0.2%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0981.HK (-4.5%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 9888.HK (-3.8%) — AI Spending Has Yet to Deliver Big Profit Gains for Most Companies, Baidu CEO Says. He Warns It Could Become a Bubble\n\nNot financial advice.",
+  "briefZh": "美股收市摘要 — 2026年12月4日星期五\n\n今天美股休市（週日）。以下為對上一個交易日的總結。\n\n市場概覽\n- 指數：標普500 -1.5% 至 7,297.07 · 納斯達克綜合 -2.4% 至 24,186.78 · 道瓊斯 -0.8% 至 50,760.79 · 羅素2000 -0.2% 至 2,772.91。\n- 消息面：本交易日未有單一主導因素。\n- 跨資產：10年期債息 5.02%（-5bp）· 美匯指數 104.98（+0.1%）· 紐約期油 $82.99（-0.2%）· VIX 21.67（+17.4%）。\n- 市況：避險。標普500 五個交易日跌 0.0%；AI 板塊 23 隻中有 1 隻上升。\n\n重點股票\n- S（+20.0%）— SentinelOne earnings analysis: questions answered and next catalysts\n- DOCU（+15.1%）— Buy the Spike in Docusign (DOCU) Stock After Strong Q3 Earnings?\n- FTNT（+8.3%）— Fortinet Shares Rise After Scotiabank Upgrade\n- FRHC（-25.4%）— Freedom Holding Stock Just Crashed 25% After an SEC Lawsuit. Here's What Shareholders Need to Know\n- CBRS（-17.7%）— Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?\n- CRWV（-12.2%）— CoreWeave’s $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings\n\nAI 相關股票\n- SNOW（+3.4%）— 跟隨大市向上，暫無公司層面消息。\n- ARM（-10.2%）— Arm Is the Real Loser in OpenAI’s Revenue Stall. SoftBank Has Pledged 72% of Arm\n- ORCL（-9.4%）— Blue Owl Is the Real Loser in OpenAI’s Revenue Stall. Here’s the Number That Matters\n\n香港市場\n- 指數：恒生指數 -1.2% 至 22,272.52 · 恒生科技指數 -1.4% 至 3,469.14 · 國企指數 -1.0% 至 7,459.12。\n- 焦點股 31 隻中，6 隻上升、25 隻下跌。\n- 建設銀行（+1.3%）— 跟隨大市向上，暫無公司層面消息。\n- 安踏體育（+0.2%）— 跟隨大市向上，暫無公司層面消息。\n- 中芯國際（-4.5%）— 跟隨大市向下，暫無公司層面消息。\n- 百度集團（-3.8%）— AI Spending Has Yet to Deliver Big Profit Gains for Most Companies, Baidu CEO Says. He Warns It Could Become a Bubble\n\n以上不構成投資建議。"
 }
