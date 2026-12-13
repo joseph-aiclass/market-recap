@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T12:14:07.224Z",
-    "generatedAtHKT": "Sat, 12 Dec 2026, 20:14",
-    "todayET": "2026-12-12",
-    "todayHKT": "2026-12-12",
-    "weekdayET": "Saturday",
+    "generatedAt": "2026-12-13T09:56:03.767Z",
+    "generatedAtHKT": "Sun, 13 Dec 2026, 17:56",
+    "todayET": "2026-12-13",
+    "todayHKT": "2026-12-13",
+    "weekdayET": "Sunday",
     "sessionDate": "2026-12-11",
     "sessionLabel": "Friday, December 11, 2026",
     "sessionLabelZh": "2026年12月11日星期五",
@@ -13,8 +13,8 @@
     "note": "US markets are closed today (weekend). Showing the last completed session.",
     "noteZh": "今天美股休市（週末），以下為對上一個交易日的總結。",
     "tone": "Cautiously positive",
-    "wordCount": 408,
-    "wordCountZh": 1624,
+    "wordCount": 423,
+    "wordCountZh": 1638,
     "failures": [],
     "failureCount": 0,
     "sources": [
@@ -154,13 +154,13 @@
   ],
   "overview": [
     "Indices: SPX +0.3% to 7,066.17 · COMP +1.1% to 23,587.96 · DJI -0.3% to 48,993.88 · RUT -0.3% to 2,646.16.",
-    "Drivers: US stocks end mostly higher and bonds gain as oil drops; Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know.",
+    "Drivers: US stocks end mostly higher and bonds gain as oil drops.",
     "Cross-asset: 10Y 4.88% (-5bp) · DXY 105.49 (-0.2%) · WTI $77.20 (-5.8%) · VIX 23.25 (-11.4%).",
     "Tone: cautiously positive. The S&P 500 is -3.2% over five sessions and the AI complex rose in 13 of 23 names."
   ],
   "overviewZh": [
     "指數：標普500 +0.3% 至 7,066.17 · 納斯達克綜合 +1.1% 至 23,587.96 · 道瓊斯 -0.3% 至 48,993.88 · 羅素2000 -0.3% 至 2,646.16。",
-    "消息面：US stocks end mostly higher and bonds gain as oil drops；Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know。",
+    "消息面：US stocks end mostly higher and bonds gain as oil drops。",
     "跨資產：10年期債息 4.88%（-5bp）· 美匯指數 105.49（-0.2%）· 紐約期油 $77.20（-5.8%）· VIX 23.25（-11.4%）。",
     "市況：審慎向好。標普500 五個交易日跌 3.2%；AI 板塊 23 隻中有 13 隻上升。"
   ],
@@ -170,12 +170,6 @@
       "publisher": "Reuters",
       "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html",
       "zh": "US stocks end mostly higher and bonds gain as oil drops"
-    },
-    {
-      "text": "Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ralph-lauren-rl-beats-stock-221503920.html",
-      "zh": "Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know"
     }
   ],
   "movers": {
@@ -197,10 +191,10 @@
         "price": 161.28,
         "changePct": 10.314639,
         "direction": "up",
-        "reason": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
+        "reason": "Holiday Sales Surge Could Change The Case For Shopify Stock",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/shopify-soars-10-jpmorgan-top-213539388.html",
-        "publisher": "TIKR"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-surge-could-change-151050345.html",
+        "publisher": "Simply Wall St."
       },
       {
         "sym": "LTM",
@@ -221,10 +215,10 @@
         "price": 20.8,
         "changePct": -17.5585,
         "direction": "down",
-        "reason": "GameStop Sinks on Planned Stock Offering. EBay Is the Prize It Wants.",
+        "reason": "GME Stock On Track For Worst Day In 18 Months: Dilution Selloff Follows Fundraising Plan Ives Says Could Force eBay Talks",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/m/e6b00f1b-f23d-3225-acfe-a0339d7bbc6a/gamestop-sinks-on-planned.html",
-        "publisher": "Barrons.com"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/gme-stock-track-worst-day-194430539.html",
+        "publisher": "Stocktwits"
       },
       {
         "sym": "DELL",
@@ -232,10 +226,10 @@
         "price": 300.8,
         "changePct": -8.84572,
         "direction": "down",
-        "reason": "Dell Stock Is Plunging After Crushing Earnings and Raising Guidance. That May Be the Problem.",
+        "reason": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/dell-stock-plunging-crushing-earnings-183551830.html",
-        "publisher": "Barchart"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/almost-80-more-cuts-came-194418582.html",
+        "publisher": "TIKR"
       },
       {
         "sym": "PFG",
@@ -243,10 +237,10 @@
         "price": 89.64,
         "changePct": -8.633168,
         "direction": "down",
-        "reason": "Principal Financial Stock Slides as Outage Drags On",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/m/59aef7d2-80cf-3877-87e8-776029aaab2b/principal-financial-stock.html",
-        "publisher": "The Wall Street Journal"
+        "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
+        "reasonZh": "跟隨大市向下，暫無公司層面消息。",
+        "reasonUrl": "",
+        "publisher": ""
       }
     ]
   },
@@ -712,10 +706,10 @@
           350.79998779296875
         ],
         "direction": "up",
-        "reason": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
+        "reason": "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html",
-        "publisher": "Insider Monkey"
+        "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-really-building-ai-011011585.html",
+        "publisher": "Simply Wall St."
       },
       {
         "sym": "MU",
@@ -737,10 +731,10 @@
           756.75
         ],
         "direction": "up",
-        "reason": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+        "reason": "What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings, Fed Speeches, PPI And More",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html",
-        "publisher": "Investor's Business Daily"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/expect-markets-week-orcl-mu-093858795.html",
+        "publisher": "Stocktwits"
       },
       {
         "sym": "META",
@@ -762,10 +756,10 @@
           687.3400268554688
         ],
         "direction": "up",
-        "reason": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+        "reason": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html",
-        "publisher": "Investor's Business Daily"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html",
+        "publisher": "24/7 Wall St."
       },
       {
         "sym": "DELL",
@@ -787,10 +781,10 @@
           300.79998779296875
         ],
         "direction": "down",
-        "reason": "Dell Stock Is Plunging After Crushing Earnings and Raising Guidance. That May Be the Problem.",
+        "reason": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/dell-stock-plunging-crushing-earnings-183551830.html",
-        "publisher": "Barchart"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/almost-80-more-cuts-came-194418582.html",
+        "publisher": "TIKR"
       },
       {
         "sym": "NOW",
@@ -906,10 +900,10 @@
           "changePct": 6.12546350683234,
           "currency": "HKD",
           "direction": "up",
-          "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
-          "reasonZh": "跟隨大市向上，暫無公司層面消息。",
-          "reasonUrl": "",
-          "publisher": ""
+          "reason": "Meituan’s Billionaire Founder Just Sold $20 Million of Li Auto Stock",
+          "reasonZh": "",
+          "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/meituan-billionaire-founder-just-sold-120237669.html",
+          "publisher": "24/7 Wall St."
         },
         {
           "sym": "1024.HK",
@@ -971,6 +965,6 @@
     "downCount": 22,
     "total": 31
   },
-  "brief": "US Market Recap — Friday, December 11, 2026\n\nUS markets are closed today (Saturday). Below is the last completed session.\n\nMarket overview\n- Indices: SPX +0.3% to 7,066.17 · COMP +1.1% to 23,587.96 · DJI -0.3% to 48,993.88 · RUT -0.3% to 2,646.16.\n- Drivers: US stocks end mostly higher and bonds gain as oil drops; Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know.\n- Cross-asset: 10Y 4.88% (-5bp) · DXY 105.49 (-0.2%) · WTI $77.20 (-5.8%) · VIX 23.25 (-11.4%).\n- Tone: cautiously positive. The S&P 500 is -3.2% over five sessions and the AI complex rose in 13 of 23 names.\n\nHighlighted stocks\n- UAL (+10.8%) — US Equity Markets Mixed Amid Drop in Crude Oil Prices\n- SHOP (+10.3%) — Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts\n- LTM (+9.8%) — LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks\n- GME (-17.6%) — GameStop Sinks on Planned Stock Offering. EBay Is the Prize It Wants.\n- DELL (-8.8%) — Dell Stock Is Plunging After Crushing Earnings and Raising Guidance. That May Be the Problem.\n- PFG (-8.6%) — Principal Financial Stock Slides as Outage Drags On\n\nAI-related stocks\n- AVGO (+8.7%) — Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons\n- MU (+6.6%) — Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due\n- META (+5.9%) — Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due\n- DELL (-8.8%) — Dell Stock Is Plunging After Crushing Earnings and Raising Guidance. That May Be the Problem.\n- NOW (-5.5%) — ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments\n\nHong Kong market\n- Indices: HSI -0.9% to 22,227.41 · HSTECH +0.3% to 3,560.25 · HSCE -0.1% to 7,533.42.\n- Breadth: 9 of 31 focus stocks advanced; 22 declined.\n- 0175.HK (+7.5%) — /C O R R E C T I O N - Geely Auto Canada/\n- 3690.HK (+6.1%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0992.HK (-8.2%) — Generative AI Server Market Forecast to Grow from $79.81 Billion (2026) to $204.75 Billion by 2030, Profiling NVIDIA, Dell Technologies, Super Micro Computer, Lenovo & 19 Other Key Players\n- 0669.HK (-6.5%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
-  "briefZh": "美股收市摘要 — 2026年12月11日星期五\n\n今天美股休市（週六）。以下為對上一個交易日的總結。\n\n市場概覽\n- 指數：標普500 +0.3% 至 7,066.17 · 納斯達克綜合 +1.1% 至 23,587.96 · 道瓊斯 -0.3% 至 48,993.88 · 羅素2000 -0.3% 至 2,646.16。\n- 消息面：US stocks end mostly higher and bonds gain as oil drops；Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know。\n- 跨資產：10年期債息 4.88%（-5bp）· 美匯指數 105.49（-0.2%）· 紐約期油 $77.20（-5.8%）· VIX 23.25（-11.4%）。\n- 市況：審慎向好。標普500 五個交易日跌 3.2%；AI 板塊 23 隻中有 13 隻上升。\n\n重點股票\n- UAL（+10.8%）— US Equity Markets Mixed Amid Drop in Crude Oil Prices\n- SHOP（+10.3%）— Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts\n- LTM（+9.8%）— LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks\n- GME（-17.6%）— GameStop Sinks on Planned Stock Offering. EBay Is the Prize It Wants.\n- DELL（-8.8%）— Dell Stock Is Plunging After Crushing Earnings and Raising Guidance. That May Be the Problem.\n- PFG（-8.6%）— Principal Financial Stock Slides as Outage Drags On\n\nAI 相關股票\n- AVGO（+8.7%）— Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons\n- MU（+6.6%）— Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due\n- META（+5.9%）— Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due\n- DELL（-8.8%）— Dell Stock Is Plunging After Crushing Earnings and Raising Guidance. That May Be the Problem.\n- NOW（-5.5%）— ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments\n\n香港市場\n- 指數：恒生指數 -0.9% 至 22,227.41 · 恒生科技指數 +0.3% 至 3,560.25 · 國企指數 -0.1% 至 7,533.42。\n- 焦點股 31 隻中，9 隻上升、22 隻下跌。\n- 吉利汽車（+7.5%）— /C O R R E C T I O N - Geely Auto Canada/\n- 美團（+6.1%）— 跟隨大市向上，暫無公司層面消息。\n- 聯想集團（-8.2%）— Generative AI Server Market Forecast to Grow from $79.81 Billion (2026) to $204.75 Billion by 2030, Profiling NVIDIA, Dell Technologies, Super Micro Computer, Lenovo & 19 Other Key Players\n- 創科實業（-6.5%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
+  "brief": "US Market Recap — Friday, December 11, 2026\n\nUS markets are closed today (Sunday). Below is the last completed session.\n\nMarket overview\n- Indices: SPX +0.3% to 7,066.17 · COMP +1.1% to 23,587.96 · DJI -0.3% to 48,993.88 · RUT -0.3% to 2,646.16.\n- Drivers: US stocks end mostly higher and bonds gain as oil drops.\n- Cross-asset: 10Y 4.88% (-5bp) · DXY 105.49 (-0.2%) · WTI $77.20 (-5.8%) · VIX 23.25 (-11.4%).\n- Tone: cautiously positive. The S&P 500 is -3.2% over five sessions and the AI complex rose in 13 of 23 names.\n\nHighlighted stocks\n- UAL (+10.8%) — US Equity Markets Mixed Amid Drop in Crude Oil Prices\n- SHOP (+10.3%) — Holiday Sales Surge Could Change The Case For Shopify Stock\n- LTM (+9.8%) — LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks\n- GME (-17.6%) — GME Stock On Track For Worst Day In 18 Months: Dilution Selloff Follows Fundraising Plan Ives Says Could Force eBay Talks\n- DELL (-8.8%) — “Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade\n- PFG (-8.6%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nAI-related stocks\n- AVGO (+8.7%) — What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?\n- MU (+6.6%) — What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings, Fed Speeches, PPI And More\n- META (+5.9%) — Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?\n- DELL (-8.8%) — “Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade\n- NOW (-5.5%) — ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments\n\nHong Kong market\n- Indices: HSI -0.9% to 22,227.41 · HSTECH +0.3% to 3,560.25 · HSCE -0.1% to 7,533.42.\n- Breadth: 9 of 31 focus stocks advanced; 22 declined.\n- 0175.HK (+7.5%) — /C O R R E C T I O N - Geely Auto Canada/\n- 3690.HK (+6.1%) — Meituan’s Billionaire Founder Just Sold $20 Million of Li Auto Stock\n- 0992.HK (-8.2%) — Generative AI Server Market Forecast to Grow from $79.81 Billion (2026) to $204.75 Billion by 2030, Profiling NVIDIA, Dell Technologies, Super Micro Computer, Lenovo & 19 Other Key Players\n- 0669.HK (-6.5%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
+  "briefZh": "美股收市摘要 — 2026年12月11日星期五\n\n今天美股休市（週日）。以下為對上一個交易日的總結。\n\n市場概覽\n- 指數：標普500 +0.3% 至 7,066.17 · 納斯達克綜合 +1.1% 至 23,587.96 · 道瓊斯 -0.3% 至 48,993.88 · 羅素2000 -0.3% 至 2,646.16。\n- 消息面：US stocks end mostly higher and bonds gain as oil drops。\n- 跨資產：10年期債息 4.88%（-5bp）· 美匯指數 105.49（-0.2%）· 紐約期油 $77.20（-5.8%）· VIX 23.25（-11.4%）。\n- 市況：審慎向好。標普500 五個交易日跌 3.2%；AI 板塊 23 隻中有 13 隻上升。\n\n重點股票\n- UAL（+10.8%）— US Equity Markets Mixed Amid Drop in Crude Oil Prices\n- SHOP（+10.3%）— Holiday Sales Surge Could Change The Case For Shopify Stock\n- LTM（+9.8%）— LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks\n- GME（-17.6%）— GME Stock On Track For Worst Day In 18 Months: Dilution Selloff Follows Fundraising Plan Ives Says Could Force eBay Talks\n- DELL（-8.8%）— “Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade\n- PFG（-8.6%）— 跟隨大市向下，暫無公司層面消息。\n\nAI 相關股票\n- AVGO（+8.7%）— What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?\n- MU（+6.6%）— What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings, Fed Speeches, PPI And More\n- META（+5.9%）— Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?\n- DELL（-8.8%）— “Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade\n- NOW（-5.5%）— ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments\n\n香港市場\n- 指數：恒生指數 -0.9% 至 22,227.41 · 恒生科技指數 +0.3% 至 3,560.25 · 國企指數 -0.1% 至 7,533.42。\n- 焦點股 31 隻中，9 隻上升、22 隻下跌。\n- 吉利汽車（+7.5%）— /C O R R E C T I O N - Geely Auto Canada/\n- 美團（+6.1%）— Meituan’s Billionaire Founder Just Sold $20 Million of Li Auto Stock\n- 聯想集團（-8.2%）— Generative AI Server Market Forecast to Grow from $79.81 Billion (2026) to $204.75 Billion by 2030, Profiling NVIDIA, Dell Technologies, Super Micro Computer, Lenovo & 19 Other Key Players\n- 創科實業（-6.5%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
 }
