@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T09:56:03.767Z",
-    "generatedAtHKT": "Sun, 13 Dec 2026, 17:56",
-    "todayET": "2026-12-13",
-    "todayHKT": "2026-12-13",
-    "weekdayET": "Sunday",
+    "generatedAt": "2026-12-14T10:35:28.720Z",
+    "generatedAtHKT": "Mon, 14 Dec 2026, 18:35",
+    "todayET": "2026-12-14",
+    "todayHKT": "2026-12-14",
+    "weekdayET": "Monday",
     "sessionDate": "2026-12-11",
     "sessionLabel": "Friday, December 11, 2026",
     "sessionLabelZh": "2026年12月11日星期五",
     "sessionCloseET": "16:00 ET",
-    "weekend": true,
-    "note": "US markets are closed today (weekend). Showing the last completed session.",
-    "noteZh": "今天美股休市（週末），以下為對上一個交易日的總結。",
+    "weekend": false,
+    "note": "US markets are closed today. Showing the last completed session.",
+    "noteZh": "今天美股休市，以下為對上一個交易日的總結。",
     "tone": "Cautiously positive",
-    "wordCount": 423,
-    "wordCountZh": 1638,
+    "wordCount": 349,
+    "wordCountZh": 1017,
     "failures": [],
     "failureCount": 0,
     "sources": [
@@ -131,47 +131,40 @@
       "key": "dxy",
       "label": "US Dollar (DXY)",
       "labelZh": "美匯指數",
-      "display": "105.49",
-      "changePct": -0.15141103008163848,
+      "display": "105.75",
+      "changePct": 0.2255700479420364,
       "changeBp": null
     },
     {
       "key": "wti",
       "label": "WTI crude",
       "labelZh": "紐約期油",
-      "display": "$77.20",
-      "changePct": -5.7502215886799934,
+      "display": "$78.30",
+      "changePct": 1.4248784287557825,
       "changeBp": null
     },
     {
       "key": "vix",
       "label": "VIX",
       "labelZh": "波動率指數",
-      "display": "23.25",
-      "changePct": -11.361035433637134,
+      "display": "23.52",
+      "changePct": 1.1612922914566504,
       "changeBp": null
     }
   ],
   "overview": [
     "Indices: SPX +0.3% to 7,066.17 · COMP +1.1% to 23,587.96 · DJI -0.3% to 48,993.88 · RUT -0.3% to 2,646.16.",
-    "Drivers: US stocks end mostly higher and bonds gain as oil drops.",
-    "Cross-asset: 10Y 4.88% (-5bp) · DXY 105.49 (-0.2%) · WTI $77.20 (-5.8%) · VIX 23.25 (-11.4%).",
+    "Drivers: no single macro catalyst dominated the session.",
+    "Cross-asset: 10Y 4.88% (-5bp) · DXY 105.75 (+0.2%) · WTI $78.30 (+1.4%) · VIX 23.52 (+1.2%).",
     "Tone: cautiously positive. The S&P 500 is -3.2% over five sessions and the AI complex rose in 13 of 23 names."
   ],
   "overviewZh": [
     "指數：標普500 +0.3% 至 7,066.17 · 納斯達克綜合 +1.1% 至 23,587.96 · 道瓊斯 -0.3% 至 48,993.88 · 羅素2000 -0.3% 至 2,646.16。",
-    "消息面：US stocks end mostly higher and bonds gain as oil drops。",
-    "跨資產：10年期債息 4.88%（-5bp）· 美匯指數 105.49（-0.2%）· 紐約期油 $77.20（-5.8%）· VIX 23.25（-11.4%）。",
+    "消息面：本交易日未有單一主導因素。",
+    "跨資產：10年期債息 4.88%（-5bp）· 美匯指數 105.75（+0.2%）· 紐約期油 $78.30（+1.4%）· VIX 23.52（+1.2%）。",
     "市況：審慎向好。標普500 五個交易日跌 3.2%；AI 板塊 23 隻中有 13 隻上升。"
   ],
-  "drivers": [
-    {
-      "text": "US stocks end mostly higher and bonds gain as oil drops",
-      "publisher": "Reuters",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html",
-      "zh": "US stocks end mostly higher and bonds gain as oil drops"
-    }
-  ],
+  "drivers": [],
   "movers": {
     "gainers": [
       {
@@ -215,10 +208,10 @@
         "price": 20.8,
         "changePct": -17.5585,
         "direction": "down",
-        "reason": "GME Stock On Track For Worst Day In 18 Months: Dilution Selloff Follows Fundraising Plan Ives Says Could Force eBay Talks",
+        "reason": "What Is GameStop (GME) Planning With 600 Million New Shares?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/gme-stock-track-worst-day-194430539.html",
-        "publisher": "Stocktwits"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-planning-600-million-070830764.html",
+        "publisher": "Simply Wall St."
       },
       {
         "sym": "DELL",
@@ -226,10 +219,10 @@
         "price": 300.8,
         "changePct": -8.84572,
         "direction": "down",
-        "reason": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/almost-80-more-cuts-came-194418582.html",
-        "publisher": "TIKR"
+        "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
+        "reasonZh": "跟隨大市向下，暫無公司層面消息。",
+        "reasonUrl": "",
+        "publisher": ""
       },
       {
         "sym": "PFG",
@@ -706,10 +699,10 @@
           350.79998779296875
         ],
         "direction": "up",
-        "reason": "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-really-building-ai-011011585.html",
-        "publisher": "Simply Wall St."
+        "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
+        "reasonZh": "跟隨大市向上，暫無公司層面消息。",
+        "reasonUrl": "",
+        "publisher": ""
       },
       {
         "sym": "MU",
@@ -731,10 +724,10 @@
           756.75
         ],
         "direction": "up",
-        "reason": "What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings, Fed Speeches, PPI And More",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/expect-markets-week-orcl-mu-093858795.html",
-        "publisher": "Stocktwits"
+        "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
+        "reasonZh": "跟隨大市向上，暫無公司層面消息。",
+        "reasonUrl": "",
+        "publisher": ""
       },
       {
         "sym": "META",
@@ -756,10 +749,10 @@
           687.3400268554688
         ],
         "direction": "up",
-        "reason": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html",
-        "publisher": "24/7 Wall St."
+        "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
+        "reasonZh": "跟隨大市向上，暫無公司層面消息。",
+        "reasonUrl": "",
+        "publisher": ""
       },
       {
         "sym": "DELL",
@@ -781,10 +774,10 @@
           300.79998779296875
         ],
         "direction": "down",
-        "reason": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/almost-80-more-cuts-came-194418582.html",
-        "publisher": "TIKR"
+        "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
+        "reasonZh": "跟隨大市向下，暫無公司層面消息。",
+        "reasonUrl": "",
+        "publisher": ""
       },
       {
         "sym": "NOW",
@@ -817,20 +810,19 @@
     "total": 23
   },
   "hk": {
-    "sessionDate": "2026-12-11",
-    "sessionLabel": "Friday, December 11, 2026",
-    "sessionLabelZh": "2026年12月11日星期五",
+    "sessionDate": "2026-12-14",
+    "sessionLabel": "Monday, December 14, 2026",
+    "sessionLabelZh": "2026年12月14日星期一",
     "indices": [
       {
         "sym": "^HSI",
         "name": "Hang Seng Index",
         "nameZh": "恒生指數",
         "short": "HSI",
-        "price": 22227.41,
-        "changePct": -0.8785932752609749,
-        "weekChangePct": -0.2025337768217339,
+        "price": 22332.37,
+        "changePct": 0.4722051900656776,
+        "weekChangePct": -0.08719737382026915,
         "spark": [
-          22902.4296875,
           22800.890625,
           22663.349609375,
           22536.619140625,
@@ -839,7 +831,8 @@
           22552.779296875,
           22443.2890625,
           22424.4296875,
-          22227.41015625
+          22227.41015625,
+          22332.369140625
         ]
       },
       {
@@ -847,12 +840,12 @@
         "name": "Hang Seng Tech",
         "nameZh": "恒生科技指數",
         "short": "HSTECH",
-        "price": 3560.25,
-        "changePct": 0.3141641542926399,
+        "price": 3632.82,
+        "changePct": 2.0383400042131905,
         "weekChangePct": null,
         "spark": [
-          3549.1,
-          3560.25
+          3560.25,
+          3632.82
         ]
       },
       {
@@ -860,11 +853,10 @@
         "name": "Hang Seng China Enterprises",
         "nameZh": "國企指數",
         "short": "HSCE",
-        "price": 7533.42,
-        "changePct": -0.1059514627828384,
-        "weekChangePct": 0.9960934201380667,
+        "price": 7587.75,
+        "changePct": 0.7211874379555061,
+        "weekChangePct": 1.2349261235184095,
         "spark": [
-          7708.72021484375,
           7676.58984375,
           7605.91015625,
           7532.3798828125,
@@ -873,7 +865,8 @@
           7552.31982421875,
           7518.9501953125,
           7541.41015625,
-          7533.419921875
+          7533.419921875,
+          7587.75
         ]
       }
     ],
@@ -883,34 +876,34 @@
           "sym": "0175.HK",
           "name": "Geely Automobile Holdings",
           "nameZh": "吉利汽車",
-          "price": 13.51,
-          "changePct": 7.47812694414518,
+          "price": 14.47,
+          "changePct": 7.105847682331445,
           "currency": "HKD",
           "direction": "up",
-          "reason": "/C O R R E C T I O N - Geely Auto Canada/",
-          "reasonZh": "",
-          "reasonUrl": "https://finance.yahoo.com/technology/articles/geely-auto-canada-announces-2027-140000506.html",
-          "publisher": "CNW Group"
+          "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
+          "reasonZh": "跟隨大市向上，暫無公司層面消息。",
+          "reasonUrl": "",
+          "publisher": ""
         },
         {
-          "sym": "3690.HK",
-          "name": "Meituan",
-          "nameZh": "美團",
-          "price": 71.9,
-          "changePct": 6.12546350683234,
+          "sym": "1211.HK",
+          "name": "BYD Company",
+          "nameZh": "比亞迪股份",
+          "price": 59.4,
+          "changePct": 5.788067518577211,
           "currency": "HKD",
           "direction": "up",
-          "reason": "Meituan’s Billionaire Founder Just Sold $20 Million of Li Auto Stock",
-          "reasonZh": "",
-          "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/meituan-billionaire-founder-just-sold-120237669.html",
-          "publisher": "24/7 Wall St."
+          "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
+          "reasonZh": "跟隨大市向上，暫無公司層面消息。",
+          "reasonUrl": "",
+          "publisher": ""
         },
         {
-          "sym": "1024.HK",
-          "name": "Kuaishou Technology",
-          "nameZh": "快手",
-          "price": 21.34,
-          "changePct": 1.7159228703833795,
+          "sym": "1810.HK",
+          "name": "Xiaomi",
+          "nameZh": "小米集團",
+          "price": 25.2,
+          "changePct": 4.564316863312201,
           "currency": "HKD",
           "direction": "up",
           "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
@@ -921,24 +914,11 @@
       ],
       "losers": [
         {
-          "sym": "0992.HK",
-          "name": "Lenovo Group",
-          "nameZh": "聯想集團",
-          "price": 16.87,
-          "changePct": -8.165486834363133,
-          "currency": "HKD",
-          "direction": "down",
-          "reason": "Generative AI Server Market Forecast to Grow from $79.81 Billion (2026) to $204.75 Billion by 2030, Profiling NVIDIA, Dell Technologies, Super Micro Computer, Lenovo & 19 Other Key Players",
-          "reasonZh": "",
-          "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/generative-ai-server-market-forecast-144200510.html",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "sym": "0669.HK",
-          "name": "Techtronic Industries Company",
-          "nameZh": "創科實業",
-          "price": 134.1,
-          "changePct": -6.485347411996479,
+          "sym": "1299.HK",
+          "name": "AIA Group",
+          "nameZh": "友邦保險",
+          "price": 70.95,
+          "changePct": -1.5267259638079733,
           "currency": "HKD",
           "direction": "down",
           "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
@@ -947,11 +927,24 @@
           "publisher": ""
         },
         {
-          "sym": "1347.HK",
-          "name": "Hua Hong Grace Semiconductor",
-          "nameZh": "華虹半導體",
-          "price": 74.3,
-          "changePct": -4.926421495777178,
+          "sym": "0939.HK",
+          "name": "China Construction Bank",
+          "nameZh": "建設銀行",
+          "price": 9.68,
+          "changePct": -1.4256557433726447,
+          "currency": "HKD",
+          "direction": "down",
+          "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
+          "reasonZh": "跟隨大市向下，暫無公司層面消息。",
+          "reasonUrl": "",
+          "publisher": ""
+        },
+        {
+          "sym": "0001.HK",
+          "name": "CK Hutchison Holdings",
+          "nameZh": "長和",
+          "price": 64.4,
+          "changePct": -1.3026796538254337,
           "currency": "HKD",
           "direction": "down",
           "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
@@ -961,10 +954,10 @@
         }
       ]
     },
-    "upCount": 9,
-    "downCount": 22,
+    "upCount": 21,
+    "downCount": 10,
     "total": 31
   },
-  "brief": "US Market Recap — Friday, December 11, 2026\n\nUS markets are closed today (Sunday). Below is the last completed session.\n\nMarket overview\n- Indices: SPX +0.3% to 7,066.17 · COMP +1.1% to 23,587.96 · DJI -0.3% to 48,993.88 · RUT -0.3% to 2,646.16.\n- Drivers: US stocks end mostly higher and bonds gain as oil drops.\n- Cross-asset: 10Y 4.88% (-5bp) · DXY 105.49 (-0.2%) · WTI $77.20 (-5.8%) · VIX 23.25 (-11.4%).\n- Tone: cautiously positive. The S&P 500 is -3.2% over five sessions and the AI complex rose in 13 of 23 names.\n\nHighlighted stocks\n- UAL (+10.8%) — US Equity Markets Mixed Amid Drop in Crude Oil Prices\n- SHOP (+10.3%) — Holiday Sales Surge Could Change The Case For Shopify Stock\n- LTM (+9.8%) — LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks\n- GME (-17.6%) — GME Stock On Track For Worst Day In 18 Months: Dilution Selloff Follows Fundraising Plan Ives Says Could Force eBay Talks\n- DELL (-8.8%) — “Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade\n- PFG (-8.6%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nAI-related stocks\n- AVGO (+8.7%) — What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?\n- MU (+6.6%) — What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings, Fed Speeches, PPI And More\n- META (+5.9%) — Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?\n- DELL (-8.8%) — “Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade\n- NOW (-5.5%) — ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments\n\nHong Kong market\n- Indices: HSI -0.9% to 22,227.41 · HSTECH +0.3% to 3,560.25 · HSCE -0.1% to 7,533.42.\n- Breadth: 9 of 31 focus stocks advanced; 22 declined.\n- 0175.HK (+7.5%) — /C O R R E C T I O N - Geely Auto Canada/\n- 3690.HK (+6.1%) — Meituan’s Billionaire Founder Just Sold $20 Million of Li Auto Stock\n- 0992.HK (-8.2%) — Generative AI Server Market Forecast to Grow from $79.81 Billion (2026) to $204.75 Billion by 2030, Profiling NVIDIA, Dell Technologies, Super Micro Computer, Lenovo & 19 Other Key Players\n- 0669.HK (-6.5%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
-  "briefZh": "美股收市摘要 — 2026年12月11日星期五\n\n今天美股休市（週日）。以下為對上一個交易日的總結。\n\n市場概覽\n- 指數：標普500 +0.3% 至 7,066.17 · 納斯達克綜合 +1.1% 至 23,587.96 · 道瓊斯 -0.3% 至 48,993.88 · 羅素2000 -0.3% 至 2,646.16。\n- 消息面：US stocks end mostly higher and bonds gain as oil drops。\n- 跨資產：10年期債息 4.88%（-5bp）· 美匯指數 105.49（-0.2%）· 紐約期油 $77.20（-5.8%）· VIX 23.25（-11.4%）。\n- 市況：審慎向好。標普500 五個交易日跌 3.2%；AI 板塊 23 隻中有 13 隻上升。\n\n重點股票\n- UAL（+10.8%）— US Equity Markets Mixed Amid Drop in Crude Oil Prices\n- SHOP（+10.3%）— Holiday Sales Surge Could Change The Case For Shopify Stock\n- LTM（+9.8%）— LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks\n- GME（-17.6%）— GME Stock On Track For Worst Day In 18 Months: Dilution Selloff Follows Fundraising Plan Ives Says Could Force eBay Talks\n- DELL（-8.8%）— “Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade\n- PFG（-8.6%）— 跟隨大市向下，暫無公司層面消息。\n\nAI 相關股票\n- AVGO（+8.7%）— What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?\n- MU（+6.6%）— What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings, Fed Speeches, PPI And More\n- META（+5.9%）— Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?\n- DELL（-8.8%）— “Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade\n- NOW（-5.5%）— ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments\n\n香港市場\n- 指數：恒生指數 -0.9% 至 22,227.41 · 恒生科技指數 +0.3% 至 3,560.25 · 國企指數 -0.1% 至 7,533.42。\n- 焦點股 31 隻中，9 隻上升、22 隻下跌。\n- 吉利汽車（+7.5%）— /C O R R E C T I O N - Geely Auto Canada/\n- 美團（+6.1%）— Meituan’s Billionaire Founder Just Sold $20 Million of Li Auto Stock\n- 聯想集團（-8.2%）— Generative AI Server Market Forecast to Grow from $79.81 Billion (2026) to $204.75 Billion by 2030, Profiling NVIDIA, Dell Technologies, Super Micro Computer, Lenovo & 19 Other Key Players\n- 創科實業（-6.5%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
+  "brief": "US Market Recap — Friday, December 11, 2026\n\nMarket overview\n- Indices: SPX +0.3% to 7,066.17 · COMP +1.1% to 23,587.96 · DJI -0.3% to 48,993.88 · RUT -0.3% to 2,646.16.\n- Drivers: no single macro catalyst dominated the session.\n- Cross-asset: 10Y 4.88% (-5bp) · DXY 105.75 (+0.2%) · WTI $78.30 (+1.4%) · VIX 23.52 (+1.2%).\n- Tone: cautiously positive. The S&P 500 is -3.2% over five sessions and the AI complex rose in 13 of 23 names.\n\nHighlighted stocks\n- UAL (+10.8%) — US Equity Markets Mixed Amid Drop in Crude Oil Prices\n- SHOP (+10.3%) — Holiday Sales Surge Could Change The Case For Shopify Stock\n- LTM (+9.8%) — LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks\n- GME (-17.6%) — What Is GameStop (GME) Planning With 600 Million New Shares?\n- DELL (-8.8%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- PFG (-8.6%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nAI-related stocks\n- AVGO (+8.7%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- MU (+6.6%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- META (+5.9%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- DELL (-8.8%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- NOW (-5.5%) — ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments\n\nHong Kong market\n- Indices: HSI +0.5% to 22,332.37 · HSTECH +2.0% to 3,632.82 · HSCE +0.7% to 7,587.75.\n- Breadth: 21 of 31 focus stocks advanced; 10 declined.\n- 0175.HK (+7.1%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 1211.HK (+5.8%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 1299.HK (-1.5%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 0939.HK (-1.4%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
+  "briefZh": "美股收市摘要 — 2026年12月11日星期五\n\n市場概覽\n- 指數：標普500 +0.3% 至 7,066.17 · 納斯達克綜合 +1.1% 至 23,587.96 · 道瓊斯 -0.3% 至 48,993.88 · 羅素2000 -0.3% 至 2,646.16。\n- 消息面：本交易日未有單一主導因素。\n- 跨資產：10年期債息 4.88%（-5bp）· 美匯指數 105.75（+0.2%）· 紐約期油 $78.30（+1.4%）· VIX 23.52（+1.2%）。\n- 市況：審慎向好。標普500 五個交易日跌 3.2%；AI 板塊 23 隻中有 13 隻上升。\n\n重點股票\n- UAL（+10.8%）— US Equity Markets Mixed Amid Drop in Crude Oil Prices\n- SHOP（+10.3%）— Holiday Sales Surge Could Change The Case For Shopify Stock\n- LTM（+9.8%）— LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks\n- GME（-17.6%）— What Is GameStop (GME) Planning With 600 Million New Shares?\n- DELL（-8.8%）— 跟隨大市向下，暫無公司層面消息。\n- PFG（-8.6%）— 跟隨大市向下，暫無公司層面消息。\n\nAI 相關股票\n- AVGO（+8.7%）— 跟隨大市向上，暫無公司層面消息。\n- MU（+6.6%）— 跟隨大市向上，暫無公司層面消息。\n- META（+5.9%）— 跟隨大市向上，暫無公司層面消息。\n- DELL（-8.8%）— 跟隨大市向下，暫無公司層面消息。\n- NOW（-5.5%）— ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments\n\n香港市場\n- 指數：恒生指數 +0.5% 至 22,332.37 · 恒生科技指數 +2.0% 至 3,632.82 · 國企指數 +0.7% 至 7,587.75。\n- 焦點股 31 隻中，21 隻上升、10 隻下跌。\n- 吉利汽車（+7.1%）— 跟隨大市向上，暫無公司層面消息。\n- 比亞迪股份（+5.8%）— 跟隨大市向上，暫無公司層面消息。\n- 友邦保險（-1.5%）— 跟隨大市向下，暫無公司層面消息。\n- 建設銀行（-1.4%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
 }
