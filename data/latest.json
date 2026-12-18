@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T03:07:08.350Z",
-    "generatedAtHKT": "Thu, 17 Dec 2026, 11:07",
-    "todayET": "2026-12-16",
-    "todayHKT": "2026-12-17",
-    "weekdayET": "Wednesday",
-    "sessionDate": "2026-12-16",
-    "sessionLabel": "Wednesday, December 16, 2026",
-    "sessionLabelZh": "2026年12月16日星期三",
+    "generatedAt": "2026-12-18T01:59:52.570Z",
+    "generatedAtHKT": "Fri, 18 Dec 2026, 09:59",
+    "todayET": "2026-12-17",
+    "todayHKT": "2026-12-18",
+    "weekdayET": "Thursday",
+    "sessionDate": "2026-12-17",
+    "sessionLabel": "Thursday, December 17, 2026",
+    "sessionLabelZh": "2026年12月17日星期四",
     "sessionCloseET": "16:00 ET",
     "weekend": false,
     "note": "Latest completed US session.",
     "noteZh": "最新完成的美股交易日。",
     "tone": "Risk-on",
-    "wordCount": 390,
-    "wordCountZh": 1598,
+    "wordCount": 361,
+    "wordCountZh": 1398,
     "failures": [],
     "failureCount": 0,
     "sources": [
@@ -38,11 +38,10 @@
       "name": "S&P 500",
       "nameZh": "標普500",
       "short": "SPX",
-      "price": 6974.08,
-      "changePct": 1.1695159998657,
-      "weekChangePct": -3.91274475131298,
+      "price": 7196.6,
+      "changePct": 3.1906719888291635,
+      "weekChangePct": 2.1291249101350385,
       "spark": [
-        7405.97998046875,
         7297.06982421875,
         7222.5400390625,
         7257.080078125,
@@ -51,7 +50,8 @@
         7066.169921875,
         6984.580078125,
         6893.4599609375,
-        6974.080078125
+        6974.080078125,
+        7196.60009765625
       ]
     },
     {
@@ -59,11 +59,10 @@
       "name": "Nasdaq Composite",
       "nameZh": "納斯達克綜合",
       "short": "COMP",
-      "price": 23448.498,
-      "changePct": 1.4804033509341785,
-      "weekChangePct": -2.555263601957425,
+      "price": 24420.176,
+      "changePct": 4.143871809497401,
+      "weekChangePct": 4.653381860257921,
       "spark": [
-        24773.01953125,
         24186.779296875,
         23826.0390625,
         24026.109375,
@@ -72,7 +71,8 @@
         23587.9609375,
         23308.75,
         23106.4296875,
-        23448.498046875
+        23448.5,
+        24420.17578125
       ]
     },
     {
@@ -80,11 +80,10 @@
       "name": "Dow Jones",
       "nameZh": "道瓊斯",
       "short": "DJI",
-      "price": 47916.42,
-      "changePct": 0.42526770497646194,
-      "weekChangePct": -5.555810487731794,
+      "price": 48973.79,
+      "changePct": 2.2066906211368753,
+      "weekChangePct": -0.3556577753415002,
       "spark": [
-        51156.87109375,
         50760.7890625,
         50420.609375,
         50738.80078125,
@@ -93,7 +92,8 @@
         48993.87890625,
         48499.55078125,
         47713.51171875,
-        47916.421875
+        47916.421875,
+        48973.7890625
       ]
     },
     {
@@ -101,11 +101,10 @@
       "name": "Russell 2000",
       "nameZh": "羅素2000",
       "short": "RUT",
-      "price": 2606.771,
-      "changePct": 0.8207517497192951,
-      "weekChangePct": -4.683570870060816,
+      "price": 2667.863,
+      "changePct": 2.343619612768366,
+      "weekChangePct": 0.5590876661055288,
       "spark": [
-        2778.699951171875,
         2772.909912109375,
         2725.260009765625,
         2716.489990234375,
@@ -114,7 +113,8 @@
         2646.159912109375,
         2620.580078125,
         2585.550048828125,
-        2606.77099609375
+        2606.77001953125,
+        2667.86279296875
       ]
     }
   ],
@@ -123,129 +123,129 @@
       "key": "yield10y",
       "label": "US 10Y yield",
       "labelZh": "美國10年期債息",
-      "display": "4.89%",
-      "changePct": 1.157258798403915,
-      "changeBp": 5.59997749328609
+      "display": "4.97%",
+      "changePct": 1.5525993275183447,
+      "changeBp": 7.600001907348641
     },
     {
       "key": "dxy",
       "label": "US Dollar (DXY)",
       "labelZh": "美匯指數",
-      "display": "106.47",
-      "changePct": -0.13881318767501316,
+      "display": "105.97",
+      "changePct": -0.6133927140929862,
       "changeBp": null
     },
     {
       "key": "wti",
       "label": "WTI crude",
       "labelZh": "紐約期油",
-      "display": "$79.56",
-      "changePct": 1.5573159021365024,
+      "display": "$80.68",
+      "changePct": 2.986985035322709,
       "changeBp": null
     },
     {
       "key": "vix",
       "label": "VIX",
       "labelZh": "波動率指數",
-      "display": "23.77",
-      "changePct": -6.417319626955642,
+      "display": "20.38",
+      "changePct": -14.261679561263286,
       "changeBp": null
     }
   ],
   "overview": [
-    "Indices: SPX +1.2% to 6,974.08 · COMP +1.5% to 23,448.50 · DJI +0.4% to 47,916.42 · RUT +0.8% to 2,606.77.",
-    "Drivers: US stocks jump with tech; US yields, dollar also rise; Why Halliburton (HAL) Outpaced the Stock Market Today.",
-    "Cross-asset: 10Y 4.89% (+6bp) · DXY 106.47 (-0.1%) · WTI $79.56 (+1.6%) · VIX 23.77 (-6.4%).",
-    "Tone: risk-on. The S&P 500 is -3.9% over five sessions and the AI complex rose in 19 of 23 names."
+    "Indices: SPX +3.2% to 7,196.60 · COMP +4.1% to 24,420.18 · DJI +2.2% to 48,973.79 · RUT +2.3% to 2,667.86.",
+    "Drivers: Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike; For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100.",
+    "Cross-asset: 10Y 4.97% (+8bp) · DXY 105.97 (-0.6%) · WTI $80.68 (+3.0%) · VIX 20.38 (-14.3%).",
+    "Tone: risk-on. The S&P 500 is +2.1% over five sessions and the AI complex rose in 19 of 23 names."
   ],
   "overviewZh": [
-    "指數：標普500 +1.2% 至 6,974.08 · 納斯達克綜合 +1.5% 至 23,448.50 · 道瓊斯 +0.4% 至 47,916.42 · 羅素2000 +0.8% 至 2,606.77。",
-    "消息面：US stocks jump with tech; US yields, dollar also rise；Why Halliburton (HAL) Outpaced the Stock Market Today。",
-    "跨資產：10年期債息 4.89%（+6bp）· 美匯指數 106.47（-0.1%）· 紐約期油 $79.56（+1.6%）· VIX 23.77（-6.4%）。",
-    "市況：風險偏好。標普500 五個交易日跌 3.9%；AI 板塊 23 隻中有 19 隻上升。"
+    "指數：標普500 +3.2% 至 7,196.60 · 納斯達克綜合 +4.1% 至 24,420.18 · 道瓊斯 +2.2% 至 48,973.79 · 羅素2000 +2.3% 至 2,667.86。",
+    "消息面：Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike；For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100。",
+    "跨資產：10年期債息 4.97%（+8bp）· 美匯指數 105.97（-0.6%）· 紐約期油 $80.68（+3.0%）· VIX 20.38（-14.3%）。",
+    "市況：風險偏好。標普500 五個交易日升 2.1%；AI 板塊 23 隻中有 19 隻上升。"
   ],
   "drivers": [
     {
-      "text": "US stocks jump with tech; US yields, dollar also rise",
+      "text": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
       "publisher": "Reuters",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-sharply-worries-020653606.html",
-      "zh": "US stocks jump with tech; US yields, dollar also rise"
+      "url": "https://finance.yahoo.com/markets/articles/tech-bounce-lifts-stocks-ahead-110046249.html",
+      "zh": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike"
     },
     {
-      "text": "Why Halliburton (HAL) Outpaced the Stock Market Today",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-halliburton-hal-outpaced-stock-221502888.html",
-      "zh": "Why Halliburton (HAL) Outpaced the Stock Market Today"
+      "text": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
+      "publisher": "Investor's Business Daily",
+      "url": "https://finance.yahoo.com/m/3185c580-004d-3c2a-b636-1ad99819878a/for-friday%3A-triple-witching.html",
+      "zh": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100"
     }
   ],
   "movers": {
     "gainers": [
       {
-        "sym": "ALKS",
-        "name": "Alkermes",
-        "price": 67.91,
-        "changePct": 27.1961,
+        "sym": "CRDO",
+        "name": "Credo Technology Group Holding",
+        "price": 107.14,
+        "changePct": 15.6645,
         "direction": "up",
-        "reason": "ALKS Stock Clocks Best Day In Over 10 Years After ‘Outstanding’ Mid-Stage Sleep Disorder Trial Data",
+        "reason": "Credo Soars 12% as Anthropic’s $17 Billion Nvidia Chip Hunt Extends Chip Rally",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/healthcare/articles/alks-stock-clocks-best-day-215119267.html",
-        "publisher": "Stocktwits"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/credo-soars-12-anthropic-17-163112925.html",
+        "publisher": "TIKR"
       },
       {
-        "sym": "JBL",
-        "name": "Jabil",
-        "price": 287.42,
-        "changePct": 20.9884,
+        "sym": "ALAB",
+        "name": "Astera Labs",
+        "price": 237.81,
+        "changePct": 14.657,
         "direction": "up",
-        "reason": "JBL Stock Heads For Best Week Since March 2020: What’s Driving Goldman Sachs’s Bullish Call Despite Price Target Cut?",
+        "reason": "Astera Labs Soars 9% as Chip Rally Extends on Anthropic’s $17 Billion Nvidia Chip Debt Talks",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/jbl-stock-heads-best-week-020214988.html",
-        "publisher": "Stocktwits"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-soars-9-chip-145606483.html",
+        "publisher": "TIKR"
       },
       {
-        "sym": "TXG",
-        "name": "10x Genomics",
-        "price": 71.67,
-        "changePct": 17.4725,
+        "sym": "SITM",
+        "name": "SiTime",
+        "price": 176.8,
+        "changePct": 13.8882,
         "direction": "up",
-        "reason": "10x Genomics Soars 15% as Life Science Tools Stocks Rally",
+        "reason": "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work”",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/10x-genomics-soars-15-life-192540435.html",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/palantir-soars-6-ai-rally-220445903.html",
         "publisher": "TIKR"
       }
     ],
     "losers": [
       {
-        "sym": "PRAX",
-        "name": "Praxis Precision Medicines",
-        "price": 355.35,
-        "changePct": -8.56812,
+        "sym": "LEN",
+        "name": "Lennar",
+        "price": 66.09,
+        "changePct": -5.49121,
         "direction": "down",
-        "reason": "Praxis Precision Medicines' Relutrigine CRL Could Weigh on Ulixacaltamide Outlook, RBC Says",
+        "reason": "Lennar's Weak Fiscal Q4 Results Driven by Differentiated Operating Strategy, UBS Says",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/healthcare/articles/praxis-precision-medicines-apos-relutrigine-155659744.html",
+        "reasonUrl": "https://finance.yahoo.com/real-estate/articles/lennar-apos-weak-fiscal-q4-195704626.html",
         "publisher": "MT Newswires"
       },
       {
-        "sym": "KRYS",
-        "name": "Krystal Biotech",
-        "price": 339.3,
-        "changePct": -6.38967,
+        "sym": "SPOT",
+        "name": "Spotify Technology S.A.",
+        "price": 582.15,
+        "changePct": -4.9551,
         "direction": "down",
-        "reason": "Krystal Biotech Announces Positive Clinical Results Demonstrating Clinical and Molecular Proof of Concept for KB111 in Patients with Hailey-Hailey Disease",
+        "reason": "Spotify (SPOT) Stock Sinks As Market Gains: Here's Why",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/healthcare/articles/krystal-biotech-announces-positive-clinical-120000325.html",
-        "publisher": "GlobeNewswire"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/spotify-spot-stock-sinks-market-214505586.html",
+        "publisher": "Zacks"
       },
       {
-        "sym": "LVS",
-        "name": "Las Vegas Sands",
-        "price": 34.24,
-        "changePct": -6.08886,
+        "sym": "JBS",
+        "name": "JBS N.V.",
+        "price": 13.06,
+        "changePct": -4.94905,
         "direction": "down",
-        "reason": "Citigroup Adjusts Las Vegas Sands Price Target to $45.40 From $60",
+        "reason": "Market Chatter: JBS Unit Pilgrim's Pride Faces Probe Over $5 Million Trump Inauguration Donation",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/citigroup-adjusts-las-vegas-sands-165244866.html",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-jbs-unit-pilgrim-133243106.html",
         "publisher": "MT Newswires"
       }
     ]
@@ -259,7 +259,7 @@
           {
             "sym": "AMD",
             "name": "AMD",
-            "price": 454.45,
+            "price": 507.18,
             "changePct": 9.29796360364743,
             "spark": [
               490.42999267578125,
@@ -277,7 +277,7 @@
           {
             "sym": "ARM",
             "name": "Arm Holdings",
-            "price": 170.79,
+            "price": 192.6,
             "changePct": 9.172839824073309,
             "spark": [
               179.6300048828125,
@@ -295,7 +295,7 @@
           {
             "sym": "MU",
             "name": "Micron",
-            "price": 801.79,
+            "price": 859.81,
             "changePct": 7.874763540712393,
             "spark": [
               761.0999755859375,
@@ -313,7 +313,7 @@
           {
             "sym": "MRVL",
             "name": "Marvell",
-            "price": 159.15,
+            "price": 176.685,
             "changePct": 6.697499322274902,
             "spark": [
               161.4499969482422,
@@ -331,7 +331,7 @@
           {
             "sym": "TSM",
             "name": "TSMC",
-            "price": 333.4,
+            "price": 357.07,
             "changePct": 5.03764533250084,
             "spark": [
               376.04998779296875,
@@ -349,7 +349,7 @@
           {
             "sym": "ASML",
             "name": "ASML",
-            "price": 1329.46,
+            "price": 1396.2,
             "changePct": 4.518115012252233,
             "spark": [
               1368.219970703125,
@@ -367,7 +367,7 @@
           {
             "sym": "NVDA",
             "name": "NVIDIA",
-            "price": 123.28,
+            "price": 137.77,
             "changePct": 3.4054667983753673,
             "spark": [
               150.57000732421875,
@@ -385,7 +385,7 @@
           {
             "sym": "AVGO",
             "name": "Broadcom",
-            "price": 360.68,
+            "price": 389.05,
             "changePct": 3.066146619364063,
             "spark": [
               344.0799865722656,
@@ -409,7 +409,7 @@
           {
             "sym": "ORCL",
             "name": "Oracle",
-            "price": 112.42,
+            "price": 120.01,
             "changePct": 3.7850798427550236,
             "spark": [
               107.69000244140625,
@@ -427,7 +427,7 @@
           {
             "sym": "META",
             "name": "Meta Platforms",
-            "price": 677.91,
+            "price": 703.8,
             "changePct": 3.069695819000673,
             "spark": [
               627.510009765625,
@@ -445,7 +445,7 @@
           {
             "sym": "GOOGL",
             "name": "Alphabet",
-            "price": 266,
+            "price": 279.92,
             "changePct": 1.3063154892424267,
             "spark": [
               291.7099914550781,
@@ -463,7 +463,7 @@
           {
             "sym": "MSFT",
             "name": "Microsoft",
-            "price": 422.29,
+            "price": 439.2,
             "changePct": 0.0023704095988286156,
             "spark": [
               467.1099853515625,
@@ -481,7 +481,7 @@
           {
             "sym": "AMZN",
             "name": "Amazon",
-            "price": 250.29,
+            "price": 259.43,
             "changePct": -0.231196174251036,
             "spark": [
               258.7799987792969,
@@ -505,7 +505,7 @@
           {
             "sym": "PLTR",
             "name": "Palantir",
-            "price": 182.96,
+            "price": 194.8,
             "changePct": 2.809620033359095,
             "spark": [
               181.77000427246094,
@@ -523,7 +523,7 @@
           {
             "sym": "CRWD",
             "name": "CrowdStrike",
-            "price": 235.13,
+            "price": 241.1,
             "changePct": 1.4584702838457364,
             "spark": [
               271.6199951171875,
@@ -541,7 +541,7 @@
           {
             "sym": "SNOW",
             "name": "Snowflake",
-            "price": 280.84,
+            "price": 285.05,
             "changePct": -0.3866195034964326,
             "spark": [
               283.6099853515625,
@@ -559,7 +559,7 @@
           {
             "sym": "NOW",
             "name": "ServiceNow",
-            "price": 75.91,
+            "price": 79.14,
             "changePct": -1.7600531125156582,
             "spark": [
               87.75,
@@ -577,7 +577,7 @@
           {
             "sym": "CRM",
             "name": "Salesforce",
-            "price": 156.77,
+            "price": 159.24,
             "changePct": -2.6877726052179196,
             "spark": [
               182.8800048828125,
@@ -601,7 +601,7 @@
           {
             "sym": "SMCI",
             "name": "Super Micro",
-            "price": 23.04,
+            "price": 25.44,
             "changePct": 9.246091744101648,
             "spark": [
               25.93000030517578,
@@ -619,7 +619,7 @@
           {
             "sym": "DELL",
             "name": "Dell",
-            "price": 322.7,
+            "price": 349.76,
             "changePct": 8.179693400120769,
             "spark": [
               376.17999267578125,
@@ -637,7 +637,7 @@
           {
             "sym": "VRT",
             "name": "Vertiv",
-            "price": 181.13,
+            "price": 190.33,
             "changePct": 7.6744760245076815,
             "spark": [
               205.5399932861328,
@@ -655,7 +655,7 @@
           {
             "sym": "ANET",
             "name": "Arista Networks",
-            "price": 204.11,
+            "price": 219.67,
             "changePct": 7.15560961178765,
             "spark": [
               201.14999389648438,
@@ -673,7 +673,7 @@
           {
             "sym": "CEG",
             "name": "Constellation Energy",
-            "price": 252,
+            "price": 268.03,
             "changePct": 4.011887596861641,
             "spark": [
               263.5,
@@ -697,7 +697,7 @@
         "name": "AMD",
         "category": "Semiconductors",
         "categoryZh": "半導體",
-        "price": 454.45,
+        "price": 507.18,
         "changePct": 9.29796360364743,
         "spark": [
           490.42999267578125,
@@ -712,17 +712,17 @@
           454.45001220703125
         ],
         "direction": "up",
-        "reason": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
+        "reason": "Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnick’s defense of Jensen Huang",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/robust-growth-continues-q1-2027-205731537.html",
-        "publisher": "24/7 Wall St."
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/dow-soars-1-000-points-223629440.html",
+        "publisher": "NY Post"
       },
       {
         "sym": "SMCI",
         "name": "Super Micro",
         "category": "Power & data-center",
         "categoryZh": "電力及數據中心",
-        "price": 23.04,
+        "price": 25.44,
         "changePct": 9.246091744101648,
         "spark": [
           25.93000030517578,
@@ -737,17 +737,17 @@
           23.040000915527344
         ],
         "direction": "up",
-        "reason": "Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue “Up an Impressive 92%”",
+        "reason": "Super Micro Computer (SMCI) After AI Demand Reassurance And Product Launches Looks Undervalued",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/super-micro-soars-7-dell-150848124.html",
-        "publisher": "TIKR"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-ai-171440305.html",
+        "publisher": "Simply Wall St."
       },
       {
         "sym": "ARM",
         "name": "Arm Holdings",
         "category": "Semiconductors",
         "categoryZh": "半導體",
-        "price": 170.79,
+        "price": 192.6,
         "changePct": 9.172839824073309,
         "spark": [
           179.6300048828125,
@@ -762,17 +762,17 @@
           170.7899932861328
         ],
         "direction": "up",
-        "reason": "Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook",
+        "reason": "Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/arm-next-growth-opportunity-could-151720141.html",
-        "publisher": "24/7 Wall St."
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-soars-36-600-million-173810483.html",
+        "publisher": "TIKR"
       },
       {
         "sym": "CRM",
         "name": "Salesforce",
         "category": "AI software",
         "categoryZh": "AI 軟件",
-        "price": 156.77,
+        "price": 159.24,
         "changePct": -2.6877726052179196,
         "spark": [
           182.8800048828125,
@@ -797,7 +797,7 @@
         "name": "ServiceNow",
         "category": "AI software",
         "categoryZh": "AI 軟件",
-        "price": 75.91,
+        "price": 79.14,
         "changePct": -1.7600531125156582,
         "spark": [
           87.75,
@@ -823,18 +823,18 @@
     "total": 23
   },
   "hk": {
-    "sessionDate": "2026-12-17",
-    "sessionLabel": "Thursday, December 17, 2026",
-    "sessionLabelZh": "2026年12月17日星期四",
+    "sessionDate": "2026-12-18",
+    "sessionLabel": "Friday, December 18, 2026",
+    "sessionLabelZh": "2026年12月18日星期五",
     "indices": [
       {
         "sym": "^HSI",
         "name": "Hang Seng Index",
         "nameZh": "恒生指數",
         "short": "HSI",
-        "price": 21875.59,
-        "changePct": -0.36991120796713295,
-        "weekChangePct": -2.4475085939685615,
+        "price": 22122.65,
+        "changePct": 0.7553002445230161,
+        "weekChangePct": -1.3457613017610837,
         "spark": [
           22272.51953125,
           22351.859375,
@@ -845,7 +845,7 @@
           22332.369140625,
           22126.359375,
           21956.810546875,
-          21875.58984375
+          22122.650390625
         ]
       },
       {
@@ -853,12 +853,12 @@
         "name": "Hang Seng Tech",
         "nameZh": "恒生科技指數",
         "short": "HSTECH",
-        "price": 3556.27,
-        "changePct": -0.018555327206326577,
+        "price": 3597.92,
+        "changePct": 1.2366452164762398,
         "weekChangePct": null,
         "spark": [
-          3556.93,
-          3556.27
+          3553.97,
+          3597.92
         ]
       },
       {
@@ -866,9 +866,9 @@
         "name": "Hang Seng China Enterprises",
         "nameZh": "國企指數",
         "short": "HSCE",
-        "price": 7475.48,
-        "changePct": -0.1661334727940722,
-        "weekChangePct": -0.874242010648496,
+        "price": 7562.42,
+        "changePct": 0.9949358537122865,
+        "weekChangePct": 0.2785920032155831,
         "spark": [
           7459.1201171875,
           7495.18994140625,
@@ -879,31 +879,18 @@
           7587.75,
           7535.6201171875,
           7487.919921875,
-          7475.47998046875
+          7562.419921875
         ]
       }
     ],
     "movers": {
       "gainers": [
         {
-          "sym": "0992.HK",
-          "name": "Lenovo Group",
-          "nameZh": "聯想集團",
-          "price": 18.91,
-          "changePct": 5.465697298139127,
-          "currency": "HKD",
-          "direction": "up",
-          "reason": "Lenovo renews and expands European PC repair contract with Solutions30",
-          "reasonZh": "",
-          "reasonUrl": "https://finance.yahoo.com/technology/articles/lenovo-renews-expands-european-pc-170000257.html",
-          "publisher": "GlobeNewswire"
-        },
-        {
-          "sym": "0763.HK",
-          "name": "ZTE",
-          "nameZh": "中興通訊",
-          "price": 19.14,
-          "changePct": 1.7543856091200682,
+          "sym": "1347.HK",
+          "name": "Hua Hong Grace Semiconductor",
+          "nameZh": "華虹半導體",
+          "price": 75.35,
+          "changePct": 4.146510108183454,
           "currency": "HKD",
           "direction": "up",
           "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
@@ -912,65 +899,52 @@
           "publisher": ""
         },
         {
-          "sym": "2331.HK",
-          "name": "Li Ning Company",
-          "nameZh": "李寧",
-          "price": 13.24,
-          "changePct": 1.0686975997838077,
+          "sym": "6862.HK",
+          "name": "Haidilao International Holding",
+          "nameZh": "海底撈",
+          "price": 10.36,
+          "changePct": 3.3932054229611985,
           "currency": "HKD",
           "direction": "up",
           "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
           "reasonZh": "跟隨大市向上，暫無公司層面消息。",
           "reasonUrl": "",
           "publisher": ""
-        }
-      ],
-      "losers": [
+        },
         {
           "sym": "0175.HK",
           "name": "Geely Automobile Holdings",
           "nameZh": "吉利汽車",
-          "price": 13.68,
-          "changePct": -2.075876566283741,
+          "price": 14.02,
+          "changePct": 2.936861788293399,
           "currency": "HKD",
-          "direction": "down",
-          "reason": "Endava and Geely Strengthen Strategic Partnership to Support Increased Global Sales",
+          "direction": "up",
+          "reason": "Volvo Cars confirms talks with Geely over Belgium and China plants",
           "reasonZh": "",
-          "reasonUrl": "https://finance.yahoo.com/technology/articles/endava-geely-strengthen-strategic-partnership-120000322.html",
-          "publisher": "Business Wire"
-        },
+          "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/volvo-cars-confirms-talks-geely-125352404.html",
+          "publisher": "Just Auto"
+        }
+      ],
+      "losers": [
         {
-          "sym": "9999.HK",
-          "name": "NetEase,",
-          "nameZh": "網易",
-          "price": 167.5,
-          "changePct": -1.874632106298435,
+          "sym": "1024.HK",
+          "name": "Kuaishou Technology",
+          "nameZh": "快手",
+          "price": 20.94,
+          "changePct": -1.1331433789428025,
           "currency": "HKD",
           "direction": "down",
-          "reason": "NetEase Cloud Music (SEHK:9899) Stock Still Looks Below Fair Value On Cash Flow",
+          "reason": "Kuaishou's Kling hits 45-second AI video, six days after Alibaba",
           "reasonZh": "",
-          "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/netease-cloud-music-sehk-9899-151557807.html",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "sym": "0005.HK",
-          "name": "HSBC Holdings plc",
-          "nameZh": "滙豐控股",
-          "price": 116.9,
-          "changePct": -1.5164241521827049,
-          "currency": "HKD",
-          "direction": "down",
-          "reason": "London’s FTSE 100 slides to 3-week low ahead expected BoE hike",
-          "reasonZh": "",
-          "reasonUrl": "https://finance.yahoo.com/markets/world-indices/articles/london-ftse-100-slides-2-085757127.html",
-          "publisher": "Investing.com"
+          "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/kuaishous-kling-hits-45-second-041700448.html",
+          "publisher": "TheStreet"
         }
       ]
     },
-    "upCount": 11,
-    "downCount": 20,
+    "upCount": 30,
+    "downCount": 1,
     "total": 31
   },
-  "brief": "US Market Recap — Wednesday, December 16, 2026\n\nMarket overview\n- Indices: SPX +1.2% to 6,974.08 · COMP +1.5% to 23,448.50 · DJI +0.4% to 47,916.42 · RUT +0.8% to 2,606.77.\n- Drivers: US stocks jump with tech; US yields, dollar also rise; Why Halliburton (HAL) Outpaced the Stock Market Today.\n- Cross-asset: 10Y 4.89% (+6bp) · DXY 106.47 (-0.1%) · WTI $79.56 (+1.6%) · VIX 23.77 (-6.4%).\n- Tone: risk-on. The S&P 500 is -3.9% over five sessions and the AI complex rose in 19 of 23 names.\n\nHighlighted stocks\n- ALKS (+27.2%) — ALKS Stock Clocks Best Day In Over 10 Years After ‘Outstanding’ Mid-Stage Sleep Disorder Trial Data\n- JBL (+21.0%) — JBL Stock Heads For Best Week Since March 2020: What’s Driving Goldman Sachs’s Bullish Call Despite Price Target Cut?\n- TXG (+17.5%) — 10x Genomics Soars 15% as Life Science Tools Stocks Rally\n- PRAX (-8.6%) — Praxis Precision Medicines' Relutrigine CRL Could Weigh on Ulixacaltamide Outlook, RBC Says\n- KRYS (-6.4%) — Krystal Biotech Announces Positive Clinical Results Demonstrating Clinical and Molecular Proof of Concept for KB111 in Patients with Hailey-Hailey Disease\n- LVS (-6.1%) — Citigroup Adjusts Las Vegas Sands Price Target to $45.40 From $60\n\nAI-related stocks\n- AMD (+9.3%) — ‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally\n- SMCI (+9.2%) — Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue “Up an Impressive 92%”\n- ARM (+9.2%) — Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook\n- CRM (-2.7%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- NOW (-1.8%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nHong Kong market\n- Indices: HSI -0.4% to 21,875.59 · HSTECH -0.0% to 3,556.27 · HSCE -0.2% to 7,475.48.\n- Breadth: 11 of 31 focus stocks advanced; 20 declined.\n- 0992.HK (+5.5%) — Lenovo renews and expands European PC repair contract with Solutions30\n- 0763.HK (+1.8%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0175.HK (-2.1%) — Endava and Geely Strengthen Strategic Partnership to Support Increased Global Sales\n- 9999.HK (-1.9%) — NetEase Cloud Music (SEHK:9899) Stock Still Looks Below Fair Value On Cash Flow\n\nNot financial advice.",
-  "briefZh": "美股收市摘要 — 2026年12月16日星期三\n\n市場概覽\n- 指數：標普500 +1.2% 至 6,974.08 · 納斯達克綜合 +1.5% 至 23,448.50 · 道瓊斯 +0.4% 至 47,916.42 · 羅素2000 +0.8% 至 2,606.77。\n- 消息面：US stocks jump with tech; US yields, dollar also rise；Why Halliburton (HAL) Outpaced the Stock Market Today。\n- 跨資產：10年期債息 4.89%（+6bp）· 美匯指數 106.47（-0.1%）· 紐約期油 $79.56（+1.6%）· VIX 23.77（-6.4%）。\n- 市況：風險偏好。標普500 五個交易日跌 3.9%；AI 板塊 23 隻中有 19 隻上升。\n\n重點股票\n- ALKS（+27.2%）— ALKS Stock Clocks Best Day In Over 10 Years After ‘Outstanding’ Mid-Stage Sleep Disorder Trial Data\n- JBL（+21.0%）— JBL Stock Heads For Best Week Since March 2020: What’s Driving Goldman Sachs’s Bullish Call Despite Price Target Cut?\n- TXG（+17.5%）— 10x Genomics Soars 15% as Life Science Tools Stocks Rally\n- PRAX（-8.6%）— Praxis Precision Medicines' Relutrigine CRL Could Weigh on Ulixacaltamide Outlook, RBC Says\n- KRYS（-6.4%）— Krystal Biotech Announces Positive Clinical Results Demonstrating Clinical and Molecular Proof of Concept for KB111 in Patients with Hailey-Hailey Disease\n- LVS（-6.1%）— Citigroup Adjusts Las Vegas Sands Price Target to $45.40 From $60\n\nAI 相關股票\n- AMD（+9.3%）— ‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally\n- SMCI（+9.2%）— Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue “Up an Impressive 92%”\n- ARM（+9.2%）— Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook\n- CRM（-2.7%）— 跟隨大市向下，暫無公司層面消息。\n- NOW（-1.8%）— 跟隨大市向下，暫無公司層面消息。\n\n香港市場\n- 指數：恒生指數 -0.4% 至 21,875.59 · 恒生科技指數 -0.0% 至 3,556.27 · 國企指數 -0.2% 至 7,475.48。\n- 焦點股 31 隻中，11 隻上升、20 隻下跌。\n- 聯想集團（+5.5%）— Lenovo renews and expands European PC repair contract with Solutions30\n- 中興通訊（+1.8%）— 跟隨大市向上，暫無公司層面消息。\n- 吉利汽車（-2.1%）— Endava and Geely Strengthen Strategic Partnership to Support Increased Global Sales\n- 網易（-1.9%）— NetEase Cloud Music (SEHK:9899) Stock Still Looks Below Fair Value On Cash Flow\n\n以上不構成投資建議。"
+  "brief": "US Market Recap — Thursday, December 17, 2026\n\nMarket overview\n- Indices: SPX +3.2% to 7,196.60 · COMP +4.1% to 24,420.18 · DJI +2.2% to 48,973.79 · RUT +2.3% to 2,667.86.\n- Drivers: Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike; For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100.\n- Cross-asset: 10Y 4.97% (+8bp) · DXY 105.97 (-0.6%) · WTI $80.68 (+3.0%) · VIX 20.38 (-14.3%).\n- Tone: risk-on. The S&P 500 is +2.1% over five sessions and the AI complex rose in 19 of 23 names.\n\nHighlighted stocks\n- CRDO (+15.7%) — Credo Soars 12% as Anthropic’s $17 Billion Nvidia Chip Hunt Extends Chip Rally\n- ALAB (+14.7%) — Astera Labs Soars 9% as Chip Rally Extends on Anthropic’s $17 Billion Nvidia Chip Debt Talks\n- SITM (+13.9%) — Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work”\n- LEN (-5.5%) — Lennar's Weak Fiscal Q4 Results Driven by Differentiated Operating Strategy, UBS Says\n- SPOT (-5.0%) — Spotify (SPOT) Stock Sinks As Market Gains: Here's Why\n- JBS (-4.9%) — Market Chatter: JBS Unit Pilgrim's Pride Faces Probe Over $5 Million Trump Inauguration Donation\n\nAI-related stocks\n- AMD (+9.3%) — Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnick’s defense of Jensen Huang\n- SMCI (+9.2%) — Super Micro Computer (SMCI) After AI Demand Reassurance And Product Launches Looks Undervalued\n- ARM (+9.2%) — Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”\n- CRM (-2.7%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- NOW (-1.8%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nHong Kong market\n- Indices: HSI +0.8% to 22,122.65 · HSTECH +1.2% to 3,597.92 · HSCE +1.0% to 7,562.42.\n- Breadth: 30 of 31 focus stocks advanced; 1 declined.\n- 1347.HK (+4.1%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 6862.HK (+3.4%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 1024.HK (-1.1%) — Kuaishou's Kling hits 45-second AI video, six days after Alibaba\n\nNot financial advice.",
+  "briefZh": "美股收市摘要 — 2026年12月17日星期四\n\n市場概覽\n- 指數：標普500 +3.2% 至 7,196.60 · 納斯達克綜合 +4.1% 至 24,420.18 · 道瓊斯 +2.2% 至 48,973.79 · 羅素2000 +2.3% 至 2,667.86。\n- 消息面：Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike；For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100。\n- 跨資產：10年期債息 4.97%（+8bp）· 美匯指數 105.97（-0.6%）· 紐約期油 $80.68（+3.0%）· VIX 20.38（-14.3%）。\n- 市況：風險偏好。標普500 五個交易日升 2.1%；AI 板塊 23 隻中有 19 隻上升。\n\n重點股票\n- CRDO（+15.7%）— Credo Soars 12% as Anthropic’s $17 Billion Nvidia Chip Hunt Extends Chip Rally\n- ALAB（+14.7%）— Astera Labs Soars 9% as Chip Rally Extends on Anthropic’s $17 Billion Nvidia Chip Debt Talks\n- SITM（+13.9%）— Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work”\n- LEN（-5.5%）— Lennar's Weak Fiscal Q4 Results Driven by Differentiated Operating Strategy, UBS Says\n- SPOT（-5.0%）— Spotify (SPOT) Stock Sinks As Market Gains: Here's Why\n- JBS（-4.9%）— Market Chatter: JBS Unit Pilgrim's Pride Faces Probe Over $5 Million Trump Inauguration Donation\n\nAI 相關股票\n- AMD（+9.3%）— Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnick’s defense of Jensen Huang\n- SMCI（+9.2%）— Super Micro Computer (SMCI) After AI Demand Reassurance And Product Launches Looks Undervalued\n- ARM（+9.2%）— Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”\n- CRM（-2.7%）— 跟隨大市向下，暫無公司層面消息。\n- NOW（-1.8%）— 跟隨大市向下，暫無公司層面消息。\n\n香港市場\n- 指數：恒生指數 +0.8% 至 22,122.65 · 恒生科技指數 +1.2% 至 3,597.92 · 國企指數 +1.0% 至 7,562.42。\n- 焦點股 31 隻中，30 隻上升、1 隻下跌。\n- 華虹半導體（+4.1%）— 跟隨大市向上，暫無公司層面消息。\n- 海底撈（+3.4%）— 跟隨大市向上，暫無公司層面消息。\n- 快手（-1.1%）— Kuaishou's Kling hits 45-second AI video, six days after Alibaba\n\n以上不構成投資建議。"
 }
