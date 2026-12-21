@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T01:44:43.065Z",
-    "generatedAtHKT": "Sun, 20 Dec 2026, 09:44",
-    "todayET": "2026-12-19",
-    "todayHKT": "2026-12-20",
-    "weekdayET": "Saturday",
+    "generatedAt": "2026-12-21T01:55:59.523Z",
+    "generatedAtHKT": "Mon, 21 Dec 2026, 09:55",
+    "todayET": "2026-12-20",
+    "todayHKT": "2026-12-21",
+    "weekdayET": "Sunday",
     "sessionDate": "2026-12-18",
     "sessionLabel": "Friday, December 18, 2026",
     "sessionLabelZh": "2026年12月18日星期五",
@@ -13,8 +13,8 @@
     "note": "US markets are closed today (weekend). Showing the last completed session.",
     "noteZh": "今天美股休市（週末），以下為對上一個交易日的總結。",
     "tone": "Risk-on",
-    "wordCount": 415,
-    "wordCountZh": 1589,
+    "wordCount": 384,
+    "wordCountZh": 1236,
     "failures": [],
     "failureCount": 0,
     "sources": [
@@ -131,16 +131,16 @@
       "key": "dxy",
       "label": "US Dollar (DXY)",
       "labelZh": "美匯指數",
-      "display": "106.44",
-      "changePct": 0.22630632424631703,
+      "display": "106.24",
+      "changePct": -0.04610367922864844,
       "changeBp": null
     },
     {
       "key": "wti",
       "label": "WTI crude",
       "labelZh": "紐約期油",
-      "display": "$80.69",
-      "changePct": -0.3189818788078558,
+      "display": "$81.31",
+      "changePct": 0.07384314903846612,
       "changeBp": null
     },
     {
@@ -154,37 +154,24 @@
   ],
   "overview": [
     "Indices: SPX +1.5% to 7,301.33 · COMP +1.9% to 24,888.18 · DJI +1.2% to 49,574.63 · RUT +0.7% to 2,687.17.",
-    "Drivers: Wall Street stocks rally rolls on; Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC.",
-    "Cross-asset: 10Y 4.98% (+1bp) · DXY 106.44 (+0.2%) · WTI $80.69 (-0.3%) · VIX 17.39 (-14.7%).",
+    "Drivers: no single macro catalyst dominated the session.",
+    "Cross-asset: 10Y 4.98% (+1bp) · DXY 106.24 (-0.0%) · WTI $81.31 (+0.1%) · VIX 17.39 (-14.7%).",
     "Tone: risk-on. The S&P 500 is +3.3% over five sessions and the AI complex rose in 19 of 23 names."
   ],
   "overviewZh": [
     "指數：標普500 +1.5% 至 7,301.33 · 納斯達克綜合 +1.9% 至 24,888.18 · 道瓊斯 +1.2% 至 49,574.63 · 羅素2000 +0.7% 至 2,687.17。",
-    "消息面：Wall Street stocks rally rolls on；Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC。",
-    "跨資產：10年期債息 4.98%（+1bp）· 美匯指數 106.44（+0.2%）· 紐約期油 $80.69（-0.3%）· VIX 17.39（-14.7%）。",
+    "消息面：本交易日未有單一主導因素。",
+    "跨資產：10年期債息 4.98%（+1bp）· 美匯指數 106.24（-0.0%）· 紐約期油 $81.31（+0.1%）· VIX 17.39（-14.7%）。",
     "市況：風險偏好。標普500 五個交易日升 3.3%；AI 板塊 23 隻中有 19 隻上升。"
   ],
-  "drivers": [
-    {
-      "text": "Wall Street stocks rally rolls on",
-      "publisher": "AFP",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html",
-      "zh": "Wall Street stocks rally rolls on"
-    },
-    {
-      "text": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC",
-      "publisher": "GlobeNewswire",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/hepsiburada-announces-intent-delist-american-220000902.html",
-      "zh": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC"
-    }
-  ],
+  "drivers": [],
   "movers": {
     "gainers": [
       {
         "sym": "QNT",
         "name": "Quantinuum",
         "price": 67.7,
-        "changePct": 16.2431,
+        "changePct": 16.243124,
         "direction": "up",
         "reason": "Quantinuum (QNT) Stock Looks Stretched Following A Quantum Manufacturing Deal",
         "reasonZh": "",
@@ -193,14 +180,14 @@
       },
       {
         "sym": "ANT",
-        "name": "Anthropic, PBC Class A Common Stock",
+        "name": "Anthropic, PBC",
         "price": 155.07,
         "changePct": 12.778187,
         "direction": "up",
-        "reason": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/coreweave-soars-36-week-ai-193644597.html",
-        "publisher": "TIKR"
+        "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
+        "reasonZh": "跟隨大市向上，暫無公司層面消息。",
+        "reasonUrl": "",
+        "publisher": ""
       },
       {
         "sym": "IONQ",
@@ -219,7 +206,7 @@
         "sym": "PRAX",
         "name": "Praxis Precision Medicines",
         "price": 314.19,
-        "changePct": -13.0992,
+        "changePct": -13.0991535,
         "direction": "down",
         "reason": "Praxis Precision Shares Fall After Recent FDA Setback",
         "reasonZh": "",
@@ -243,10 +230,10 @@
         "price": 31.75,
         "changePct": -6.6451,
         "direction": "down",
-        "reason": "Two years into his ‘turnaround,’ Nike CEO Elliott Hill is seeing sales fall in nearly every part of the business",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/two-years-turnaround-nike-ceo-100000189.html",
-        "publisher": "Fortune"
+        "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
+        "reasonZh": "跟隨大市向下，暫無公司層面消息。",
+        "reasonUrl": "",
+        "publisher": ""
       }
     ]
   },
@@ -787,10 +774,10 @@
           806.3699951171875
         ],
         "direction": "down",
-        "reason": "“There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped Contracts Mean Fewer Blowouts Ahead",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/wasn-t-big-beat-raise-232103599.html",
-        "publisher": "TIKR"
+        "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
+        "reasonZh": "跟隨大市向下，暫無公司層面消息。",
+        "reasonUrl": "",
+        "publisher": ""
       },
       {
         "sym": "CRM",
@@ -823,20 +810,19 @@
     "total": 23
   },
   "hk": {
-    "sessionDate": "2026-12-18",
-    "sessionLabel": "Friday, December 18, 2026",
-    "sessionLabelZh": "2026年12月18日星期五",
+    "sessionDate": "2026-12-21",
+    "sessionLabel": "Monday, December 21, 2026",
+    "sessionLabelZh": "2026年12月21日星期一",
     "indices": [
       {
         "sym": "^HSI",
         "name": "Hang Seng Index",
         "nameZh": "恒生指數",
         "short": "HSI",
-        "price": 22006.64,
-        "changePct": 0.6125027424796148,
-        "weekChangePct": -0.9932310138611622,
+        "price": 22203.22,
+        "changePct": 0.8932761772902253,
+        "weekChangePct": -0.5783015527227042,
         "spark": [
-          22351.859375,
           22552.779296875,
           22443.2890625,
           22424.4296875,
@@ -845,7 +831,8 @@
           22126.359375,
           21956.810546875,
           21872.669921875,
-          22006.640625
+          22006.640625,
+          22203.220703125
         ]
       },
       {
@@ -853,12 +840,12 @@
         "name": "Hang Seng Tech",
         "nameZh": "恒生科技指數",
         "short": "HSTECH",
-        "price": 3552.74,
-        "changePct": -0.034609183532785526,
+        "price": 3616.55,
+        "changePct": 1.7960785196777795,
         "weekChangePct": null,
         "spark": [
-          3553.97,
-          3552.74
+          3552.74,
+          3616.55
         ]
       },
       {
@@ -866,11 +853,10 @@
         "name": "Hang Seng China Enterprises",
         "nameZh": "國企指數",
         "short": "HSCE",
-        "price": 7514.94,
-        "changePct": 0.5647152946268497,
-        "weekChangePct": -0.24530665568089915,
+        "price": 7594.92,
+        "changePct": 1.0642797027301754,
+        "weekChangePct": 0.09449338572040666,
         "spark": [
-          7495.18994140625,
           7552.31982421875,
           7518.9501953125,
           7541.41015625,
@@ -879,31 +865,19 @@
           7535.6201171875,
           7487.919921875,
           7472.740234375,
-          7514.93994140625
+          7514.93994140625,
+          7594.919921875
         ]
       }
     ],
     "movers": {
       "gainers": [
         {
-          "sym": "0669.HK",
-          "name": "Techtronic Industries Company",
-          "nameZh": "創科實業",
-          "price": 133.7,
-          "changePct": 2.5306773053819676,
-          "currency": "HKD",
-          "direction": "up",
-          "reason": "Techtronic Industries (SEHK:669) Stock May Be 5% Undervalued On Cash Flow",
-          "reasonZh": "",
-          "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/techtronic-industries-sehk-669-stock-171318366.html",
-          "publisher": "Simply Wall St."
-        },
-        {
-          "sym": "1347.HK",
-          "name": "Hua Hong Grace Semiconductor",
-          "nameZh": "華虹半導體",
-          "price": 73.9,
-          "changePct": 2.142367773942988,
+          "sym": "9999.HK",
+          "name": "NetEase,",
+          "nameZh": "網易",
+          "price": 171,
+          "changePct": 3.0120481927710774,
           "currency": "HKD",
           "direction": "up",
           "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
@@ -912,11 +886,24 @@
           "publisher": ""
         },
         {
-          "sym": "0001.HK",
-          "name": "CK Hutchison Holdings",
-          "nameZh": "長和",
-          "price": 62.5,
-          "changePct": 1.874493161338875,
+          "sym": "1024.HK",
+          "name": "Kuaishou Technology",
+          "nameZh": "快手",
+          "price": 21.96,
+          "changePct": 3.0018733527646724,
+          "currency": "HKD",
+          "direction": "up",
+          "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
+          "reasonZh": "跟隨大市向上，暫無公司層面消息。",
+          "reasonUrl": "",
+          "publisher": ""
+        },
+        {
+          "sym": "0175.HK",
+          "name": "Geely Automobile Holdings",
+          "nameZh": "吉利汽車",
+          "price": 14.12,
+          "changePct": 2.8404978610744536,
           "currency": "HKD",
           "direction": "up",
           "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
@@ -927,11 +914,11 @@
       ],
       "losers": [
         {
-          "sym": "3690.HK",
-          "name": "Meituan",
-          "nameZh": "美團",
-          "price": 67.35,
-          "changePct": -1.0286620811821412,
+          "sym": "0027.HK",
+          "name": "Galaxy Entertainment Group",
+          "nameZh": "銀河娛樂",
+          "price": 30.58,
+          "changePct": -1.2273875064717998,
           "currency": "HKD",
           "direction": "down",
           "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
@@ -940,11 +927,11 @@
           "publisher": ""
         },
         {
-          "sym": "9888.HK",
-          "name": "Baidu,",
-          "nameZh": "百度集團",
-          "price": 60.2,
-          "changePct": -0.986839607977108,
+          "sym": "1347.HK",
+          "name": "Hua Hong Grace Semiconductor",
+          "nameZh": "華虹半導體",
+          "price": 73.1,
+          "changePct": -1.082548085574342,
           "currency": "HKD",
           "direction": "down",
           "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
@@ -953,24 +940,24 @@
           "publisher": ""
         },
         {
-          "sym": "9988.HK",
-          "name": "Alibaba Group Holding",
-          "nameZh": "阿里巴巴",
-          "price": 81.45,
-          "changePct": -0.6707354289729461,
+          "sym": "0293.HK",
+          "name": "Cathay Pacific Airways",
+          "nameZh": "國泰航空",
+          "price": 14.56,
+          "changePct": -0.9523768126867505,
           "currency": "HKD",
           "direction": "down",
-          "reason": "Market Chatter: Alibaba Annualized Revenue From AI Offerings Tops $4.47 Billion",
-          "reasonZh": "",
-          "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/market-chatter-alibaba-annualized-revenue-113226739.html",
-          "publisher": "MT Newswires"
+          "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
+          "reasonZh": "跟隨大市向下，暫無公司層面消息。",
+          "reasonUrl": "",
+          "publisher": ""
         }
       ]
     },
-    "upCount": 24,
-    "downCount": 6,
+    "upCount": 20,
+    "downCount": 8,
     "total": 31
   },
-  "brief": "US Market Recap — Friday, December 18, 2026\n\nUS markets are closed today (Saturday). Below is the last completed session.\n\nMarket overview\n- Indices: SPX +1.5% to 7,301.33 · COMP +1.9% to 24,888.18 · DJI +1.2% to 49,574.63 · RUT +0.7% to 2,687.17.\n- Drivers: Wall Street stocks rally rolls on; Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC.\n- Cross-asset: 10Y 4.98% (+1bp) · DXY 106.44 (+0.2%) · WTI $80.69 (-0.3%) · VIX 17.39 (-14.7%).\n- Tone: risk-on. The S&P 500 is +3.3% over five sessions and the AI complex rose in 19 of 23 names.\n\nHighlighted stocks\n- QNT (+16.2%) — Quantinuum (QNT) Stock Looks Stretched Following A Quantum Manufacturing Deal\n- ANT (+12.8%) — CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?\n- IONQ (+11.1%) — IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?\n- PRAX (-13.1%) — Praxis Precision Shares Fall After Recent FDA Setback\n- KOD (-9.9%) — Kodiak Sciences Eye Drug Meets Phase 3 Goal, Delivering Significant Vision Gains\n- NKE (-6.6%) — Two years into his ‘turnaround,’ Nike CEO Elliott Hill is seeing sales fall in nearly every part of the business\n\nAI-related stocks\n- CRWD (+5.8%) — Wells Fargo Raises Its Zscaler Target to $315. Is It Still Too Low?\n- PLTR (+4.9%) — Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes\n- SNOW (+3.4%) — Australia Data Integration Market Forecast to Grow from $1.15 Billion (2025) to $3.41 Billion by 2035, Profiling Snowflake, Databricks, Boomi & 6 Other Key Players\n- MU (-6.2%) — “There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped Contracts Mean Fewer Blowouts Ahead\n- CRM (-1.0%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nHong Kong market\n- Indices: HSI +0.6% to 22,006.64 · HSTECH -0.0% to 3,552.74 · HSCE +0.6% to 7,514.94.\n- Breadth: 24 of 31 focus stocks advanced; 6 declined.\n- 0669.HK (+2.5%) — Techtronic Industries (SEHK:669) Stock May Be 5% Undervalued On Cash Flow\n- 1347.HK (+2.1%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 3690.HK (-1.0%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 9888.HK (-1.0%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
-  "briefZh": "美股收市摘要 — 2026年12月18日星期五\n\n今天美股休市（週六）。以下為對上一個交易日的總結。\n\n市場概覽\n- 指數：標普500 +1.5% 至 7,301.33 · 納斯達克綜合 +1.9% 至 24,888.18 · 道瓊斯 +1.2% 至 49,574.63 · 羅素2000 +0.7% 至 2,687.17。\n- 消息面：Wall Street stocks rally rolls on；Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC。\n- 跨資產：10年期債息 4.98%（+1bp）· 美匯指數 106.44（+0.2%）· 紐約期油 $80.69（-0.3%）· VIX 17.39（-14.7%）。\n- 市況：風險偏好。標普500 五個交易日升 3.3%；AI 板塊 23 隻中有 19 隻上升。\n\n重點股票\n- QNT（+16.2%）— Quantinuum (QNT) Stock Looks Stretched Following A Quantum Manufacturing Deal\n- ANT（+12.8%）— CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?\n- IONQ（+11.1%）— IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?\n- PRAX（-13.1%）— Praxis Precision Shares Fall After Recent FDA Setback\n- KOD（-9.9%）— Kodiak Sciences Eye Drug Meets Phase 3 Goal, Delivering Significant Vision Gains\n- NKE（-6.6%）— Two years into his ‘turnaround,’ Nike CEO Elliott Hill is seeing sales fall in nearly every part of the business\n\nAI 相關股票\n- CRWD（+5.8%）— Wells Fargo Raises Its Zscaler Target to $315. Is It Still Too Low?\n- PLTR（+4.9%）— Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes\n- SNOW（+3.4%）— Australia Data Integration Market Forecast to Grow from $1.15 Billion (2025) to $3.41 Billion by 2035, Profiling Snowflake, Databricks, Boomi & 6 Other Key Players\n- MU（-6.2%）— “There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped Contracts Mean Fewer Blowouts Ahead\n- CRM（-1.0%）— 跟隨大市向下，暫無公司層面消息。\n\n香港市場\n- 指數：恒生指數 +0.6% 至 22,006.64 · 恒生科技指數 -0.0% 至 3,552.74 · 國企指數 +0.6% 至 7,514.94。\n- 焦點股 31 隻中，24 隻上升、6 隻下跌。\n- 創科實業（+2.5%）— Techtronic Industries (SEHK:669) Stock May Be 5% Undervalued On Cash Flow\n- 華虹半導體（+2.1%）— 跟隨大市向上，暫無公司層面消息。\n- 美團（-1.0%）— 跟隨大市向下，暫無公司層面消息。\n- 百度集團（-1.0%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
+  "brief": "US Market Recap — Friday, December 18, 2026\n\nUS markets are closed today (Sunday). Below is the last completed session.\n\nMarket overview\n- Indices: SPX +1.5% to 7,301.33 · COMP +1.9% to 24,888.18 · DJI +1.2% to 49,574.63 · RUT +0.7% to 2,687.17.\n- Drivers: no single macro catalyst dominated the session.\n- Cross-asset: 10Y 4.98% (+1bp) · DXY 106.24 (-0.0%) · WTI $81.31 (+0.1%) · VIX 17.39 (-14.7%).\n- Tone: risk-on. The S&P 500 is +3.3% over five sessions and the AI complex rose in 19 of 23 names.\n\nHighlighted stocks\n- QNT (+16.2%) — Quantinuum (QNT) Stock Looks Stretched Following A Quantum Manufacturing Deal\n- ANT (+12.8%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- IONQ (+11.1%) — IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?\n- PRAX (-13.1%) — Praxis Precision Shares Fall After Recent FDA Setback\n- KOD (-9.9%) — Kodiak Sciences Eye Drug Meets Phase 3 Goal, Delivering Significant Vision Gains\n- NKE (-6.6%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nAI-related stocks\n- CRWD (+5.8%) — Wells Fargo Raises Its Zscaler Target to $315. Is It Still Too Low?\n- PLTR (+4.9%) — Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes\n- SNOW (+3.4%) — Australia Data Integration Market Forecast to Grow from $1.15 Billion (2025) to $3.41 Billion by 2035, Profiling Snowflake, Databricks, Boomi & 6 Other Key Players\n- MU (-6.2%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- CRM (-1.0%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nHong Kong market\n- Indices: HSI +0.9% to 22,203.22 · HSTECH +1.8% to 3,616.55 · HSCE +1.1% to 7,594.92.\n- Breadth: 20 of 31 focus stocks advanced; 8 declined.\n- 9999.HK (+3.0%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 1024.HK (+3.0%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0027.HK (-1.2%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 1347.HK (-1.1%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
+  "briefZh": "美股收市摘要 — 2026年12月18日星期五\n\n今天美股休市（週日）。以下為對上一個交易日的總結。\n\n市場概覽\n- 指數：標普500 +1.5% 至 7,301.33 · 納斯達克綜合 +1.9% 至 24,888.18 · 道瓊斯 +1.2% 至 49,574.63 · 羅素2000 +0.7% 至 2,687.17。\n- 消息面：本交易日未有單一主導因素。\n- 跨資產：10年期債息 4.98%（+1bp）· 美匯指數 106.24（-0.0%）· 紐約期油 $81.31（+0.1%）· VIX 17.39（-14.7%）。\n- 市況：風險偏好。標普500 五個交易日升 3.3%；AI 板塊 23 隻中有 19 隻上升。\n\n重點股票\n- QNT（+16.2%）— Quantinuum (QNT) Stock Looks Stretched Following A Quantum Manufacturing Deal\n- ANT（+12.8%）— 跟隨大市向上，暫無公司層面消息。\n- IONQ（+11.1%）— IonQ Is Down 20% in 2026 Despite Today’s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?\n- PRAX（-13.1%）— Praxis Precision Shares Fall After Recent FDA Setback\n- KOD（-9.9%）— Kodiak Sciences Eye Drug Meets Phase 3 Goal, Delivering Significant Vision Gains\n- NKE（-6.6%）— 跟隨大市向下，暫無公司層面消息。\n\nAI 相關股票\n- CRWD（+5.8%）— Wells Fargo Raises Its Zscaler Target to $315. Is It Still Too Low?\n- PLTR（+4.9%）— Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes\n- SNOW（+3.4%）— Australia Data Integration Market Forecast to Grow from $1.15 Billion (2025) to $3.41 Billion by 2035, Profiling Snowflake, Databricks, Boomi & 6 Other Key Players\n- MU（-6.2%）— 跟隨大市向下，暫無公司層面消息。\n- CRM（-1.0%）— 跟隨大市向下，暫無公司層面消息。\n\n香港市場\n- 指數：恒生指數 +0.9% 至 22,203.22 · 恒生科技指數 +1.8% 至 3,616.55 · 國企指數 +1.1% 至 7,594.92。\n- 焦點股 31 隻中，20 隻上升、8 隻下跌。\n- 網易（+3.0%）— 跟隨大市向上，暫無公司層面消息。\n- 快手（+3.0%）— 跟隨大市向上，暫無公司層面消息。\n- 銀河娛樂（-1.2%）— 跟隨大市向下，暫無公司層面消息。\n- 華虹半導體（-1.1%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
 }
