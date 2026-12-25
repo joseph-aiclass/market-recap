@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T03:04:32.078Z",
-    "generatedAtHKT": "Thu, 24 Dec 2026, 11:04",
-    "todayET": "2026-12-23",
-    "todayHKT": "2026-12-24",
-    "weekdayET": "Wednesday",
-    "sessionDate": "2026-12-23",
-    "sessionLabel": "Wednesday, December 23, 2026",
-    "sessionLabelZh": "2026年12月23日星期三",
+    "generatedAt": "2026-12-25T02:56:16.477Z",
+    "generatedAtHKT": "Fri, 25 Dec 2026, 10:56",
+    "todayET": "2026-12-24",
+    "todayHKT": "2026-12-25",
+    "weekdayET": "Thursday",
+    "sessionDate": "2026-12-24",
+    "sessionLabel": "Thursday, December 24, 2026",
+    "sessionLabelZh": "2026年12月24日星期四",
     "sessionCloseET": "16:00 ET",
     "weekend": false,
     "note": "Latest completed US session.",
     "noteZh": "最新完成的美股交易日。",
     "tone": "Risk-on",
-    "wordCount": 421,
-    "wordCountZh": 1621,
+    "wordCount": 370,
+    "wordCountZh": 1314,
     "failures": [],
     "failureCount": 0,
     "sources": [
@@ -38,11 +38,10 @@
       "name": "S&P 500",
       "nameZh": "標普500",
       "short": "SPX",
-      "price": 7378.44,
-      "changePct": 0.8249459029170181,
-      "weekChangePct": 5.79803871982445,
+      "price": 7430.93,
+      "changePct": 0.7114001711992834,
+      "weekChangePct": 3.2561219873995073,
       "spark": [
-        7046.56982421875,
         7066.169921875,
         6984.580078125,
         6893.4599609375,
@@ -51,7 +50,8 @@
         7301.330078125,
         7349.16015625,
         7318.06982421875,
-        7378.43994140625
+        7378.43994140625,
+        7430.93017578125
       ]
     },
     {
@@ -59,11 +59,10 @@
       "name": "Nasdaq Composite",
       "nameZh": "納斯達克綜合",
       "short": "COMP",
-      "price": 25028.963,
-      "changePct": 1.1435490391352943,
-      "weekChangePct": 6.740144958632754,
+      "price": 25187.15,
+      "changePct": 0.6320256502857502,
+      "weekChangePct": 3.140725059928995,
       "spark": [
-        23334.33984375,
         23587.9609375,
         23308.75,
         23106.4296875,
@@ -72,7 +71,8 @@
         24888.1796875,
         25017.279296875,
         24745.98046875,
-        25028.962890625
+        25028.9609375,
+        25187.150390625
       ]
     },
     {
@@ -80,11 +80,10 @@
       "name": "Dow Jones",
       "nameZh": "道瓊斯",
       "short": "DJI",
-      "price": 50106.46,
-      "changePct": 0.6533194653638885,
-      "weekChangePct": 4.570539653843886,
+      "price": 50539.15,
+      "changePct": 0.8635363422288211,
+      "weekChangePct": 3.196320735980418,
       "spark": [
-        49148.58984375,
         48993.87890625,
         48499.55078125,
         47713.51171875,
@@ -93,7 +92,8 @@
         49574.62890625,
         49799.828125,
         49781.23046875,
-        50106.4609375
+        50106.4609375,
+        50539.1484375
       ]
     },
     {
@@ -101,11 +101,10 @@
       "name": "Russell 2000",
       "nameZh": "羅素2000",
       "short": "RUT",
-      "price": 2688.7798,
-      "changePct": 0.44491019165557866,
-      "weekChangePct": 3.146029953181184,
+      "price": 2701.3967,
+      "changePct": 0.46923508361707,
+      "weekChangePct": 1.257060705711388,
       "spark": [
-        2653.030029296875,
         2646.159912109375,
         2620.580078125,
         2585.550048828125,
@@ -114,7 +113,8 @@
         2687.169921875,
         2695.659912109375,
         2676.8701171875,
-        2688.77978515625
+        2688.780029296875,
+        2701.396728515625
       ]
     }
   ],
@@ -124,129 +124,129 @@
       "label": "US 10Y yield",
       "labelZh": "美國10年期債息",
       "display": "5.03%",
-      "changePct": 0.33924807416696456,
-      "changeBp": 1.699984359741169
+      "changePct": 0,
+      "changeBp": 0.000012207031208077979
     },
     {
       "key": "dxy",
       "label": "US Dollar (DXY)",
       "labelZh": "美匯指數",
-      "display": "106.24",
-      "changePct": -0.12597789046421282,
+      "display": "106.06",
+      "changePct": -0.28767485941351145,
       "changeBp": null
     },
     {
       "key": "wti",
       "label": "WTI crude",
       "labelZh": "紐約期油",
-      "display": "$81.08",
-      "changePct": -0.25833322931178015,
+      "display": "$80.93",
+      "changePct": -0.4428596460783085,
       "changeBp": null
     },
     {
       "key": "vix",
       "label": "VIX",
       "labelZh": "波動率指數",
-      "display": "15.68",
-      "changePct": -9.625360458651922,
+      "display": "14.82",
+      "changePct": -5.484697663352001,
       "changeBp": null
     }
   ],
   "overview": [
-    "Indices: SPX +0.8% to 7,378.44 · COMP +1.1% to 25,028.96 · DJI +0.7% to 50,106.46 · RUT +0.4% to 2,688.78.",
-    "Drivers: Wall Street gains, oil dips after US inflation report; Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges.",
-    "Cross-asset: 10Y 5.03% (+2bp) · DXY 106.24 (-0.1%) · WTI $81.08 (-0.3%) · VIX 15.68 (-9.6%).",
-    "Tone: risk-on. The S&P 500 is +5.8% over five sessions and the AI complex fell in 12 of 23 names."
+    "Indices: SPX +0.7% to 7,430.93 · COMP +0.6% to 25,187.15 · DJI +0.9% to 50,539.15 · RUT +0.5% to 2,701.40.",
+    "Drivers: Why Astrazeneca (AZN) Outpaced the Stock Market Today; Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today.",
+    "Cross-asset: 10Y 5.03% (+0bp) · DXY 106.06 (-0.3%) · WTI $80.93 (-0.4%) · VIX 14.82 (-5.5%).",
+    "Tone: risk-on. The S&P 500 is +3.3% over five sessions and the AI complex rose in 14 of 23 names."
   ],
   "overviewZh": [
-    "指數：標普500 +0.8% 至 7,378.44 · 納斯達克綜合 +1.1% 至 25,028.96 · 道瓊斯 +0.7% 至 50,106.46 · 羅素2000 +0.4% 至 2,688.78。",
-    "消息面：Wall Street gains, oil dips after US inflation report；Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges。",
-    "跨資產：10年期債息 5.03%（+2bp）· 美匯指數 106.24（-0.1%）· 紐約期油 $81.08（-0.3%）· VIX 15.68（-9.6%）。",
-    "市況：風險偏好。標普500 五個交易日升 5.8%；AI 板塊 23 隻中有 11 隻上升。"
+    "指數：標普500 +0.7% 至 7,430.93 · 納斯達克綜合 +0.6% 至 25,187.15 · 道瓊斯 +0.9% 至 50,539.15 · 羅素2000 +0.5% 至 2,701.40。",
+    "消息面：Why Astrazeneca (AZN) Outpaced the Stock Market Today；Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today。",
+    "跨資產：10年期債息 5.03%（+0bp）· 美匯指數 106.06（-0.3%）· 紐約期油 $80.93（-0.4%）· VIX 14.82（-5.5%）。",
+    "市況：風險偏好。標普500 五個交易日升 3.3%；AI 板塊 23 隻中有 14 隻上升。"
   ],
   "drivers": [
     {
-      "text": "Wall Street gains, oil dips after US inflation report",
-      "publisher": "Reuters",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html",
-      "zh": "Wall Street gains, oil dips after US inflation report"
+      "text": "Why Astrazeneca (AZN) Outpaced the Stock Market Today",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-astrazeneca-azn-outpaced-stock-221502222.html",
+      "zh": "Why Astrazeneca (AZN) Outpaced the Stock Market Today"
     },
     {
-      "text": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-      "zh": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges"
+      "text": "Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-solaredge-technologies-sedg-outpaced-221502631.html",
+      "zh": "Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today"
     }
   ],
   "movers": {
     "gainers": [
       {
-        "sym": "ANT",
-        "name": "Anthropic, PBC",
-        "price": 152.91,
-        "changePct": 10.9249,
+        "sym": "MAAS",
+        "name": "Maase",
+        "price": 24.3,
+        "changePct": 18.9427,
         "direction": "up",
-        "reason": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/anthropic-nvidia-ai-stock-wins-215002352.html",
-        "publisher": "Motley Fool"
+        "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
+        "reasonZh": "跟隨大市向上，暫無公司層面消息。",
+        "reasonUrl": "",
+        "publisher": ""
       },
       {
-        "sym": "CRWV",
-        "name": "CoreWeave",
-        "price": 55.74,
-        "changePct": 6.63861,
+        "sym": "MSTR",
+        "name": "Strategy",
+        "price": 65.9,
+        "changePct": 7.31152,
         "direction": "up",
-        "reason": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
+        "reason": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-surged-29-195713288.html",
-        "publisher": "24/7 Wall St."
+        "reasonUrl": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html",
+        "publisher": "Investing.com"
       },
       {
-        "sym": "SMCI",
-        "name": "Super Micro Computer",
-        "price": 27.4,
-        "changePct": 5.46574,
+        "sym": "GNRC",
+        "name": "Generac Holdings",
+        "price": 239.55,
+        "changePct": 6.40992,
         "direction": "up",
-        "reason": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
+        "reason": "Piper Sandler Calls Grid Rule Milder Than Feared as Generac Stock Jumps 6.4%",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-surged-29-195713288.html",
-        "publisher": "24/7 Wall St."
+        "reasonUrl": "https://finance.yahoo.com/energy/articles/piper-sandler-calls-grid-rule-172640942.html",
+        "publisher": "GuruFocus.com"
       }
     ],
     "losers": [
       {
-        "sym": "ASTS",
-        "name": "AST SpaceMobile",
-        "price": 28.56,
-        "changePct": -5.17929,
+        "sym": "VSAT",
+        "name": "Viasat",
+        "price": 60.96,
+        "changePct": -4.63079,
         "direction": "down",
-        "reason": "AST SpaceMobile (ASTS) Stock May Be Overvalued Despite Fresh Satellite Partnership News",
+        "reason": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-stock-may-141139997.html",
-        "publisher": "Simply Wall St."
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-down-8-today-185641185.html",
+        "publisher": "24/7 Wall St."
       },
       {
-        "sym": "IONQ",
-        "name": "IonQ",
-        "price": 31.21,
-        "changePct": -4.55658,
+        "sym": "SMTC",
+        "name": "Semtech",
+        "price": 112.11,
+        "changePct": -3.75172,
         "direction": "down",
-        "reason": "Why IonQ, Rigetti and D-Wave Stocks Plunged Tuesday",
+        "reason": "Semtech (SMTC) Up 35.6% Since Last Earnings Report: Can It Continue?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/technology/articles/why-ionq-rigetti-d-wave-111756383.html",
-        "publisher": "GuruFocus.com"
-      },
-      {
-        "sym": "ZETA",
-        "name": "Zeta Global Holdings",
-        "price": 36.8,
-        "changePct": -3.28515,
-        "direction": "down",
-        "reason": "SYMBOTIC INC (SYM) Down 9% Since Last Earnings Report: Can It Rebound?",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/symbotic-inc-sym-down-9-153003167.html",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/semtech-smtc-35-6-since-153003921.html",
         "publisher": "Zacks"
+      },
+      {
+        "sym": "TSEM",
+        "name": "Tower Semiconductor",
+        "price": 133.07,
+        "changePct": -3.712,
+        "direction": "down",
+        "reason": "3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules",
+        "reasonZh": "",
+        "reasonUrl": "https://finance.yahoo.com/technology/articles/3-chip-stocks-lower-china-020927735.html",
+        "publisher": "Simply Wall St."
       }
     ]
   },
@@ -259,10 +259,9 @@
           {
             "sym": "NVDA",
             "name": "NVIDIA",
-            "price": 140.81,
-            "changePct": 4.357819018742082,
+            "price": 141.83,
+            "changePct": 0.7243834174746722,
             "spark": [
-              125.56999969482422,
               127.52999877929688,
               123.62000274658203,
               119.22000122070312,
@@ -271,16 +270,16 @@
               141.22000122070312,
               141.44000244140625,
               134.92999267578125,
-              140.80999755859375
+              140.80999755859375,
+              141.8300018310547
             ]
           },
           {
             "sym": "AVGO",
             "name": "Broadcom",
-            "price": 399.65,
-            "changePct": 2.753635879017513,
+            "price": 398.38,
+            "changePct": -0.31777531166453654,
             "spark": [
-              322.6600036621094,
               350.79998779296875,
               348.1199951171875,
               349.95001220703125,
@@ -289,70 +288,16 @@
               391.04998779296875,
               399.7900085449219,
               388.94000244140625,
-              399.6499938964844
-            ]
-          },
-          {
-            "sym": "AMD",
-            "name": "AMD",
-            "price": 487.62,
-            "changePct": 2.5187074467661885,
-            "spark": [
-              407.45001220703125,
-              420.2799987792969,
-              408.5,
-              415.7900085449219,
-              454.45001220703125,
-              507.17999267578125,
-              512.8400268554688,
-              504.94000244140625,
-              475.6400146484375,
-              487.6199951171875
-            ]
-          },
-          {
-            "sym": "MRVL",
-            "name": "Marvell",
-            "price": 164.58,
-            "changePct": 1.8881960470544579,
-            "spark": [
-              145.1699981689453,
-              148.86000061035156,
-              147.50999450683594,
-              149.16000366210938,
-              159.14999389648438,
-              176.69000244140625,
-              175.1999969482422,
-              174.89999389648438,
-              161.52999877929688,
-              164.5800018310547
-            ]
-          },
-          {
-            "sym": "ASML",
-            "name": "ASML",
-            "price": 1365.01,
-            "changePct": 1.1118525752314756,
-            "spark": [
-              1247.010009765625,
-              1313.1099853515625,
-              1271.5699462890625,
-              1271.989990234375,
-              1329.4599609375,
-              1396.199951171875,
-              1434.4300537109375,
-              1408.56005859375,
-              1350,
-              1365.010009765625
+              399.6499938964844,
+              398.3800048828125
             ]
           },
           {
             "sym": "TSM",
             "name": "TSMC",
-            "price": 349.85,
-            "changePct": 0.7951856275737024,
+            "price": 348.11,
+            "changePct": -0.4973619327130363,
             "spark": [
-              324.260009765625,
               330.9700012207031,
               323.20001220703125,
               317.4100036621094,
@@ -361,16 +306,34 @@
               355.05999755859375,
               358.0400085449219,
               347.0899963378906,
-              349.8500061035156
+              349.8500061035156,
+              348.1099853515625
+            ]
+          },
+          {
+            "sym": "AMD",
+            "name": "AMD",
+            "price": 481.1,
+            "changePct": -1.337104523801358,
+            "spark": [
+              420.2799987792969,
+              408.5,
+              415.7900085449219,
+              454.45001220703125,
+              507.17999267578125,
+              512.8400268554688,
+              504.94000244140625,
+              475.6400146484375,
+              487.6199951171875,
+              481.1000061035156
             ]
           },
           {
             "sym": "MU",
             "name": "Micron",
-            "price": 771.03,
-            "changePct": -0.37341762418566793,
+            "price": 760.19,
+            "changePct": -1.405915002474556,
             "spark": [
-              709.77001953125,
               756.75,
               739.6500244140625,
               743.260009765625,
@@ -379,17 +342,16 @@
               806.3699951171875,
               800,
               773.9199829101562,
-              771.030029296875
+              771.030029296875,
+              760.1900024414062
             ]
           },
           {
             "sym": "ARM",
             "name": "Arm Holdings",
-            "price": 187.6,
-            "changePct": -5.106486927620335,
+            "price": 184.79,
+            "changePct": -1.4978745873986177,
             "spark": [
-              161.13999938964844,
-              152.1199951171875,
               156.9499969482422,
               151.89999389648438,
               156.44000244140625,
@@ -397,7 +359,45 @@
               192.60000610351562,
               195.25,
               197.1999969482422,
-              187.1300048828125
+              187.1300048828125,
+              187.60000610351562,
+              184.7899932861328
+            ]
+          },
+          {
+            "sym": "ASML",
+            "name": "ASML",
+            "price": 1344.54,
+            "changePct": -1.4996205563825638,
+            "spark": [
+              1313.1099853515625,
+              1271.5699462890625,
+              1271.989990234375,
+              1329.4599609375,
+              1396.199951171875,
+              1434.4300537109375,
+              1408.56005859375,
+              1350,
+              1365.010009765625,
+              1344.5400390625
+            ]
+          },
+          {
+            "sym": "MRVL",
+            "name": "Marvell",
+            "price": 160.61,
+            "changePct": -2.4122014683037984,
+            "spark": [
+              148.86000061035156,
+              147.50999450683594,
+              149.16000366210938,
+              159.14999389648438,
+              176.69000244140625,
+              175.1999969482422,
+              174.89999389648438,
+              161.52999877929688,
+              164.5800018310547,
+              160.61000061035156
             ]
           }
         ]
@@ -407,84 +407,11 @@
         "categoryZh": "雲端巨頭",
         "stocks": [
           {
-            "sym": "META",
-            "name": "Meta Platforms",
-            "price": 730.22,
-            "changePct": 1.3218159313004074,
-            "spark": [
-              651.1699829101562,
-              649.3400268554688,
-              687.3400268554688,
-              659.1400146484375,
-              657.719970703125,
-              677.9099731445312,
-              703.7999877929688,
-              712.4600219726562,
-              722.489990234375,
-              732.0399780273438
-            ]
-          },
-          {
-            "sym": "MSFT",
-            "name": "Microsoft",
-            "price": 460.21,
-            "changePct": 0.2832772836928399,
-            "spark": [
-              441.6000061035156,
-              439.9100036621094,
-              428.19000244140625,
-              422.2799987792969,
-              422.2900085449219,
-              439.20001220703125,
-              452.1499938964844,
-              458.760009765625,
-              458.9100036621094,
-              460.2099914550781
-            ]
-          },
-          {
-            "sym": "AMZN",
-            "name": "Amazon",
-            "price": 273.24,
-            "changePct": 0.15027807876271115,
-            "spark": [
-              249.88999938964844,
-              252.38999938964844,
-              253.27999877929688,
-              250.8699951171875,
-              250.2899932861328,
-              259.42999267578125,
-              264.3800048828125,
-              269.6199951171875,
-              272.8299865722656,
-              273.239990234375
-            ]
-          },
-          {
-            "sym": "GOOGL",
-            "name": "Alphabet",
-            "price": 289.42,
-            "changePct": -0.17246136066582096,
-            "spark": [
-              271.9800109863281,
-              268.8500061035156,
-              266.5899963378906,
-              262.57000732421875,
-              266,
-              279.9200134277344,
-              282.489990234375,
-              290.1600036621094,
-              289.9200134277344,
-              289.4200134277344
-            ]
-          },
-          {
             "sym": "ORCL",
             "name": "Oracle",
-            "price": 117.82,
-            "changePct": -0.20328465926862105,
+            "price": 120.04,
+            "changePct": 1.8842312225881397,
             "spark": [
-              96.76000213623047,
               97.18000030517578,
               98.5999984741211,
               108.31999969482422,
@@ -493,7 +420,80 @@
               120.45999908447266,
               120.9800033569336,
               118.05999755859375,
-              117.81999969482422
+              117.81999969482422,
+              120.04000091552734
+            ]
+          },
+          {
+            "sym": "MSFT",
+            "name": "Microsoft",
+            "price": 466.63,
+            "changePct": 1.3950182627360475,
+            "spark": [
+              439.9100036621094,
+              428.19000244140625,
+              422.2799987792969,
+              422.2900085449219,
+              439.20001220703125,
+              452.1499938964844,
+              458.760009765625,
+              458.9100036621094,
+              460.2099914550781,
+              466.6300048828125
+            ]
+          },
+          {
+            "sym": "GOOGL",
+            "name": "Alphabet",
+            "price": 292.91,
+            "changePct": 1.2058565657023568,
+            "spark": [
+              268.8500061035156,
+              266.5899963378906,
+              262.57000732421875,
+              266,
+              279.9200134277344,
+              282.489990234375,
+              290.1600036621094,
+              289.9200134277344,
+              289.4200134277344,
+              292.9100036621094
+            ]
+          },
+          {
+            "sym": "META",
+            "name": "Meta Platforms",
+            "price": 736.89,
+            "changePct": 0.9134294066060589,
+            "spark": [
+              687.3400268554688,
+              659.1400146484375,
+              657.719970703125,
+              677.9099731445312,
+              703.7999877929688,
+              712.4600219726562,
+              722.489990234375,
+              732.0399780273438,
+              730.219970703125,
+              736.8900146484375
+            ]
+          },
+          {
+            "sym": "AMZN",
+            "name": "Amazon",
+            "price": 274.21,
+            "changePct": 0.3549997274817196,
+            "spark": [
+              252.38999938964844,
+              253.27999877929688,
+              250.8699951171875,
+              250.2899932861328,
+              259.42999267578125,
+              264.3800048828125,
+              269.6199951171875,
+              272.8299865722656,
+              273.239990234375,
+              274.2099914550781
             ]
           }
         ]
@@ -505,11 +505,9 @@
           {
             "sym": "NOW",
             "name": "ServiceNow",
-            "price": 78.08,
-            "changePct": 0.3944588400989879,
+            "price": 80.26,
+            "changePct": 2.7920085220960233,
             "spark": [
-              83.9800033569336,
-              79.94999694824219,
               75.55000305175781,
               77.98999786376953,
               77.2699966430664,
@@ -517,16 +515,35 @@
               79.13999938964844,
               79.48999786376953,
               78.58999633789062,
-              78.9000015258789
+              78.9000015258789,
+              78.08000183105469,
+              80.26000213623047
+            ]
+          },
+          {
+            "sym": "SNOW",
+            "name": "Snowflake",
+            "price": 298.45,
+            "changePct": 1.8774534121244857,
+            "spark": [
+              265,
+              278.1000061035156,
+              281.92999267578125,
+              280.8399963378906,
+              285.04998779296875,
+              294.8800048828125,
+              296.9200134277344,
+              294.5899963378906,
+              292.95001220703125,
+              298.45001220703125
             ]
           },
           {
             "sym": "CRM",
             "name": "Salesforce",
-            "price": 153.8,
-            "changePct": -0.5753438332160798,
+            "price": 156.67,
+            "changePct": 1.8660566061378336,
             "spark": [
-              169.4199981689453,
               164.5500030517578,
               164.5,
               161.10000610351562,
@@ -535,53 +552,16 @@
               157.66000366210938,
               155.35000610351562,
               154.69000244140625,
-              153.8000030517578
-            ]
-          },
-          {
-            "sym": "PLTR",
-            "name": "Palantir",
-            "price": 207.83,
-            "changePct": -0.6230647835995695,
-            "spark": [
-              188.41000366210938,
-              180.8699951171875,
-              179.8300018310547,
-              175.88999938964844,
-              177.9600067138672,
-              182.9600067138672,
-              194.8000030517578,
-              204.25999450683594,
-              207.0399932861328,
-              205.75
-            ]
-          },
-          {
-            "sym": "SNOW",
-            "name": "Snowflake",
-            "price": 292.95,
-            "changePct": -0.7847288779713191,
-            "spark": [
-              292.239990234375,
-              279.3900146484375,
-              265,
-              278.1000061035156,
-              281.92999267578125,
-              280.8399963378906,
-              285.04998779296875,
-              294.8800048828125,
-              296.9200134277344,
-              294.5899963378906
+              153.8000030517578,
+              156.6699981689453
             ]
           },
           {
             "sym": "CRWD",
             "name": "CrowdStrike",
-            "price": 257.07,
-            "changePct": -1.0385711596250902,
+            "price": 259.64,
+            "changePct": 0.9997305212573693,
             "spark": [
-              246.3699951171875,
-              234.57000732421875,
               231.39999389648438,
               227.33999633789062,
               231.75,
@@ -589,7 +569,27 @@
               241.10000610351562,
               255.13999938964844,
               256.1199951171875,
-              253.4600067138672
+              253.4600067138672,
+              257.07000732421875,
+              259.6400146484375
+            ]
+          },
+          {
+            "sym": "PLTR",
+            "name": "Palantir",
+            "price": 208.16,
+            "changePct": 0.15878450086477258,
+            "spark": [
+              179.8300018310547,
+              175.88999938964844,
+              177.9600067138672,
+              182.9600067138672,
+              194.8000030517578,
+              204.25999450683594,
+              207.0399932861328,
+              205.75,
+              207.8300018310547,
+              208.16000366210938
             ]
           }
         ]
@@ -599,12 +599,47 @@
         "categoryZh": "電力及數據中心",
         "stocks": [
           {
+            "sym": "DELL",
+            "name": "Dell",
+            "price": 369.71,
+            "changePct": 2.478033848061423,
+            "spark": [
+              300.79998779296875,
+              298.6099853515625,
+              298.29998779296875,
+              322.70001220703125,
+              349.760009765625,
+              354.25,
+              355.67999267578125,
+              348.7200012207031,
+              360.7699890136719,
+              369.7099914550781
+            ]
+          },
+          {
+            "sym": "ANET",
+            "name": "Arista Networks",
+            "price": 234.54,
+            "changePct": 1.1689563187136764,
+            "spark": [
+              189.55999755859375,
+              189.22999572753906,
+              190.47999572753906,
+              204.11000061035156,
+              219.6699981689453,
+              226.1999969482422,
+              230.6699981689453,
+              226.3000030517578,
+              231.8300018310547,
+              234.5399932861328
+            ]
+          },
+          {
             "sym": "SMCI",
             "name": "Super Micro",
-            "price": 27.4,
-            "changePct": 5.465743269107515,
+            "price": 27.68,
+            "changePct": 1.0219003304516416,
             "spark": [
-              22.3700008392334,
               21.579999923706055,
               21.200000762939453,
               21.09000015258789,
@@ -613,17 +648,16 @@
               26.059999465942383,
               26.450000762939453,
               25.979999542236328,
-              27.399999618530273
+              27.399999618530273,
+              27.68000030517578
             ]
           },
           {
             "sym": "CEG",
             "name": "Constellation Energy",
-            "price": 281.66,
-            "changePct": -0.3277217937982302,
+            "price": 280.655,
+            "changePct": -0.35681490795481663,
             "spark": [
-              242.32000732421875,
-              233.16000366210938,
               225.92999267578125,
               235.6999969482422,
               242.27999877929688,
@@ -631,53 +665,17 @@
               268.0299987792969,
               273.6700134277344,
               280.7300109863281,
-              279.80999755859375
-            ]
-          },
-          {
-            "sym": "ANET",
-            "name": "Arista Networks",
-            "price": 231.83,
-            "changePct": -1.8944791918656279,
-            "spark": [
-              195,
-              188.07000732421875,
-              189.55999755859375,
-              189.22999572753906,
-              190.47999572753906,
-              204.11000061035156,
-              219.6699981689453,
-              226.1999969482422,
-              230.6699981689453,
-              226.3000030517578
-            ]
-          },
-          {
-            "sym": "DELL",
-            "name": "Dell",
-            "price": 360.77,
-            "changePct": -1.9568127525864232,
-            "spark": [
-              354.010009765625,
-              329.989990234375,
-              300.79998779296875,
-              298.6099853515625,
-              298.29998779296875,
-              322.70001220703125,
-              349.760009765625,
-              354.25,
-              355.67999267578125,
-              348.7200012207031
+              279.80999755859375,
+              281.6600036621094,
+              280.6549987792969
             ]
           },
           {
             "sym": "VRT",
             "name": "Vertiv",
-            "price": 186.97,
-            "changePct": -6.853595956374003,
+            "price": 185.55,
+            "changePct": -0.759479146212938,
             "spark": [
-              185.02999877929688,
-              170.4600067138672,
               172.2899932861328,
               170.5800018310547,
               168.22000122070312,
@@ -685,7 +683,9 @@
               190.3300018310547,
               191.80999755859375,
               195.0800018310547,
-              181.7100067138672
+              181.7100067138672,
+              186.97000122070312,
+              185.5500030517578
             ]
           }
         ]
@@ -693,133 +693,133 @@
     ],
     "highlight": [
       {
-        "sym": "SMCI",
-        "name": "Super Micro",
+        "sym": "NOW",
+        "name": "ServiceNow",
+        "category": "AI software",
+        "categoryZh": "AI 軟件",
+        "price": 80.26,
+        "changePct": 2.7920085220960233,
+        "spark": [
+          75.55000305175781,
+          77.98999786376953,
+          77.2699966430664,
+          75.91000366210938,
+          79.13999938964844,
+          79.48999786376953,
+          78.58999633789062,
+          78.9000015258789,
+          78.08000183105469,
+          80.26000213623047
+        ],
+        "direction": "up",
+        "reason": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why",
+        "reasonZh": "",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/servicenow-down-46-5-2026-122416110.html",
+        "publisher": "TIKR"
+      },
+      {
+        "sym": "DELL",
+        "name": "Dell",
         "category": "Power & data-center",
         "categoryZh": "電力及數據中心",
-        "price": 27.4,
-        "changePct": 5.465743269107515,
+        "price": 369.71,
+        "changePct": 2.478033848061423,
         "spark": [
-          22.3700008392334,
-          21.579999923706055,
-          21.200000762939453,
-          21.09000015258789,
-          23.040000915527344,
-          25.440000534057617,
-          26.059999465942383,
-          26.450000762939453,
-          25.979999542236328,
-          27.399999618530273
+          300.79998779296875,
+          298.6099853515625,
+          298.29998779296875,
+          322.70001220703125,
+          349.760009765625,
+          354.25,
+          355.67999267578125,
+          348.7200012207031,
+          360.7699890136719,
+          369.7099914550781
         ],
         "direction": "up",
-        "reason": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
+        "reason": "Why Is Dell Technologies (DELL) Up 21.5% Since Last Earnings Report?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-surged-29-195713288.html",
-        "publisher": "24/7 Wall St."
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/why-dell-technologies-dell-21-153005670.html",
+        "publisher": "Zacks"
       },
       {
-        "sym": "NVDA",
-        "name": "NVIDIA",
+        "sym": "ORCL",
+        "name": "Oracle",
+        "category": "Hyperscalers",
+        "categoryZh": "雲端巨頭",
+        "price": 120.04,
+        "changePct": 1.8842312225881397,
+        "spark": [
+          97.18000030517578,
+          98.5999984741211,
+          108.31999969482422,
+          112.41999816894531,
+          120.01000213623047,
+          120.45999908447266,
+          120.9800033569336,
+          118.05999755859375,
+          117.81999969482422,
+          120.04000091552734
+        ],
+        "direction": "up",
+        "reason": "Earnings Calendar and Analysis for This Week",
+        "reasonZh": "",
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/earnings-calendar-analysis-week-june-162434561.html",
+        "publisher": "Kiplinger"
+      },
+      {
+        "sym": "MRVL",
+        "name": "Marvell",
         "category": "Semiconductors",
         "categoryZh": "半導體",
-        "price": 140.81,
-        "changePct": 4.357819018742082,
+        "price": 160.61,
+        "changePct": -2.4122014683037984,
         "spark": [
-          125.56999969482422,
-          127.52999877929688,
-          123.62000274658203,
-          119.22000122070312,
-          123.27999877929688,
-          137.77000427246094,
-          141.22000122070312,
-          141.44000244140625,
-          134.92999267578125,
-          140.80999755859375
-        ],
-        "direction": "up",
-        "reason": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/p-500-could-fall-6-021111925.html",
-        "publisher": "Stocktwits"
-      },
-      {
-        "sym": "AVGO",
-        "name": "Broadcom",
-        "category": "Semiconductors",
-        "categoryZh": "半導體",
-        "price": 399.65,
-        "changePct": 2.753635879017513,
-        "spark": [
-          322.6600036621094,
-          350.79998779296875,
-          348.1199951171875,
-          349.95001220703125,
-          360.67999267578125,
-          389.04998779296875,
-          391.04998779296875,
-          399.7900085449219,
-          388.94000244140625,
-          399.6499938964844
-        ],
-        "direction": "up",
-        "reason": "Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/erste-upgrades-broadcom-stock-buy-202253067.html",
-        "publisher": "GuruFocus.com"
-      },
-      {
-        "sym": "VRT",
-        "name": "Vertiv",
-        "category": "Power & data-center",
-        "categoryZh": "電力及數據中心",
-        "price": 186.97,
-        "changePct": -6.853595956374003,
-        "spark": [
-          185.02999877929688,
-          170.4600067138672,
-          172.2899932861328,
-          170.5800018310547,
-          168.22000122070312,
-          181.1300048828125,
-          190.3300018310547,
-          191.80999755859375,
-          195.0800018310547,
-          181.7100067138672
+          148.86000061035156,
+          147.50999450683594,
+          149.16000366210938,
+          159.14999389648438,
+          176.69000244140625,
+          175.1999969482422,
+          174.89999389648438,
+          161.52999877929688,
+          164.5800018310547,
+          160.61000061035156
         ],
         "direction": "down",
-        "reason": "Modular UPS Market Forecast to Grow from $6.86 Billion (2026) to $10.22 Billion by 2032, Profiling Vertiv, Schneider Electric, Eaton & 17 Other Key Players",
+        "reason": "Post Quantum Security Approval Might Change The Case For Investing In Marvell Stock (MRVL)",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/technology/articles/modular-ups-market-forecast-grow-142800006.html",
-        "publisher": "GlobeNewswire"
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/post-quantum-security-approval-might-181052117.html",
+        "publisher": "Simply Wall St."
       },
       {
-        "sym": "ARM",
-        "name": "Arm Holdings",
+        "sym": "ASML",
+        "name": "ASML",
         "category": "Semiconductors",
         "categoryZh": "半導體",
-        "price": 187.6,
-        "changePct": -5.106486927620335,
+        "price": 1344.54,
+        "changePct": -1.4996205563825638,
         "spark": [
-          161.13999938964844,
-          152.1199951171875,
-          156.9499969482422,
-          151.89999389648438,
-          156.44000244140625,
-          170.7899932861328,
-          192.60000610351562,
-          195.25,
-          197.1999969482422,
-          187.1300048828125
+          1313.1099853515625,
+          1271.5699462890625,
+          1271.989990234375,
+          1329.4599609375,
+          1396.199951171875,
+          1434.4300537109375,
+          1408.56005859375,
+          1350,
+          1365.010009765625,
+          1344.5400390625
         ],
         "direction": "down",
-        "reason": "Arm's China Revenue Fell 15% While Everything Else Grew 39%",
-        "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/arms-china-revenue-fell-15-201216484.html",
-        "publisher": "GuruFocus.com"
+        "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
+        "reasonZh": "跟隨大市向下，暫無公司層面消息。",
+        "reasonUrl": "",
+        "publisher": ""
       }
     ],
-    "upCount": 11,
-    "downCount": 12,
+    "upCount": 14,
+    "downCount": 9,
     "total": 23
   },
   "hk": {
@@ -832,9 +832,9 @@
         "name": "Hang Seng Index",
         "nameZh": "恒生指數",
         "short": "HSI",
-        "price": 22634.43,
-        "changePct": 0.18120021608132308,
-        "weekChangePct": 3.482701327025284,
+        "price": 22697.41,
+        "changePct": 0.45995514989929376,
+        "weekChangePct": 3.770642712210326,
         "spark": [
           22227.41015625,
           22332.369140625,
@@ -845,7 +845,7 @@
           22214.80078125,
           22230.6796875,
           22593.490234375,
-          22634.4296875
+          22697.41015625
         ]
       },
       {
@@ -853,12 +853,12 @@
         "name": "Hang Seng Tech",
         "nameZh": "恒生科技指數",
         "short": "HSTECH",
-        "price": 3627.19,
-        "changePct": 0.9633745107972658,
+        "price": 3621.78,
+        "changePct": 0.8127863540965174,
         "weekChangePct": null,
         "spark": [
           3592.58,
-          3627.19
+          3621.78
         ]
       },
       {
@@ -866,9 +866,9 @@
         "name": "Hang Seng China Enterprises",
         "nameZh": "國企指數",
         "short": "HSCE",
-        "price": 7722.67,
-        "changePct": 0.21281245404307647,
-        "weekChangePct": 3.344552060706052,
+        "price": 7748.94,
+        "changePct": 0.5537039549205369,
+        "weekChangePct": 3.696096724474862,
         "spark": [
           7533.419921875,
           7587.75,
@@ -879,31 +879,31 @@
           7603.5,
           7581.02978515625,
           7706.27001953125,
-          7722.669921875
+          7748.93994140625
         ]
       }
     ],
     "movers": {
       "gainers": [
         {
-          "sym": "1024.HK",
-          "name": "Kuaishou Technology",
-          "nameZh": "快手",
-          "price": 23.68,
-          "changePct": 4.042179556424119,
+          "sym": "0992.HK",
+          "name": "Lenovo Group",
+          "nameZh": "聯想集團",
+          "price": 18.93,
+          "changePct": 4.415006622562556,
           "currency": "HKD",
           "direction": "up",
-          "reason": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model",
-          "reasonZh": "",
-          "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-kling-4-5-140000762.html",
-          "publisher": "PR Newswire"
+          "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
+          "reasonZh": "跟隨大市向上，暫無公司層面消息。",
+          "reasonUrl": "",
+          "publisher": ""
         },
         {
           "sym": "2382.HK",
           "name": "Sunny Optical Technology (Group) Company",
           "nameZh": "舜宇光學科技",
-          "price": 67.8,
-          "changePct": 3.9877396092205197,
+          "price": 66.85,
+          "changePct": 2.5306773053819676,
           "currency": "HKD",
           "direction": "up",
           "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
@@ -912,52 +912,52 @@
           "publisher": ""
         },
         {
-          "sym": "0992.HK",
-          "name": "Lenovo Group",
-          "nameZh": "聯想集團",
-          "price": 18.83,
-          "changePct": 3.918317061748522,
+          "sym": "1810.HK",
+          "name": "Xiaomi",
+          "nameZh": "小米集團",
+          "price": 25.28,
+          "changePct": 2.1052572241020195,
           "currency": "HKD",
           "direction": "up",
-          "reason": "No company-specific catalyst in available headlines; moved with the broader tape.",
-          "reasonZh": "跟隨大市向上，暫無公司層面消息。",
-          "reasonUrl": "",
-          "publisher": ""
+          "reason": "Skillful Craftsman Education's Subsidiary URAY Receives \"Most Growth Potential Award\" at Xiaomi's Inaugural 2026 UMIADS AWARDS",
+          "reasonZh": "",
+          "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/skillful-craftsman-educations-subsidiary-uray-133000730.html",
+          "publisher": "GlobeNewswire"
         }
       ],
       "losers": [
         {
-          "sym": "6862.HK",
-          "name": "Haidilao International Holding",
-          "nameZh": "海底撈",
-          "price": 10.51,
-          "changePct": -1.4071258975363765,
-          "currency": "HKD",
-          "direction": "down",
-          "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
-          "reasonZh": "跟隨大市向下，暫無公司層面消息。",
-          "reasonUrl": "",
-          "publisher": ""
-        },
-        {
-          "sym": "9888.HK",
-          "name": "Baidu,",
-          "nameZh": "百度集團",
-          "price": 61.85,
-          "changePct": -1.1191059496044042,
-          "currency": "HKD",
-          "direction": "down",
-          "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
-          "reasonZh": "跟隨大市向下，暫無公司層面消息。",
-          "reasonUrl": "",
-          "publisher": ""
-        },
-        {
           "sym": "0883.HK",
           "name": "CNOOC",
           "nameZh": "中國海洋石油",
-          "price": 21.84,
-          "changePct": -0.997277056575363,
+          "price": 21.78,
+          "changePct": -1.0879409652239103,
+          "currency": "HKD",
+          "direction": "down",
+          "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
+          "reasonZh": "跟隨大市向下，暫無公司層面消息。",
+          "reasonUrl": "",
+          "publisher": ""
+        },
+        {
+          "sym": "0981.HK",
+          "name": "Semiconductor Manufacturing International",
+          "nameZh": "中芯國際",
+          "price": 44.06,
+          "changePct": -0.9892055558390456,
+          "currency": "HKD",
+          "direction": "down",
+          "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
+          "reasonZh": "跟隨大市向下，暫無公司層面消息。",
+          "reasonUrl": "",
+          "publisher": ""
+        },
+        {
+          "sym": "6862.HK",
+          "name": "Haidilao International Holding",
+          "nameZh": "海底撈",
+          "price": 10.56,
+          "changePct": -0.8442791170371278,
           "currency": "HKD",
           "direction": "down",
           "reason": "No company-specific catalyst in available headlines; sold off with the broader tape.",
@@ -967,10 +967,10 @@
         }
       ]
     },
-    "upCount": 19,
-    "downCount": 11,
+    "upCount": 22,
+    "downCount": 8,
     "total": 31
   },
-  "brief": "US Market Recap — Wednesday, December 23, 2026\n\nMarket overview\n- Indices: SPX +0.8% to 7,378.44 · COMP +1.1% to 25,028.96 · DJI +0.7% to 50,106.46 · RUT +0.4% to 2,688.78.\n- Drivers: Wall Street gains, oil dips after US inflation report; Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges.\n- Cross-asset: 10Y 5.03% (+2bp) · DXY 106.24 (-0.1%) · WTI $81.08 (-0.3%) · VIX 15.68 (-9.6%).\n- Tone: risk-on. The S&P 500 is +5.8% over five sessions and the AI complex fell in 12 of 23 names.\n\nHighlighted stocks\n- ANT (+10.9%) — Anthropic or Nvidia: Which AI Stock Wins in 2027?\n- CRWV (+6.6%) — Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?\n- SMCI (+5.5%) — Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?\n- ASTS (-5.2%) — AST SpaceMobile (ASTS) Stock May Be Overvalued Despite Fresh Satellite Partnership News\n- IONQ (-4.6%) — Why IonQ, Rigetti and D-Wave Stocks Plunged Tuesday\n- ZETA (-3.3%) — SYMBOTIC INC (SYM) Down 9% Since Last Earnings Report: Can It Rebound?\n\nAI-related stocks\n- SMCI (+5.5%) — Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?\n- NVDA (+4.4%) — S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation\n- AVGO (+2.8%) — Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast\n- VRT (-6.9%) — Modular UPS Market Forecast to Grow from $6.86 Billion (2026) to $10.22 Billion by 2032, Profiling Vertiv, Schneider Electric, Eaton & 17 Other Key Players\n- ARM (-5.1%) — Arm's China Revenue Fell 15% While Everything Else Grew 39%\n\nHong Kong market\n- Indices: HSI +0.2% to 22,634.43 · HSTECH +1.0% to 3,627.19 · HSCE +0.2% to 7,722.67.\n- Breadth: 19 of 31 focus stocks advanced; 11 declined.\n- 1024.HK (+4.0%) — Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model\n- 2382.HK (+4.0%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 6862.HK (-1.4%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 9888.HK (-1.1%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
-  "briefZh": "美股收市摘要 — 2026年12月23日星期三\n\n市場概覽\n- 指數：標普500 +0.8% 至 7,378.44 · 納斯達克綜合 +1.1% 至 25,028.96 · 道瓊斯 +0.7% 至 50,106.46 · 羅素2000 +0.4% 至 2,688.78。\n- 消息面：Wall Street gains, oil dips after US inflation report；Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges。\n- 跨資產：10年期債息 5.03%（+2bp）· 美匯指數 106.24（-0.1%）· 紐約期油 $81.08（-0.3%）· VIX 15.68（-9.6%）。\n- 市況：風險偏好。標普500 五個交易日升 5.8%；AI 板塊 23 隻中有 11 隻上升。\n\n重點股票\n- ANT（+10.9%）— Anthropic or Nvidia: Which AI Stock Wins in 2027?\n- CRWV（+6.6%）— Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?\n- SMCI（+5.5%）— Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?\n- ASTS（-5.2%）— AST SpaceMobile (ASTS) Stock May Be Overvalued Despite Fresh Satellite Partnership News\n- IONQ（-4.6%）— Why IonQ, Rigetti and D-Wave Stocks Plunged Tuesday\n- ZETA（-3.3%）— SYMBOTIC INC (SYM) Down 9% Since Last Earnings Report: Can It Rebound?\n\nAI 相關股票\n- SMCI（+5.5%）— Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?\n- NVDA（+4.4%）— S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation\n- AVGO（+2.8%）— Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast\n- VRT（-6.9%）— Modular UPS Market Forecast to Grow from $6.86 Billion (2026) to $10.22 Billion by 2032, Profiling Vertiv, Schneider Electric, Eaton & 17 Other Key Players\n- ARM（-5.1%）— Arm's China Revenue Fell 15% While Everything Else Grew 39%\n\n香港市場\n- 指數：恒生指數 +0.2% 至 22,634.43 · 恒生科技指數 +1.0% 至 3,627.19 · 國企指數 +0.2% 至 7,722.67。\n- 焦點股 31 隻中，19 隻上升、11 隻下跌。\n- 快手（+4.0%）— Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model\n- 舜宇光學科技（+4.0%）— 跟隨大市向上，暫無公司層面消息。\n- 海底撈（-1.4%）— 跟隨大市向下，暫無公司層面消息。\n- 百度集團（-1.1%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
+  "brief": "US Market Recap — Thursday, December 24, 2026\n\nMarket overview\n- Indices: SPX +0.7% to 7,430.93 · COMP +0.6% to 25,187.15 · DJI +0.9% to 50,539.15 · RUT +0.5% to 2,701.40.\n- Drivers: Why Astrazeneca (AZN) Outpaced the Stock Market Today; Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today.\n- Cross-asset: 10Y 5.03% (+0bp) · DXY 106.06 (-0.3%) · WTI $80.93 (-0.4%) · VIX 14.82 (-5.5%).\n- Tone: risk-on. The S&P 500 is +3.3% over five sessions and the AI complex rose in 14 of 23 names.\n\nHighlighted stocks\n- MAAS (+18.9%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- MSTR (+7.3%) — Bitcoin rally lifts Coinbase, Strategy and Robinhood shares\n- GNRC (+6.4%) — Piper Sandler Calls Grid Rule Milder Than Feared as Generac Stock Jumps 6.4%\n- VSAT (-4.6%) — Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?\n- SMTC (-3.8%) — Semtech (SMTC) Up 35.6% Since Last Earnings Report: Can It Continue?\n- TSEM (-3.7%) — 3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules\n\nAI-related stocks\n- NOW (+2.8%) — ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why\n- DELL (+2.5%) — Why Is Dell Technologies (DELL) Up 21.5% Since Last Earnings Report?\n- ORCL (+1.9%) — Earnings Calendar and Analysis for This Week\n- MRVL (-2.4%) — Post Quantum Security Approval Might Change The Case For Investing In Marvell Stock (MRVL)\n- ASML (-1.5%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nHong Kong market\n- Indices: HSI +0.5% to 22,697.41 · HSTECH +0.8% to 3,621.78 · HSCE +0.6% to 7,748.94.\n- Breadth: 22 of 31 focus stocks advanced; 8 declined.\n- 0992.HK (+4.4%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 2382.HK (+2.5%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0883.HK (-1.1%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 0981.HK (-1.0%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
+  "briefZh": "美股收市摘要 — 2026年12月24日星期四\n\n市場概覽\n- 指數：標普500 +0.7% 至 7,430.93 · 納斯達克綜合 +0.6% 至 25,187.15 · 道瓊斯 +0.9% 至 50,539.15 · 羅素2000 +0.5% 至 2,701.40。\n- 消息面：Why Astrazeneca (AZN) Outpaced the Stock Market Today；Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today。\n- 跨資產：10年期債息 5.03%（+0bp）· 美匯指數 106.06（-0.3%）· 紐約期油 $80.93（-0.4%）· VIX 14.82（-5.5%）。\n- 市況：風險偏好。標普500 五個交易日升 3.3%；AI 板塊 23 隻中有 14 隻上升。\n\n重點股票\n- MAAS（+18.9%）— 跟隨大市向上，暫無公司層面消息。\n- MSTR（+7.3%）— Bitcoin rally lifts Coinbase, Strategy and Robinhood shares\n- GNRC（+6.4%）— Piper Sandler Calls Grid Rule Milder Than Feared as Generac Stock Jumps 6.4%\n- VSAT（-4.6%）— Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?\n- SMTC（-3.8%）— Semtech (SMTC) Up 35.6% Since Last Earnings Report: Can It Continue?\n- TSEM（-3.7%）— 3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules\n\nAI 相關股票\n- NOW（+2.8%）— ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why\n- DELL（+2.5%）— Why Is Dell Technologies (DELL) Up 21.5% Since Last Earnings Report?\n- ORCL（+1.9%）— Earnings Calendar and Analysis for This Week\n- MRVL（-2.4%）— Post Quantum Security Approval Might Change The Case For Investing In Marvell Stock (MRVL)\n- ASML（-1.5%）— 跟隨大市向下，暫無公司層面消息。\n\n香港市場\n- 指數：恒生指數 +0.5% 至 22,697.41 · 恒生科技指數 +0.8% 至 3,621.78 · 國企指數 +0.6% 至 7,748.94。\n- 焦點股 31 隻中，22 隻上升、8 隻下跌。\n- 聯想集團（+4.4%）— 跟隨大市向上，暫無公司層面消息。\n- 舜宇光學科技（+2.5%）— 跟隨大市向上，暫無公司層面消息。\n- 中國海洋石油（-1.1%）— 跟隨大市向下，暫無公司層面消息。\n- 中芯國際（-1.0%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
 }
