@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T02:56:16.477Z",
-    "generatedAtHKT": "Fri, 25 Dec 2026, 10:56",
-    "todayET": "2026-12-24",
-    "todayHKT": "2026-12-25",
-    "weekdayET": "Thursday",
+    "generatedAt": "2026-12-26T02:49:53.914Z",
+    "generatedAtHKT": "Sat, 26 Dec 2026, 10:49",
+    "todayET": "2026-12-25",
+    "todayHKT": "2026-12-26",
+    "weekdayET": "Friday",
     "sessionDate": "2026-12-24",
     "sessionLabel": "Thursday, December 24, 2026",
     "sessionLabelZh": "2026年12月24日星期四",
     "sessionCloseET": "16:00 ET",
     "weekend": false,
-    "note": "Latest completed US session.",
-    "noteZh": "最新完成的美股交易日。",
+    "note": "US markets are closed today. Showing the last completed session.",
+    "noteZh": "今天美股休市，以下為對上一個交易日的總結。",
     "tone": "Risk-on",
-    "wordCount": 370,
-    "wordCountZh": 1314,
+    "wordCount": 376,
+    "wordCountZh": 1312,
     "failures": [],
     "failureCount": 0,
     "sources": [
@@ -102,8 +102,8 @@
       "nameZh": "羅素2000",
       "short": "RUT",
       "price": 2701.3967,
-      "changePct": 0.46923508361707,
-      "weekChangePct": 1.257060705711388,
+      "changePct": 0.4693531233261661,
+      "weekChangePct": 1.2571796710243,
       "spark": [
         2646.159912109375,
         2620.580078125,
@@ -114,7 +114,7 @@
         2695.659912109375,
         2676.8701171875,
         2688.780029296875,
-        2701.396728515625
+        2701.39990234375
       ]
     }
   ],
@@ -132,7 +132,7 @@
       "label": "US Dollar (DXY)",
       "labelZh": "美匯指數",
       "display": "106.06",
-      "changePct": -0.28767485941351145,
+      "changePct": -0.29144042491645594,
       "changeBp": null
     },
     {
@@ -737,10 +737,10 @@
           369.7099914550781
         ],
         "direction": "up",
-        "reason": "Why Is Dell Technologies (DELL) Up 21.5% Since Last Earnings Report?",
+        "reason": "Dell Stock Rises With $132 Billion in AI Orders. How Fast Can It Ship?",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/why-dell-technologies-dell-21-153005670.html",
-        "publisher": "Zacks"
+        "reasonUrl": "https://finance.yahoo.com/technology/ai/articles/dell-stock-rises-132-billion-191231347.html",
+        "publisher": "GuruFocus.com"
       },
       {
         "sym": "ORCL",
@@ -762,10 +762,10 @@
           120.04000091552734
         ],
         "direction": "up",
-        "reason": "Earnings Calendar and Analysis for This Week",
+        "reason": "Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/earnings-calendar-analysis-week-june-162434561.html",
-        "publisher": "Kiplinger"
+        "reasonUrl": "https://finance.yahoo.com/technology/articles/oracle-employees-earned-1m-2025-150000040.html",
+        "publisher": "Moneywise"
       },
       {
         "sym": "MRVL",
@@ -787,10 +787,10 @@
           160.61000061035156
         ],
         "direction": "down",
-        "reason": "Post Quantum Security Approval Might Change The Case For Investing In Marvell Stock (MRVL)",
+        "reason": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
         "reasonZh": "",
-        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/post-quantum-security-approval-might-181052117.html",
-        "publisher": "Simply Wall St."
+        "reasonUrl": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-3-reasons-marvell-190000229.html",
+        "publisher": "Zacks"
       },
       {
         "sym": "ASML",
@@ -971,6 +971,6 @@
     "downCount": 8,
     "total": 31
   },
-  "brief": "US Market Recap — Thursday, December 24, 2026\n\nMarket overview\n- Indices: SPX +0.7% to 7,430.93 · COMP +0.6% to 25,187.15 · DJI +0.9% to 50,539.15 · RUT +0.5% to 2,701.40.\n- Drivers: Why Astrazeneca (AZN) Outpaced the Stock Market Today; Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today.\n- Cross-asset: 10Y 5.03% (+0bp) · DXY 106.06 (-0.3%) · WTI $80.93 (-0.4%) · VIX 14.82 (-5.5%).\n- Tone: risk-on. The S&P 500 is +3.3% over five sessions and the AI complex rose in 14 of 23 names.\n\nHighlighted stocks\n- MAAS (+18.9%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- MSTR (+7.3%) — Bitcoin rally lifts Coinbase, Strategy and Robinhood shares\n- GNRC (+6.4%) — Piper Sandler Calls Grid Rule Milder Than Feared as Generac Stock Jumps 6.4%\n- VSAT (-4.6%) — Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?\n- SMTC (-3.8%) — Semtech (SMTC) Up 35.6% Since Last Earnings Report: Can It Continue?\n- TSEM (-3.7%) — 3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules\n\nAI-related stocks\n- NOW (+2.8%) — ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why\n- DELL (+2.5%) — Why Is Dell Technologies (DELL) Up 21.5% Since Last Earnings Report?\n- ORCL (+1.9%) — Earnings Calendar and Analysis for This Week\n- MRVL (-2.4%) — Post Quantum Security Approval Might Change The Case For Investing In Marvell Stock (MRVL)\n- ASML (-1.5%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nHong Kong market\n- Indices: HSI +0.5% to 22,697.41 · HSTECH +0.8% to 3,621.78 · HSCE +0.6% to 7,748.94.\n- Breadth: 22 of 31 focus stocks advanced; 8 declined.\n- 0992.HK (+4.4%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 2382.HK (+2.5%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0883.HK (-1.1%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 0981.HK (-1.0%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
-  "briefZh": "美股收市摘要 — 2026年12月24日星期四\n\n市場概覽\n- 指數：標普500 +0.7% 至 7,430.93 · 納斯達克綜合 +0.6% 至 25,187.15 · 道瓊斯 +0.9% 至 50,539.15 · 羅素2000 +0.5% 至 2,701.40。\n- 消息面：Why Astrazeneca (AZN) Outpaced the Stock Market Today；Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today。\n- 跨資產：10年期債息 5.03%（+0bp）· 美匯指數 106.06（-0.3%）· 紐約期油 $80.93（-0.4%）· VIX 14.82（-5.5%）。\n- 市況：風險偏好。標普500 五個交易日升 3.3%；AI 板塊 23 隻中有 14 隻上升。\n\n重點股票\n- MAAS（+18.9%）— 跟隨大市向上，暫無公司層面消息。\n- MSTR（+7.3%）— Bitcoin rally lifts Coinbase, Strategy and Robinhood shares\n- GNRC（+6.4%）— Piper Sandler Calls Grid Rule Milder Than Feared as Generac Stock Jumps 6.4%\n- VSAT（-4.6%）— Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?\n- SMTC（-3.8%）— Semtech (SMTC) Up 35.6% Since Last Earnings Report: Can It Continue?\n- TSEM（-3.7%）— 3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules\n\nAI 相關股票\n- NOW（+2.8%）— ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why\n- DELL（+2.5%）— Why Is Dell Technologies (DELL) Up 21.5% Since Last Earnings Report?\n- ORCL（+1.9%）— Earnings Calendar and Analysis for This Week\n- MRVL（-2.4%）— Post Quantum Security Approval Might Change The Case For Investing In Marvell Stock (MRVL)\n- ASML（-1.5%）— 跟隨大市向下，暫無公司層面消息。\n\n香港市場\n- 指數：恒生指數 +0.5% 至 22,697.41 · 恒生科技指數 +0.8% 至 3,621.78 · 國企指數 +0.6% 至 7,748.94。\n- 焦點股 31 隻中，22 隻上升、8 隻下跌。\n- 聯想集團（+4.4%）— 跟隨大市向上，暫無公司層面消息。\n- 舜宇光學科技（+2.5%）— 跟隨大市向上，暫無公司層面消息。\n- 中國海洋石油（-1.1%）— 跟隨大市向下，暫無公司層面消息。\n- 中芯國際（-1.0%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
+  "brief": "US Market Recap — Thursday, December 24, 2026\n\nMarket overview\n- Indices: SPX +0.7% to 7,430.93 · COMP +0.6% to 25,187.15 · DJI +0.9% to 50,539.15 · RUT +0.5% to 2,701.40.\n- Drivers: Why Astrazeneca (AZN) Outpaced the Stock Market Today; Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today.\n- Cross-asset: 10Y 5.03% (+0bp) · DXY 106.06 (-0.3%) · WTI $80.93 (-0.4%) · VIX 14.82 (-5.5%).\n- Tone: risk-on. The S&P 500 is +3.3% over five sessions and the AI complex rose in 14 of 23 names.\n\nHighlighted stocks\n- MAAS (+18.9%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- MSTR (+7.3%) — Bitcoin rally lifts Coinbase, Strategy and Robinhood shares\n- GNRC (+6.4%) — Piper Sandler Calls Grid Rule Milder Than Feared as Generac Stock Jumps 6.4%\n- VSAT (-4.6%) — Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?\n- SMTC (-3.8%) — Semtech (SMTC) Up 35.6% Since Last Earnings Report: Can It Continue?\n- TSEM (-3.7%) — 3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules\n\nAI-related stocks\n- NOW (+2.8%) — ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why\n- DELL (+2.5%) — Dell Stock Rises With $132 Billion in AI Orders. How Fast Can It Ship?\n- ORCL (+1.9%) — Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount\n- MRVL (-2.4%) — Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027\n- ASML (-1.5%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nHong Kong market\n- Indices: HSI +0.5% to 22,697.41 · HSTECH +0.8% to 3,621.78 · HSCE +0.6% to 7,748.94.\n- Breadth: 22 of 31 focus stocks advanced; 8 declined.\n- 0992.HK (+4.4%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 2382.HK (+2.5%) — No company-specific catalyst in available headlines; moved with the broader tape.\n- 0883.HK (-1.1%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n- 0981.HK (-1.0%) — No company-specific catalyst in available headlines; sold off with the broader tape.\n\nNot financial advice.",
+  "briefZh": "美股收市摘要 — 2026年12月24日星期四\n\n市場概覽\n- 指數：標普500 +0.7% 至 7,430.93 · 納斯達克綜合 +0.6% 至 25,187.15 · 道瓊斯 +0.9% 至 50,539.15 · 羅素2000 +0.5% 至 2,701.40。\n- 消息面：Why Astrazeneca (AZN) Outpaced the Stock Market Today；Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today。\n- 跨資產：10年期債息 5.03%（+0bp）· 美匯指數 106.06（-0.3%）· 紐約期油 $80.93（-0.4%）· VIX 14.82（-5.5%）。\n- 市況：風險偏好。標普500 五個交易日升 3.3%；AI 板塊 23 隻中有 14 隻上升。\n\n重點股票\n- MAAS（+18.9%）— 跟隨大市向上，暫無公司層面消息。\n- MSTR（+7.3%）— Bitcoin rally lifts Coinbase, Strategy and Robinhood shares\n- GNRC（+6.4%）— Piper Sandler Calls Grid Rule Milder Than Feared as Generac Stock Jumps 6.4%\n- VSAT（-4.6%）— Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?\n- SMTC（-3.8%）— Semtech (SMTC) Up 35.6% Since Last Earnings Report: Can It Continue?\n- TSEM（-3.7%）— 3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules\n\nAI 相關股票\n- NOW（+2.8%）— ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why\n- DELL（+2.5%）— Dell Stock Rises With $132 Billion in AI Orders. How Fast Can It Ship?\n- ORCL（+1.9%）— Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount\n- MRVL（-2.4%）— Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027\n- ASML（-1.5%）— 跟隨大市向下，暫無公司層面消息。\n\n香港市場\n- 指數：恒生指數 +0.5% 至 22,697.41 · 恒生科技指數 +0.8% 至 3,621.78 · 國企指數 +0.6% 至 7,748.94。\n- 焦點股 31 隻中，22 隻上升、8 隻下跌。\n- 聯想集團（+4.4%）— 跟隨大市向上，暫無公司層面消息。\n- 舜宇光學科技（+2.5%）— 跟隨大市向上，暫無公司層面消息。\n- 中國海洋石油（-1.1%）— 跟隨大市向下，暫無公司層面消息。\n- 中芯國際（-1.0%）— 跟隨大市向下，暫無公司層面消息。\n\n以上不構成投資建議。"
 }
